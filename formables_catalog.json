@@ -1,0 +1,4260 @@
+[
+  {
+    "zone": "Italy",
+    "name": "Ligurian League",
+    "tier": 1,
+    "groups": [
+      "italian_group"
+    ],
+    "areas": [
+      "liguria_area"
+    ],
+    "cities": [
+      "genoa"
+    ],
+    "provinces": [],
+    "adj": "Ligurian",
+    "tag": "XAA",
+    "key": "efp_xaa_f",
+    "required_location_count": 17
+  },
+  {
+    "zone": "Italy",
+    "name": "Lombard League",
+    "tier": 1,
+    "groups": [
+      "italian_group"
+    ],
+    "areas": [
+      "lombardy_area"
+    ],
+    "cities": [
+      "milano"
+    ],
+    "provinces": [],
+    "adj": "Lombard",
+    "tag": "XAB",
+    "key": "efp_xab_f",
+    "required_location_count": 41
+  },
+  {
+    "zone": "Italy",
+    "name": "Piedmontese League",
+    "tier": 1,
+    "groups": [
+      "italian_group"
+    ],
+    "areas": [
+      "piemonte_area"
+    ],
+    "cities": [
+      "turin"
+    ],
+    "provinces": [],
+    "adj": "Piedmontese",
+    "tag": "XAD",
+    "key": "efp_xad_f",
+    "required_location_count": 34
+  },
+  {
+    "zone": "Italy",
+    "name": "Emilian League",
+    "tier": 1,
+    "groups": [
+      "italian_group"
+    ],
+    "areas": [],
+    "cities": [
+      "bologna",
+      "modena"
+    ],
+    "provinces": [
+      "bologna_province",
+      "modena_province",
+      "parma_province",
+      "reggioem_province",
+      "ferrara_province",
+      "piacenza_province"
+    ],
+    "adj": "Emilian",
+    "tag": "XAE",
+    "key": "efp_xae_f",
+    "required_location_count": 23
+  },
+  {
+    "zone": "Italy",
+    "name": "Romagnol League",
+    "tier": 1,
+    "groups": [
+      "italian_group"
+    ],
+    "areas": [],
+    "cities": [
+      "ravenna"
+    ],
+    "provinces": [
+      "romagna_province",
+      "urbino_province"
+    ],
+    "adj": "Romagnol",
+    "tag": "XAF",
+    "key": "efp_xaf_f",
+    "required_location_count": 10
+  },
+  {
+    "zone": "Italy",
+    "name": "Marcher League",
+    "tier": 1,
+    "groups": [
+      "italian_group"
+    ],
+    "areas": [
+      "marche_area"
+    ],
+    "cities": [
+      "ancona"
+    ],
+    "provinces": [],
+    "adj": "Marcher",
+    "tag": "XAG",
+    "key": "efp_xag_f",
+    "required_location_count": 16
+  },
+  {
+    "zone": "Italy",
+    "name": "Apulian League",
+    "tier": 1,
+    "groups": [
+      "italian_group"
+    ],
+    "areas": [
+      "apulia_area"
+    ],
+    "cities": [
+      "bari"
+    ],
+    "provinces": [],
+    "adj": "Apulian",
+    "tag": "XAH",
+    "key": "efp_xah_f",
+    "required_location_count": 18
+  },
+  {
+    "zone": "Italy",
+    "name": "Tuscany-Emilia",
+    "tier": 2,
+    "groups": [
+      "italian_group"
+    ],
+    "areas": [
+      "tuscany_area",
+      "emilia_area"
+    ],
+    "cities": [
+      "florence",
+      "bologna"
+    ],
+    "provinces": [],
+    "adj": "Tuscan-Emilian",
+    "tag": "XAI",
+    "key": "efp_xai_f",
+    "required_location_count": 58
+  },
+  {
+    "zone": "Italy",
+    "name": "Etrurian Union",
+    "tier": 2,
+    "groups": [
+      "italian_group"
+    ],
+    "areas": [
+      "tuscany_area",
+      "lazio_area"
+    ],
+    "cities": [
+      "florence",
+      "rome"
+    ],
+    "provinces": [],
+    "adj": "Etrurian",
+    "tag": "XAK",
+    "key": "efp_xak_f",
+    "required_location_count": 40
+  },
+  {
+    "zone": "Italy",
+    "name": "Liguria-Piedmont",
+    "tier": 2,
+    "groups": [
+      "italian_group"
+    ],
+    "areas": [
+      "liguria_area",
+      "piemonte_area"
+    ],
+    "cities": [
+      "genoa",
+      "turin"
+    ],
+    "provinces": [],
+    "adj": "Ligurian-Piedmontese",
+    "tag": "XAM",
+    "key": "efp_xam_f",
+    "required_location_count": 51
+  },
+  {
+    "zone": "Italy",
+    "name": "Padan League",
+    "tier": 2,
+    "groups": [
+      "italian_group"
+    ],
+    "areas": [
+      "lombardy_area",
+      "emilia_area"
+    ],
+    "cities": [
+      "milano",
+      "bologna"
+    ],
+    "provinces": [],
+    "adj": "Padan",
+    "tag": "XAN",
+    "key": "efp_xan_f",
+    "required_location_count": 74
+  },
+  {
+    "zone": "Italy",
+    "name": "Adriatic League",
+    "tier": 2,
+    "groups": [
+      "italian_group"
+    ],
+    "areas": [
+      "veneto_area",
+      "marche_area"
+    ],
+    "cities": [
+      "venice",
+      "ancona"
+    ],
+    "provinces": [],
+    "adj": "Adriatic",
+    "tag": "XAQ",
+    "key": "efp_xaq_f",
+    "required_location_count": 46
+  },
+  {
+    "zone": "Italy",
+    "name": "Southern Italian League",
+    "tier": 2,
+    "groups": [
+      "italian_group"
+    ],
+    "areas": [
+      "campania_area",
+      "apulia_area",
+      "basilicata_area",
+      "abruzzo_area"
+    ],
+    "cities": [
+      "naples",
+      "bari"
+    ],
+    "provinces": [],
+    "adj": "South Italian",
+    "tag": "XAR",
+    "key": "efp_xar_f",
+    "required_location_count": 75
+  },
+  {
+    "zone": "Italy",
+    "name": "Central Italy",
+    "tier": 3,
+    "groups": [
+      "italian_group"
+    ],
+    "areas": [
+      "tuscany_area",
+      "emilia_area",
+      "marche_area",
+      "lazio_area",
+      "abruzzo_area"
+    ],
+    "cities": [
+      "florence",
+      "bologna",
+      "rome"
+    ],
+    "provinces": [],
+    "adj": "Central Italian",
+    "tag": "XAS",
+    "key": "efp_xas_f",
+    "required_location_count": 110
+  },
+  {
+    "zone": "Italy",
+    "name": "Upper Italy",
+    "tier": 3,
+    "groups": [
+      "italian_group"
+    ],
+    "areas": [
+      "liguria_area",
+      "piemonte_area",
+      "lombardy_area",
+      "emilia_area",
+      "veneto_area"
+    ],
+    "cities": [
+      "genoa",
+      "milano",
+      "venice"
+    ],
+    "provinces": [],
+    "adj": "Upper Italian",
+    "tag": "XAT",
+    "key": "efp_xat_f",
+    "required_location_count": 155
+  },
+  {
+    "zone": "Germany",
+    "name": "Neckar League",
+    "tier": 1,
+    "groups": [
+      "german_group"
+    ],
+    "areas": [],
+    "cities": [
+      "stuttgart"
+    ],
+    "provinces": [
+      "neckar_province",
+      "hohenloher_ebene_province"
+    ],
+    "adj": "Neckar",
+    "tag": "XAV",
+    "key": "efp_xav_f",
+    "required_location_count": 10
+  },
+  {
+    "zone": "Germany",
+    "name": "Alsatian League",
+    "tier": 1,
+    "groups": [
+      "german_group"
+    ],
+    "areas": [
+      "alsace_area"
+    ],
+    "cities": [
+      "strasbourg"
+    ],
+    "provinces": [],
+    "adj": "Alsatian",
+    "tag": "XAW",
+    "key": "efp_xaw_f",
+    "required_location_count": 11
+  },
+  {
+    "zone": "Germany",
+    "name": "Thuringian League",
+    "tier": 1,
+    "groups": [
+      "german_group"
+    ],
+    "areas": [],
+    "cities": [
+      "erfurt"
+    ],
+    "provinces": [
+      "thuringer_becken_province",
+      "thuringer_wald_province",
+      "saale_province"
+    ],
+    "adj": "Thuringian",
+    "tag": "XAX",
+    "key": "efp_xax_f",
+    "required_location_count": 22
+  },
+  {
+    "zone": "Germany",
+    "name": "Brandenburg March",
+    "tier": 1,
+    "groups": [
+      "german_group"
+    ],
+    "areas": [
+      "brandenburg_area"
+    ],
+    "cities": [
+      "brandenburg"
+    ],
+    "provinces": [],
+    "adj": "Brandenburgian",
+    "tag": "XAY",
+    "key": "efp_xay_f",
+    "required_location_count": 41
+  },
+  {
+    "zone": "Germany",
+    "name": "Holstein League",
+    "tier": 1,
+    "groups": [
+      "german_group"
+    ],
+    "areas": [
+      "holstein_area"
+    ],
+    "cities": [
+      "kiel"
+    ],
+    "provinces": [],
+    "adj": "Holstein",
+    "tag": "XAZ",
+    "key": "efp_xaz_f",
+    "required_location_count": 13
+  },
+  {
+    "zone": "Germany",
+    "name": "Hessian League",
+    "tier": 1,
+    "groups": [
+      "german_group"
+    ],
+    "areas": [
+      "hesse_area"
+    ],
+    "cities": [
+      "kassel"
+    ],
+    "provinces": [],
+    "adj": "Hessian",
+    "tag": "XBA",
+    "key": "efp_xba_f",
+    "required_location_count": 35
+  },
+  {
+    "zone": "Germany",
+    "name": "Main League",
+    "tier": 1,
+    "groups": [
+      "german_group"
+    ],
+    "areas": [],
+    "cities": [
+      "wurzburg",
+      "bamberg"
+    ],
+    "provinces": [
+      "main_franconia_province",
+      "frankische_schweiz_province",
+      "frankenwald_province"
+    ],
+    "adj": "Main-Franconian",
+    "tag": "XBB",
+    "key": "efp_xbb_f",
+    "required_location_count": 21
+  },
+  {
+    "zone": "Germany",
+    "name": "Elbe Union",
+    "tier": 2,
+    "groups": [
+      "german_group"
+    ],
+    "areas": [
+      "brandenburg_area",
+      "upper_saxony_area"
+    ],
+    "cities": [
+      "berlin",
+      "dresden"
+    ],
+    "provinces": [],
+    "adj": "Elbian",
+    "tag": "XBD",
+    "key": "efp_xbd_f",
+    "required_location_count": 90
+  },
+  {
+    "zone": "Germany",
+    "name": "Hanseatic Federation",
+    "tier": 2,
+    "groups": [
+      "german_group"
+    ],
+    "areas": [
+      "holstein_area",
+      "lower_saxony_area",
+      "mecklenburg_area"
+    ],
+    "cities": [
+      "hamburg",
+      "lubeck"
+    ],
+    "provinces": [],
+    "adj": "Hanseatic",
+    "tag": "XBE",
+    "key": "efp_xbe_f",
+    "required_location_count": 82
+  },
+  {
+    "zone": "Germany",
+    "name": "North German Federation",
+    "tier": 3,
+    "groups": [
+      "german_group"
+    ],
+    "areas": [
+      "holstein_area",
+      "lower_saxony_area",
+      "mecklenburg_area",
+      "pomerania_area",
+      "brandenburg_area",
+      "upper_saxony_area",
+      "westphalia_area"
+    ],
+    "cities": [
+      "hamburg",
+      "berlin",
+      "dresden"
+    ],
+    "provinces": [],
+    "adj": "North German",
+    "tag": "XBF",
+    "key": "efp_xbf_f",
+    "required_location_count": 252
+  },
+  {
+    "zone": "Germany",
+    "name": "South German Federation",
+    "tier": 3,
+    "groups": [
+      "german_group"
+    ],
+    "areas": [
+      "swabia_area",
+      "franconia_area",
+      "bavaria_area",
+      "upper_rhine_area",
+      "alsace_area"
+    ],
+    "cities": [
+      "munich",
+      "nuremberg",
+      "stuttgart"
+    ],
+    "provinces": [],
+    "adj": "South German",
+    "tag": "XBG",
+    "key": "efp_xbg_f",
+    "required_location_count": 159
+  },
+  {
+    "zone": "Germany",
+    "name": "Rhenish Federation",
+    "tier": 3,
+    "groups": [
+      "german_group"
+    ],
+    "areas": [
+      "rhineland_area",
+      "upper_rhine_area",
+      "alsace_area",
+      "hesse_area",
+      "westphalia_area"
+    ],
+    "cities": [
+      "cologne",
+      "mainz",
+      "strasbourg"
+    ],
+    "provinces": [],
+    "adj": "Rhenish",
+    "tag": "XBH",
+    "key": "efp_xbh_f",
+    "required_location_count": 161
+  },
+  {
+    "zone": "France",
+    "name": "Norman Union",
+    "tier": 1,
+    "groups": [
+      "french_group",
+      "celtic_group"
+    ],
+    "areas": [
+      "normandy_area"
+    ],
+    "cities": [
+      "rouen"
+    ],
+    "provinces": [],
+    "adj": "Norman",
+    "tag": "XBI",
+    "key": "efp_xbi_f",
+    "required_location_count": 28
+  },
+  {
+    "zone": "France",
+    "name": "Breton Union",
+    "tier": 1,
+    "groups": [
+      "french_group",
+      "celtic_group"
+    ],
+    "areas": [
+      "brittany_area"
+    ],
+    "cities": [
+      "rennes"
+    ],
+    "provinces": [],
+    "adj": "Breton",
+    "tag": "XBJ",
+    "key": "efp_xbj_f",
+    "required_location_count": 27
+  },
+  {
+    "zone": "France",
+    "name": "Burgundian League",
+    "tier": 1,
+    "groups": [
+      "french_group",
+      "celtic_group"
+    ],
+    "areas": [
+      "burgundy_area"
+    ],
+    "cities": [
+      "dijon"
+    ],
+    "provinces": [],
+    "adj": "Burgundian",
+    "tag": "XBL",
+    "key": "efp_xbl_f",
+    "required_location_count": 22
+  },
+  {
+    "zone": "France",
+    "name": "Champenois League",
+    "tier": 1,
+    "groups": [
+      "french_group",
+      "celtic_group"
+    ],
+    "areas": [
+      "champagne_area"
+    ],
+    "cities": [
+      "troyes"
+    ],
+    "provinces": [],
+    "adj": "Champenois",
+    "tag": "XBM",
+    "key": "efp_xbm_f",
+    "required_location_count": 32
+  },
+  {
+    "zone": "France",
+    "name": "Auvergnat Union",
+    "tier": 1,
+    "groups": [
+      "french_group",
+      "celtic_group"
+    ],
+    "areas": [
+      "auvergne_area"
+    ],
+    "cities": [
+      "clermont"
+    ],
+    "provinces": [],
+    "adj": "Auvergnat",
+    "tag": "XBN",
+    "key": "efp_xbn_f",
+    "required_location_count": 22
+  },
+  {
+    "zone": "France",
+    "name": "Provencal Union",
+    "tier": 1,
+    "groups": [
+      "french_group",
+      "celtic_group"
+    ],
+    "areas": [
+      "provence_area"
+    ],
+    "cities": [
+      "aix_en_provence"
+    ],
+    "provinces": [],
+    "adj": "Provencal",
+    "tag": "XBO",
+    "key": "efp_xbo_f",
+    "required_location_count": 23
+  },
+  {
+    "zone": "France",
+    "name": "Gascon League",
+    "tier": 1,
+    "groups": [
+      "french_group",
+      "celtic_group"
+    ],
+    "areas": [
+      "gascony_area"
+    ],
+    "cities": [
+      "auch"
+    ],
+    "provinces": [],
+    "adj": "Gascon",
+    "tag": "XBP",
+    "key": "efp_xbp_f",
+    "required_location_count": 26
+  },
+  {
+    "zone": "France",
+    "name": "Armorican Union",
+    "tier": 2,
+    "groups": [
+      "french_group",
+      "celtic_group"
+    ],
+    "areas": [
+      "brittany_area",
+      "anjou_area",
+      "poitou_area"
+    ],
+    "cities": [
+      "rennes",
+      "nantes",
+      "angers"
+    ],
+    "provinces": [],
+    "adj": "Armorican",
+    "tag": "XBQ",
+    "key": "efp_xbq_f",
+    "required_location_count": 73
+  },
+  {
+    "zone": "France",
+    "name": "Northern French League",
+    "tier": 2,
+    "groups": [
+      "french_group",
+      "celtic_group"
+    ],
+    "areas": [
+      "normandy_area",
+      "picardy_area",
+      "ile_de_france_area",
+      "champagne_area",
+      "orleanais_area"
+    ],
+    "cities": [
+      "paris",
+      "rouen",
+      "troyes"
+    ],
+    "provinces": [],
+    "adj": "North French",
+    "tag": "XBR",
+    "key": "efp_xbr_f",
+    "required_location_count": 129
+  },
+  {
+    "zone": "France",
+    "name": "Aquitanian Crown",
+    "tier": 2,
+    "groups": [
+      "french_group",
+      "celtic_group"
+    ],
+    "areas": [
+      "guyenne_area",
+      "gascony_area",
+      "poitou_area",
+      "auvergne_area"
+    ],
+    "cities": [
+      "bordeaux",
+      "poitiers"
+    ],
+    "provinces": [],
+    "adj": "Aquitanian",
+    "tag": "XBS",
+    "key": "efp_xbs_f",
+    "required_location_count": 103
+  },
+  {
+    "zone": "France",
+    "name": "Burgundian Union",
+    "tier": 2,
+    "groups": [
+      "french_group",
+      "celtic_group"
+    ],
+    "areas": [
+      "burgundy_area",
+      "franche_comte_area",
+      "lorraine_area",
+      "champagne_area"
+    ],
+    "cities": [
+      "dijon",
+      "besancon",
+      "nancy"
+    ],
+    "provinces": [],
+    "adj": "Burgundian",
+    "tag": "XBT",
+    "key": "efp_xbt_f",
+    "required_location_count": 95
+  },
+  {
+    "zone": "France",
+    "name": "Frankish Empire",
+    "tier": 4,
+    "groups": [
+      "french_group",
+      "celtic_group",
+      "german_group",
+      "netherlandish_group"
+    ],
+    "areas": [
+      "ile_de_france_area",
+      "orleanais_area",
+      "champagne_area",
+      "picardy_area",
+      "normandy_area",
+      "anjou_area",
+      "poitou_area",
+      "guyenne_area",
+      "gascony_area",
+      "auvergne_area",
+      "burgundy_area",
+      "franche_comte_area",
+      "lorraine_area",
+      "lyonnais_area",
+      "languedoc_area",
+      "provence_area",
+      "brabant_area",
+      "flanders_area",
+      "wallonia_area",
+      "rhineland_area",
+      "upper_rhine_area",
+      "alsace_area",
+      "hesse_area",
+      "westphalia_area",
+      "franconia_area"
+    ],
+    "cities": [
+      "paris",
+      "aachen",
+      "dijon"
+    ],
+    "provinces": [],
+    "adj": "Frankish",
+    "tag": "XBU",
+    "key": "efp_xbu_f",
+    "required_location_count": 649
+  },
+  {
+    "zone": "Low Countries",
+    "name": "Brabantine League",
+    "tier": 1,
+    "groups": [
+      "netherlandish_group",
+      "german_group",
+      "french_group"
+    ],
+    "areas": [
+      "brabant_area"
+    ],
+    "cities": [
+      "brussels"
+    ],
+    "provinces": [],
+    "adj": "Brabantine",
+    "tag": "XBV",
+    "key": "efp_xbv_f",
+    "required_location_count": 19
+  },
+  {
+    "zone": "Low Countries",
+    "name": "Flemish League",
+    "tier": 1,
+    "groups": [
+      "netherlandish_group",
+      "german_group",
+      "french_group"
+    ],
+    "areas": [
+      "flanders_area"
+    ],
+    "cities": [
+      "bruges"
+    ],
+    "provinces": [],
+    "adj": "Flemish",
+    "tag": "XBW",
+    "key": "efp_xbw_f",
+    "required_location_count": 15
+  },
+  {
+    "zone": "Low Countries",
+    "name": "Hollandic League",
+    "tier": 1,
+    "groups": [
+      "netherlandish_group",
+      "german_group",
+      "french_group"
+    ],
+    "areas": [
+      "holland_area"
+    ],
+    "cities": [
+      "amsterdam"
+    ],
+    "provinces": [],
+    "adj": "Hollandic",
+    "tag": "XBX",
+    "key": "efp_xbx_f",
+    "required_location_count": 19
+  },
+  {
+    "zone": "Low Countries",
+    "name": "Frisian Union",
+    "tier": 1,
+    "groups": [
+      "netherlandish_group",
+      "german_group",
+      "french_group"
+    ],
+    "areas": [
+      "friesland_area"
+    ],
+    "cities": [
+      "leeuwarden"
+    ],
+    "provinces": [],
+    "adj": "Frisian",
+    "tag": "XBY",
+    "key": "efp_xby_f",
+    "required_location_count": 19
+  },
+  {
+    "zone": "Low Countries",
+    "name": "United Netherlands",
+    "tier": 3,
+    "groups": [
+      "netherlandish_group",
+      "german_group",
+      "french_group"
+    ],
+    "areas": [
+      "brabant_area",
+      "flanders_area",
+      "holland_area",
+      "friesland_area",
+      "wallonia_area"
+    ],
+    "cities": [
+      "brussels",
+      "amsterdam",
+      "bruges"
+    ],
+    "provinces": [],
+    "adj": "Netherlandish",
+    "tag": "XBZ",
+    "key": "efp_xbz_f",
+    "required_location_count": 95
+  },
+  {
+    "zone": "Low Countries",
+    "name": "Burgundian Empire",
+    "tier": 4,
+    "groups": [
+      "netherlandish_group",
+      "german_group",
+      "french_group",
+      "french_group",
+      "celtic_group"
+    ],
+    "areas": [
+      "brabant_area",
+      "flanders_area",
+      "holland_area",
+      "friesland_area",
+      "wallonia_area",
+      "lorraine_area",
+      "burgundy_area",
+      "franche_comte_area",
+      "champagne_area",
+      "rhineland_area",
+      "alsace_area"
+    ],
+    "cities": [
+      "brussels",
+      "dijon",
+      "aachen"
+    ],
+    "provinces": [],
+    "adj": "Burgundian",
+    "tag": "XCA",
+    "key": "efp_xca_f",
+    "required_location_count": 238
+  },
+  {
+    "zone": "Iberia",
+    "name": "Asturian League",
+    "tier": 1,
+    "groups": [
+      "iberian_group"
+    ],
+    "areas": [],
+    "cities": [
+      "oviedo"
+    ],
+    "provinces": [
+      "east_asturias_province",
+      "west_asturias_province"
+    ],
+    "adj": "Asturian",
+    "tag": "XCB",
+    "key": "efp_xcb_f",
+    "required_location_count": 9
+  },
+  {
+    "zone": "Iberia",
+    "name": "Barcelona League",
+    "tier": 1,
+    "groups": [
+      "iberian_group"
+    ],
+    "areas": [],
+    "cities": [
+      "barcelona"
+    ],
+    "provinces": [
+      "barcelona_province",
+      "girona_province",
+      "osona_province"
+    ],
+    "adj": "Barcelonan",
+    "tag": "XCC",
+    "key": "efp_xcc_f",
+    "required_location_count": 14
+  },
+  {
+    "zone": "Iberia",
+    "name": "Beiran Union",
+    "tier": 1,
+    "groups": [
+      "iberian_group"
+    ],
+    "areas": [],
+    "cities": [
+      "coimbra"
+    ],
+    "provinces": [
+      "beira_alta_province",
+      "beira_baixa_province",
+      "beira_litoral_province"
+    ],
+    "adj": "Beiran",
+    "tag": "XCD",
+    "key": "efp_xcd_f",
+    "required_location_count": 20
+  },
+  {
+    "zone": "Iberia",
+    "name": "Algarvian League",
+    "tier": 1,
+    "groups": [
+      "iberian_group"
+    ],
+    "areas": [],
+    "cities": [
+      "faro"
+    ],
+    "provinces": [
+      "algarve_province",
+      "baixo_alentejo_province"
+    ],
+    "adj": "Algarvian",
+    "tag": "XCE",
+    "key": "efp_xce_f",
+    "required_location_count": 13
+  },
+  {
+    "zone": "Iberia",
+    "name": "Castile-Leon",
+    "tier": 3,
+    "groups": [
+      "iberian_group"
+    ],
+    "areas": [
+      "castile_area",
+      "leon_area",
+      "galicia_area",
+      "extremadura_area",
+      "toledo_area"
+    ],
+    "cities": [
+      "toledo",
+      "burgos",
+      "leon"
+    ],
+    "provinces": [],
+    "adj": "Castilian-Leonese",
+    "tag": "XCF",
+    "key": "efp_xcf_f",
+    "required_location_count": 202
+  },
+  {
+    "zone": "Iberia",
+    "name": "Aragonese Crown",
+    "tier": 3,
+    "groups": [
+      "iberian_group"
+    ],
+    "areas": [
+      "aragon_area",
+      "catalonia_area",
+      "valencia_area",
+      "balearics_area",
+      "sardinia_area",
+      "sicily_area"
+    ],
+    "cities": [
+      "zaragoza",
+      "barcelona",
+      "valencia"
+    ],
+    "provinces": [],
+    "adj": "Aragonese",
+    "tag": "XCJ",
+    "key": "efp_xcj_f",
+    "required_location_count": 139
+  },
+  {
+    "zone": "Iberia",
+    "name": "Lusitanian Union",
+    "tier": 3,
+    "groups": [
+      "iberian_group"
+    ],
+    "areas": [
+      "north_portugal_area",
+      "south_portugal_area",
+      "galicia_area",
+      "leon_area"
+    ],
+    "cities": [
+      "lisbon",
+      "porto",
+      "santiago_compostela"
+    ],
+    "provinces": [],
+    "adj": "Lusitanian",
+    "tag": "XCK",
+    "key": "efp_xck_f",
+    "required_location_count": 133
+  },
+  {
+    "zone": "British Isles",
+    "name": "Mercian League",
+    "tier": 1,
+    "groups": [
+      "british_group",
+      "hibernian_group",
+      "celtic_group",
+      "scottish_group"
+    ],
+    "areas": [
+      "midlands_area"
+    ],
+    "cities": [
+      "birmingham"
+    ],
+    "provinces": [],
+    "adj": "Mercian",
+    "tag": "XCL",
+    "key": "efp_xcl_f",
+    "required_location_count": 33
+  },
+  {
+    "zone": "British Isles",
+    "name": "West Saxon Union",
+    "tier": 1,
+    "groups": [
+      "british_group",
+      "hibernian_group",
+      "celtic_group",
+      "scottish_group"
+    ],
+    "areas": [
+      "west_country_area"
+    ],
+    "cities": [
+      "winchester"
+    ],
+    "provinces": [
+      "hampshire_province"
+    ],
+    "adj": "West Saxon",
+    "tag": "XCM",
+    "key": "efp_xcm_f",
+    "required_location_count": 34
+  },
+  {
+    "zone": "British Isles",
+    "name": "Gwynedd Union",
+    "tier": 1,
+    "groups": [
+      "british_group",
+      "hibernian_group",
+      "celtic_group",
+      "scottish_group"
+    ],
+    "areas": [],
+    "cities": [
+      "carnarvon"
+    ],
+    "provinces": [
+      "gwynedd_province",
+      "powys_province"
+    ],
+    "adj": "Gwynedd",
+    "tag": "XCN",
+    "key": "efp_xcn_f",
+    "required_location_count": 12
+  },
+  {
+    "zone": "British Isles",
+    "name": "Leinster Union",
+    "tier": 1,
+    "groups": [
+      "british_group",
+      "hibernian_group",
+      "celtic_group",
+      "scottish_group"
+    ],
+    "areas": [
+      "leinster_area"
+    ],
+    "cities": [
+      "dublin"
+    ],
+    "provinces": [],
+    "adj": "Leinster",
+    "tag": "XCO",
+    "key": "efp_xco_f",
+    "required_location_count": 24
+  },
+  {
+    "zone": "British Isles",
+    "name": "United Isles",
+    "tier": 4,
+    "groups": [
+      "british_group",
+      "hibernian_group",
+      "celtic_group",
+      "scottish_group"
+    ],
+    "areas": [
+      "home_counties_area",
+      "midlands_area",
+      "northumbria_area",
+      "east_anglia_area",
+      "west_country_area",
+      "scottish_highlands_area",
+      "hebrides_area",
+      "scottish_lowlands_area",
+      "wales_area",
+      "leinster_area",
+      "ulster_area",
+      "connaught_area",
+      "munster_area"
+    ],
+    "cities": [
+      "london",
+      "edinburgh",
+      "dublin"
+    ],
+    "provinces": [],
+    "adj": "Insular",
+    "tag": "XCQ",
+    "key": "efp_xcq_f",
+    "required_location_count": 359
+  },
+  {
+    "zone": "Central Europe",
+    "name": "Tyrolean Union",
+    "tier": 1,
+    "groups": [
+      "german_group",
+      "swiss_group",
+      "french_group",
+      "italian_group"
+    ],
+    "areas": [
+      "tirol_area"
+    ],
+    "cities": [
+      "innsbruck"
+    ],
+    "provinces": [],
+    "adj": "Tyrolean",
+    "tag": "XCR",
+    "key": "efp_xcr_f",
+    "required_location_count": 32
+  },
+  {
+    "zone": "Central Europe",
+    "name": "Moravian League",
+    "tier": 1,
+    "groups": [
+      "german_group",
+      "bohemian_group",
+      "hungarian_group",
+      "carpathian_group"
+    ],
+    "areas": [
+      "moravia_area"
+    ],
+    "cities": [
+      "brno"
+    ],
+    "provinces": [],
+    "adj": "Moravian",
+    "tag": "XCS",
+    "key": "efp_xcs_f",
+    "required_location_count": 16
+  },
+  {
+    "zone": "Central Europe",
+    "name": "Transdanubian League",
+    "tier": 1,
+    "groups": [
+      "german_group",
+      "bohemian_group",
+      "hungarian_group",
+      "carpathian_group"
+    ],
+    "areas": [
+      "transdanubia_area"
+    ],
+    "cities": [
+      "fehervar"
+    ],
+    "provinces": [],
+    "adj": "Transdanubian",
+    "tag": "XCU",
+    "key": "efp_xcu_f",
+    "required_location_count": 33
+  },
+  {
+    "zone": "Central Europe",
+    "name": "Alpine Confederation",
+    "tier": 3,
+    "groups": [
+      "german_group",
+      "swiss_group",
+      "french_group",
+      "italian_group"
+    ],
+    "areas": [
+      "central_switzerland_area",
+      "eastern_switzerland_area",
+      "western_switzerland_area",
+      "tirol_area",
+      "salzburg_area",
+      "carinthia_area",
+      "savoy_area"
+    ],
+    "cities": [
+      "bern",
+      "innsbruck",
+      "chambery"
+    ],
+    "provinces": [],
+    "adj": "Alpine",
+    "tag": "XCV",
+    "key": "efp_xcv_f",
+    "required_location_count": 139
+  },
+  {
+    "zone": "Central Europe",
+    "name": "Alpine Empire",
+    "tier": 4,
+    "groups": [
+      "german_group",
+      "swiss_group",
+      "french_group",
+      "italian_group"
+    ],
+    "areas": [
+      "central_switzerland_area",
+      "eastern_switzerland_area",
+      "western_switzerland_area",
+      "tirol_area",
+      "salzburg_area",
+      "carinthia_area",
+      "savoy_area",
+      "austria_area",
+      "upper_austria_area",
+      "styria_area",
+      "piemonte_area",
+      "lombardy_area"
+    ],
+    "cities": [
+      "bern",
+      "innsbruck",
+      "vienna",
+      "milano"
+    ],
+    "provinces": [],
+    "adj": "Alpine",
+    "tag": "XCW",
+    "key": "efp_xcw_f",
+    "required_location_count": 267
+  },
+  {
+    "zone": "Central Europe",
+    "name": "Danubian Union",
+    "tier": 3,
+    "groups": [
+      "german_group",
+      "bohemian_group",
+      "hungarian_group",
+      "carpathian_group"
+    ],
+    "areas": [
+      "austria_area",
+      "upper_austria_area",
+      "styria_area",
+      "carinthia_area",
+      "bohemia_area",
+      "moravia_area"
+    ],
+    "cities": [
+      "vienna",
+      "prague",
+      "brno"
+    ],
+    "provinces": [],
+    "adj": "Danubian",
+    "tag": "XCX",
+    "key": "efp_xcx_f",
+    "required_location_count": 123
+  },
+  {
+    "zone": "Central Europe",
+    "name": "Danubian Empire",
+    "tier": 4,
+    "groups": [
+      "german_group",
+      "bohemian_group",
+      "hungarian_group",
+      "carpathian_group"
+    ],
+    "areas": [
+      "austria_area",
+      "upper_austria_area",
+      "styria_area",
+      "carinthia_area",
+      "bohemia_area",
+      "moravia_area",
+      "slovakia_area",
+      "north_alfold_area",
+      "south_alfold_area",
+      "transdanubia_area",
+      "transylvania_area"
+    ],
+    "cities": [
+      "vienna",
+      "prague",
+      "buda"
+    ],
+    "provinces": [],
+    "adj": "Danubian",
+    "tag": "XCY",
+    "key": "efp_xcy_f",
+    "required_location_count": 306
+  },
+  {
+    "zone": "British Isles",
+    "name": "Gaelic Commonwealth",
+    "tier": 3,
+    "groups": [
+      "british_group",
+      "hibernian_group",
+      "celtic_group",
+      "scottish_group"
+    ],
+    "areas": [
+      "leinster_area",
+      "ulster_area",
+      "connaught_area",
+      "munster_area",
+      "hebrides_area",
+      "scottish_highlands_area",
+      "scottish_lowlands_area"
+    ],
+    "cities": [
+      "dublin",
+      "edinburgh"
+    ],
+    "provinces": [],
+    "adj": "Gaelic",
+    "tag": "XCZ",
+    "key": "efp_xcz_f",
+    "required_location_count": 171
+  },
+  {
+    "zone": "Central Europe",
+    "name": "Pannonian Union",
+    "tier": 2,
+    "groups": [
+      "german_group",
+      "bohemian_group",
+      "hungarian_group",
+      "carpathian_group"
+    ],
+    "areas": [
+      "transdanubia_area",
+      "north_alfold_area",
+      "south_alfold_area"
+    ],
+    "cities": [
+      "buda",
+      "fehervar"
+    ],
+    "provinces": [],
+    "adj": "Pannonian",
+    "tag": "XDB",
+    "key": "efp_xdb_f",
+    "required_location_count": 90
+  },
+  {
+    "zone": "Eastern Europe",
+    "name": "Greater Polish League",
+    "tier": 1,
+    "groups": [
+      "polish_group",
+      "lithuanian_group",
+      "baltic_group",
+      "finnic_group"
+    ],
+    "areas": [
+      "greater_poland_area"
+    ],
+    "cities": [
+      "poznan"
+    ],
+    "provinces": [],
+    "adj": "Greater Polish",
+    "tag": "XDC",
+    "key": "efp_xdc_f",
+    "required_location_count": 35
+  },
+  {
+    "zone": "Eastern Europe",
+    "name": "Lesser Polish League",
+    "tier": 1,
+    "groups": [
+      "polish_group",
+      "lithuanian_group",
+      "baltic_group",
+      "finnic_group"
+    ],
+    "areas": [
+      "lesser_poland_area"
+    ],
+    "cities": [
+      "krakow"
+    ],
+    "provinces": [],
+    "adj": "Lesser Polish",
+    "tag": "XDD",
+    "key": "efp_xdd_f",
+    "required_location_count": 40
+  },
+  {
+    "zone": "Eastern Europe",
+    "name": "Prussian League",
+    "tier": 1,
+    "groups": [
+      "polish_group",
+      "lithuanian_group",
+      "baltic_group",
+      "finnic_group",
+      "german_group"
+    ],
+    "areas": [
+      "prussia_area"
+    ],
+    "cities": [
+      "konigsberg"
+    ],
+    "provinces": [],
+    "adj": "Prussian",
+    "tag": "XDE",
+    "key": "efp_xde_f",
+    "required_location_count": 47
+  },
+  {
+    "zone": "Eastern Europe",
+    "name": "Livonian League",
+    "tier": 1,
+    "groups": [
+      "polish_group",
+      "lithuanian_group",
+      "baltic_group",
+      "finnic_group"
+    ],
+    "areas": [
+      "baltic_area"
+    ],
+    "cities": [
+      "riga"
+    ],
+    "provinces": [],
+    "adj": "Livonian",
+    "tag": "XDF",
+    "key": "efp_xdf_f",
+    "required_location_count": 59
+  },
+  {
+    "zone": "Eastern Europe",
+    "name": "Lithuanian Crown",
+    "tier": 2,
+    "groups": [
+      "polish_group",
+      "lithuanian_group",
+      "baltic_group",
+      "finnic_group"
+    ],
+    "areas": [
+      "lithuania_area",
+      "samogitia_area"
+    ],
+    "cities": [
+      "vilnius",
+      "kaunas"
+    ],
+    "provinces": [],
+    "adj": "Lithuanian",
+    "tag": "XDH",
+    "key": "efp_xdh_f",
+    "required_location_count": 60
+  },
+  {
+    "zone": "Eastern Europe",
+    "name": "Baltic Federation",
+    "tier": 2,
+    "groups": [
+      "polish_group",
+      "lithuanian_group",
+      "baltic_group",
+      "finnic_group",
+      "german_group"
+    ],
+    "areas": [
+      "baltic_area",
+      "prussia_area",
+      "samogitia_area"
+    ],
+    "cities": [
+      "riga",
+      "konigsberg"
+    ],
+    "provinces": [],
+    "adj": "Baltic",
+    "tag": "XDI",
+    "key": "efp_xdi_f",
+    "required_location_count": 122
+  },
+  {
+    "zone": "Eastern Europe",
+    "name": "Baltic Commonwealth",
+    "tier": 3,
+    "groups": [
+      "polish_group",
+      "lithuanian_group",
+      "baltic_group",
+      "finnic_group",
+      "german_group"
+    ],
+    "areas": [
+      "baltic_area",
+      "prussia_area",
+      "samogitia_area",
+      "lithuania_area"
+    ],
+    "cities": [
+      "riga",
+      "konigsberg",
+      "vilnius"
+    ],
+    "provinces": [],
+    "adj": "Baltic",
+    "tag": "XDJ",
+    "key": "efp_xdj_f",
+    "required_location_count": 166
+  },
+  {
+    "zone": "Eastern Europe",
+    "name": "Baltic-Ruthenian Empire",
+    "tier": 4,
+    "groups": [
+      "polish_group",
+      "lithuanian_group",
+      "baltic_group",
+      "finnic_group",
+      "russian_group"
+    ],
+    "areas": [
+      "baltic_area",
+      "prussia_area",
+      "samogitia_area",
+      "lithuania_area",
+      "central_poland_area",
+      "greater_poland_area",
+      "lesser_poland_area",
+      "mazovia_area",
+      "silesia_area",
+      "black_ruthenia_area",
+      "white_ruthenia_area",
+      "polesia_area",
+      "volhynia_area",
+      "red_ruthenia_area",
+      "right_bank_ukraine_area",
+      "left_bank_ukraine_area",
+      "podolia_area",
+      "severia_area"
+    ],
+    "cities": [
+      "krakow",
+      "warsaw",
+      "vilnius",
+      "kyiv",
+      "riga"
+    ],
+    "provinces": [],
+    "adj": "Baltic-Ruthenian",
+    "tag": "XDK",
+    "key": "efp_xdk_f",
+    "required_location_count": 653
+  },
+  {
+    "zone": "Eastern Europe",
+    "name": "Vladimir-Suzdal League",
+    "tier": 1,
+    "groups": [
+      "russian_group"
+    ],
+    "areas": [
+      "vladimir_area",
+      "suzdal_area"
+    ],
+    "cities": [
+      "vladimir",
+      "suzdal"
+    ],
+    "provinces": [],
+    "adj": "Vladimir-Suzdalian",
+    "tag": "XDL",
+    "key": "efp_xdl_f",
+    "required_location_count": 33
+  },
+  {
+    "zone": "Eastern Europe",
+    "name": "Upper Volga League",
+    "tier": 1,
+    "groups": [
+      "russian_group"
+    ],
+    "areas": [
+      "tver_area",
+      "yaroslavl_area"
+    ],
+    "cities": [
+      "tver",
+      "yaroslavl"
+    ],
+    "provinces": [],
+    "adj": "Upper Volgan",
+    "tag": "XDO",
+    "key": "efp_xdo_f",
+    "required_location_count": 48
+  },
+  {
+    "zone": "Eastern Europe",
+    "name": "Oka League",
+    "tier": 1,
+    "groups": [
+      "russian_group"
+    ],
+    "areas": [
+      "oka_area",
+      "ryazan_area"
+    ],
+    "cities": [
+      "ryazan"
+    ],
+    "provinces": [],
+    "adj": "Okan",
+    "tag": "XDP",
+    "key": "efp_xdp_f",
+    "required_location_count": 80
+  },
+  {
+    "zone": "Eastern Europe",
+    "name": "Novgorod League",
+    "tier": 1,
+    "groups": [
+      "russian_group"
+    ],
+    "areas": [
+      "east_novgorod_area"
+    ],
+    "cities": [
+      "novgorod"
+    ],
+    "provinces": [],
+    "adj": "Novgorodian",
+    "tag": "XDQ",
+    "key": "efp_xdq_f",
+    "required_location_count": 50
+  },
+  {
+    "zone": "Eastern Europe",
+    "name": "Pomor League",
+    "tier": 1,
+    "groups": [
+      "russian_group"
+    ],
+    "areas": [
+      "pomorye_area"
+    ],
+    "cities": [
+      "kargopol"
+    ],
+    "provinces": [],
+    "adj": "Pomor",
+    "tag": "XDR",
+    "key": "efp_xdr_f",
+    "required_location_count": 37
+  },
+  {
+    "zone": "Eastern Europe",
+    "name": "Muscovite Union",
+    "tier": 2,
+    "groups": [
+      "russian_group"
+    ],
+    "areas": [
+      "moscow_area",
+      "tver_area",
+      "vladimir_area",
+      "suzdal_area",
+      "oka_area",
+      "ryazan_area"
+    ],
+    "cities": [
+      "moscow",
+      "tver",
+      "vladimir"
+    ],
+    "provinces": [],
+    "adj": "Muscovite",
+    "tag": "XDS",
+    "key": "efp_xds_f",
+    "required_location_count": 161
+  },
+  {
+    "zone": "Eastern Europe",
+    "name": "Novgorodian Union",
+    "tier": 2,
+    "groups": [
+      "russian_group"
+    ],
+    "areas": [
+      "west_novgorod_area",
+      "east_novgorod_area",
+      "beloozero_area",
+      "pomorye_area"
+    ],
+    "cities": [
+      "novgorod",
+      "beloozero"
+    ],
+    "provinces": [],
+    "adj": "Novgorodian",
+    "tag": "XDT",
+    "key": "efp_xdt_f",
+    "required_location_count": 177
+  },
+  {
+    "zone": "Eastern Europe",
+    "name": "Volga Union",
+    "tier": 2,
+    "groups": [
+      "russian_group"
+    ],
+    "areas": [
+      "nizhny_novgorod_area",
+      "samara_area",
+      "suzdal_area",
+      "yaroslavl_area"
+    ],
+    "cities": [
+      "nizhny_novgorod",
+      "yaroslavl"
+    ],
+    "provinces": [],
+    "adj": "Volgan",
+    "tag": "XDU",
+    "key": "efp_xdu_f",
+    "required_location_count": 110
+  },
+  {
+    "zone": "Eastern Europe",
+    "name": "Central Rus",
+    "tier": 3,
+    "groups": [
+      "russian_group"
+    ],
+    "areas": [
+      "moscow_area",
+      "tver_area",
+      "vladimir_area",
+      "suzdal_area",
+      "oka_area",
+      "ryazan_area",
+      "smolensk_area",
+      "nizhny_novgorod_area",
+      "yaroslavl_area"
+    ],
+    "cities": [
+      "moscow",
+      "tver",
+      "vladimir"
+    ],
+    "provinces": [],
+    "adj": "Central Russian",
+    "tag": "XDV",
+    "key": "efp_xdv_f",
+    "required_location_count": 265
+  },
+  {
+    "zone": "Eastern Europe",
+    "name": "Northern Rus",
+    "tier": 3,
+    "groups": [
+      "russian_group"
+    ],
+    "areas": [
+      "west_novgorod_area",
+      "east_novgorod_area",
+      "beloozero_area",
+      "pomorye_area",
+      "arkhangelsk_area",
+      "totma_area",
+      "tver_area",
+      "yaroslavl_area"
+    ],
+    "cities": [
+      "novgorod",
+      "beloozero",
+      "tver"
+    ],
+    "provinces": [],
+    "adj": "North Russian",
+    "tag": "XDW",
+    "key": "efp_xdw_f",
+    "required_location_count": 293
+  },
+  {
+    "zone": "Eastern Europe",
+    "name": "Southern Rus",
+    "tier": 3,
+    "groups": [
+      "russian_group"
+    ],
+    "areas": [
+      "moscow_area",
+      "ryazan_area",
+      "oka_area",
+      "tambov_area",
+      "samara_area",
+      "nizhny_novgorod_area",
+      "severia_area"
+    ],
+    "cities": [
+      "moscow",
+      "ryazan",
+      "nizhny_novgorod"
+    ],
+    "provinces": [],
+    "adj": "South Russian",
+    "tag": "XDX",
+    "key": "efp_xdx_f",
+    "required_location_count": 259
+  },
+  {
+    "zone": "Eastern Europe",
+    "name": "Volhynian League",
+    "tier": 1,
+    "groups": [
+      "russian_group"
+    ],
+    "areas": [
+      "volhynia_area"
+    ],
+    "cities": [
+      "lutsk"
+    ],
+    "provinces": [],
+    "adj": "Volhynian",
+    "tag": "XDY",
+    "key": "efp_xdy_f",
+    "required_location_count": 30
+  },
+  {
+    "zone": "Eastern Europe",
+    "name": "Podolian League",
+    "tier": 1,
+    "groups": [
+      "russian_group"
+    ],
+    "areas": [
+      "podolia_area"
+    ],
+    "cities": [
+      "kamianets_podilskyi"
+    ],
+    "provinces": [],
+    "adj": "Podolian",
+    "tag": "XDZ",
+    "key": "efp_xdz_f",
+    "required_location_count": 25
+  },
+  {
+    "zone": "Eastern Europe",
+    "name": "Severian League",
+    "tier": 1,
+    "groups": [
+      "russian_group"
+    ],
+    "areas": [
+      "severia_area"
+    ],
+    "cities": [
+      "chernihiv"
+    ],
+    "provinces": [],
+    "adj": "Severian",
+    "tag": "XEA",
+    "key": "efp_xea_f",
+    "required_location_count": 39
+  },
+  {
+    "zone": "Eastern Europe",
+    "name": "Dnieper Union",
+    "tier": 2,
+    "groups": [
+      "russian_group"
+    ],
+    "areas": [
+      "right_bank_ukraine_area",
+      "left_bank_ukraine_area",
+      "severia_area"
+    ],
+    "cities": [
+      "kyiv",
+      "chernihiv"
+    ],
+    "provinces": [],
+    "adj": "Dnieper",
+    "tag": "XEB",
+    "key": "efp_xeb_f",
+    "required_location_count": 101
+  },
+  {
+    "zone": "Eastern Europe",
+    "name": "Galician-Volhynian Crown",
+    "tier": 2,
+    "groups": [
+      "russian_group"
+    ],
+    "areas": [
+      "red_ruthenia_area",
+      "volhynia_area",
+      "podolia_area"
+    ],
+    "cities": [
+      "lviv",
+      "lutsk"
+    ],
+    "provinces": [],
+    "adj": "Galician-Volhynian",
+    "tag": "XEC",
+    "key": "efp_xec_f",
+    "required_location_count": 91
+  },
+  {
+    "zone": "Eastern Europe",
+    "name": "Ruthenian Empire",
+    "tier": 4,
+    "groups": [
+      "russian_group"
+    ],
+    "areas": [
+      "black_ruthenia_area",
+      "white_ruthenia_area",
+      "polesia_area",
+      "volhynia_area",
+      "red_ruthenia_area",
+      "right_bank_ukraine_area",
+      "left_bank_ukraine_area",
+      "podolia_area",
+      "severia_area",
+      "smolensk_area",
+      "ryazan_area",
+      "moldavia_area"
+    ],
+    "cities": [
+      "kyiv",
+      "lviv",
+      "smolensk"
+    ],
+    "provinces": [],
+    "adj": "Ruthenian",
+    "tag": "XED",
+    "key": "efp_xed_f",
+    "required_location_count": 456
+  },
+  {
+    "zone": "Balkans",
+    "name": "Bosnian League",
+    "tier": 1,
+    "groups": [
+      "south_slavic_group",
+      "greek_group",
+      "romanian_group",
+      "carpathian_group"
+    ],
+    "areas": [
+      "bosnia_area"
+    ],
+    "cities": [
+      "vrhbosna"
+    ],
+    "provinces": [],
+    "adj": "Bosnian",
+    "cultures": [
+      "albanian"
+    ],
+    "tag": "XEE",
+    "key": "efp_xee_f",
+    "required_location_count": 33
+  },
+  {
+    "zone": "Balkans",
+    "name": "Slavonian League",
+    "tier": 1,
+    "groups": [
+      "south_slavic_group",
+      "greek_group",
+      "romanian_group",
+      "carpathian_group"
+    ],
+    "areas": [
+      "slavonia_area"
+    ],
+    "cities": [
+      "osijek"
+    ],
+    "provinces": [],
+    "adj": "Slavonian",
+    "cultures": [
+      "albanian"
+    ],
+    "tag": "XEF",
+    "key": "efp_xef_f",
+    "required_location_count": 18
+  },
+  {
+    "zone": "Balkans",
+    "name": "Macedonian League",
+    "tier": 1,
+    "groups": [
+      "south_slavic_group",
+      "greek_group",
+      "romanian_group",
+      "carpathian_group"
+    ],
+    "areas": [
+      "macedonia_area"
+    ],
+    "cities": [
+      "skopje"
+    ],
+    "provinces": [],
+    "adj": "Macedonian",
+    "cultures": [
+      "albanian"
+    ],
+    "tag": "XEG",
+    "key": "efp_xeg_f",
+    "required_location_count": 55
+  },
+  {
+    "zone": "Balkans",
+    "name": "Morean League",
+    "tier": 1,
+    "groups": [
+      "south_slavic_group",
+      "greek_group",
+      "romanian_group",
+      "carpathian_group"
+    ],
+    "areas": [
+      "morea_area"
+    ],
+    "cities": [
+      "mystras"
+    ],
+    "provinces": [],
+    "adj": "Morean",
+    "cultures": [
+      "albanian"
+    ],
+    "tag": "XEI",
+    "key": "efp_xei_f",
+    "required_location_count": 27
+  },
+  {
+    "zone": "Balkans",
+    "name": "Wallachian Union",
+    "tier": 1,
+    "groups": [
+      "south_slavic_group",
+      "greek_group",
+      "romanian_group",
+      "carpathian_group"
+    ],
+    "areas": [
+      "wallachia_area"
+    ],
+    "cities": [
+      "targoviste"
+    ],
+    "provinces": [],
+    "adj": "Wallachian",
+    "cultures": [
+      "albanian"
+    ],
+    "tag": "XEJ",
+    "key": "efp_xej_f",
+    "required_location_count": 47
+  },
+  {
+    "zone": "Balkans",
+    "name": "Danubian Principalities",
+    "tier": 2,
+    "groups": [
+      "south_slavic_group",
+      "greek_group",
+      "romanian_group",
+      "carpathian_group"
+    ],
+    "areas": [
+      "wallachia_area",
+      "moldavia_area"
+    ],
+    "cities": [
+      "targoviste",
+      "suceava"
+    ],
+    "provinces": [],
+    "adj": "Danubian",
+    "cultures": [
+      "albanian"
+    ],
+    "tag": "XEK",
+    "key": "efp_xek_f",
+    "required_location_count": 104
+  },
+  {
+    "zone": "Balkans",
+    "name": "Illyrian League",
+    "tier": 2,
+    "groups": [
+      "south_slavic_group",
+      "greek_group",
+      "romanian_group",
+      "carpathian_group"
+    ],
+    "areas": [
+      "slavonia_area",
+      "croatia_area",
+      "bosnia_area"
+    ],
+    "cities": [
+      "zagreb",
+      "vrhbosna"
+    ],
+    "provinces": [],
+    "adj": "Illyrian",
+    "cultures": [
+      "albanian"
+    ],
+    "tag": "XEL",
+    "key": "efp_xel_f",
+    "required_location_count": 76
+  },
+  {
+    "zone": "Balkans",
+    "name": "Aegean League",
+    "tier": 2,
+    "groups": [
+      "south_slavic_group",
+      "greek_group",
+      "romanian_group",
+      "carpathian_group"
+    ],
+    "areas": [
+      "morea_area",
+      "aegean_archipelago_area"
+    ],
+    "cities": [
+      "athens",
+      "mystras"
+    ],
+    "provinces": [
+      "attica_province"
+    ],
+    "adj": "Aegean",
+    "cultures": [
+      "albanian"
+    ],
+    "tag": "XEM",
+    "key": "efp_xem_f",
+    "required_location_count": 64
+  },
+  {
+    "zone": "Balkans",
+    "name": "Illyrian Union",
+    "tier": 3,
+    "groups": [
+      "south_slavic_group",
+      "greek_group",
+      "romanian_group",
+      "carpathian_group"
+    ],
+    "areas": [
+      "slovenia_area",
+      "slavonia_area",
+      "croatia_area",
+      "bosnia_area",
+      "serbia_area"
+    ],
+    "cities": [
+      "zagreb",
+      "belgrad",
+      "vrhbosna"
+    ],
+    "provinces": [],
+    "adj": "Illyrian",
+    "cultures": [
+      "albanian"
+    ],
+    "tag": "XEN",
+    "key": "efp_xen_f",
+    "required_location_count": 133
+  },
+  {
+    "zone": "Balkans",
+    "name": "Hellenic Commonwealth",
+    "tier": 3,
+    "groups": [
+      "south_slavic_group",
+      "greek_group",
+      "romanian_group",
+      "carpathian_group"
+    ],
+    "areas": [
+      "morea_area",
+      "aegean_archipelago_area",
+      "northern_greece_area",
+      "macedonia_area",
+      "thrace_area"
+    ],
+    "cities": [
+      "athens",
+      "thessaloniki",
+      "constantinople"
+    ],
+    "provinces": [],
+    "adj": "Hellenic",
+    "cultures": [
+      "albanian"
+    ],
+    "tag": "XEO",
+    "key": "efp_xeo_f",
+    "required_location_count": 198
+  },
+  {
+    "zone": "Balkans",
+    "name": "Balkan League",
+    "tier": 3,
+    "groups": [
+      "south_slavic_group",
+      "greek_group",
+      "romanian_group",
+      "carpathian_group"
+    ],
+    "areas": [
+      "serbia_area",
+      "bulgaria_area",
+      "macedonia_area",
+      "albania_area",
+      "northern_greece_area"
+    ],
+    "cities": [
+      "belgrad",
+      "skopje",
+      "sredets"
+    ],
+    "provinces": [],
+    "adj": "Balkan",
+    "cultures": [
+      "albanian"
+    ],
+    "tag": "XEP",
+    "key": "efp_xep_f",
+    "required_location_count": 211
+  },
+  {
+    "zone": "Balkans",
+    "name": "Balkan Empire",
+    "tier": 4,
+    "groups": [
+      "south_slavic_group",
+      "greek_group",
+      "romanian_group",
+      "carpathian_group"
+    ],
+    "areas": [
+      "slovenia_area",
+      "slavonia_area",
+      "croatia_area",
+      "bosnia_area",
+      "serbia_area",
+      "bulgaria_area",
+      "macedonia_area",
+      "albania_area",
+      "northern_greece_area",
+      "thrace_area",
+      "morea_area",
+      "aegean_archipelago_area",
+      "wallachia_area",
+      "moldavia_area"
+    ],
+    "cities": [
+      "belgrad",
+      "constantinople",
+      "athens",
+      "sredets"
+    ],
+    "provinces": [],
+    "adj": "Balkan",
+    "cultures": [
+      "albanian"
+    ],
+    "tag": "XEQ",
+    "key": "efp_xeq_f",
+    "required_location_count": 509
+  },
+  {
+    "zone": "Balkans",
+    "name": "Carpathian Empire",
+    "tier": 4,
+    "groups": [
+      "south_slavic_group",
+      "greek_group",
+      "romanian_group",
+      "carpathian_group",
+      "german_group",
+      "bohemian_group",
+      "hungarian_group",
+      "carpathian_group"
+    ],
+    "areas": [
+      "wallachia_area",
+      "moldavia_area",
+      "transylvania_area",
+      "slovakia_area",
+      "transdanubia_area",
+      "north_alfold_area",
+      "south_alfold_area"
+    ],
+    "cities": [
+      "buda",
+      "targoviste",
+      "suceava"
+    ],
+    "provinces": [],
+    "adj": "Carpathian",
+    "cultures": [
+      "albanian"
+    ],
+    "tag": "XER",
+    "key": "efp_xer_f",
+    "required_location_count": 287
+  },
+  {
+    "zone": "North Africa",
+    "name": "Rif League",
+    "tier": 1,
+    "groups": [
+      "maghrebi_group",
+      "amazigh_group",
+      "arabic_group",
+      "arabian_group"
+    ],
+    "areas": [],
+    "cities": [
+      "tetouan"
+    ],
+    "provinces": [
+      "errif_province",
+      "kert_province",
+      "habat_province"
+    ],
+    "adj": "Rifian",
+    "tag": "XES",
+    "key": "efp_xes_f",
+    "required_location_count": 20
+  },
+  {
+    "zone": "North Africa",
+    "name": "Sous Union",
+    "tier": 1,
+    "groups": [
+      "maghrebi_group",
+      "amazigh_group",
+      "arabic_group",
+      "arabian_group"
+    ],
+    "areas": [
+      "sus_area"
+    ],
+    "cities": [
+      "taroudant"
+    ],
+    "provinces": [],
+    "adj": "Sous",
+    "tag": "XET",
+    "key": "efp_xet_f",
+    "required_location_count": 37
+  },
+  {
+    "zone": "North Africa",
+    "name": "Tlemcen League",
+    "tier": 1,
+    "groups": [
+      "maghrebi_group",
+      "amazigh_group",
+      "arabic_group",
+      "arabian_group"
+    ],
+    "areas": [],
+    "cities": [
+      "tlemcen",
+      "oran"
+    ],
+    "provinces": [
+      "tlemcen_province",
+      "oran_province",
+      "oujda_province"
+    ],
+    "adj": "Tlemceni",
+    "tag": "XEU",
+    "key": "efp_xeu_f",
+    "required_location_count": 17
+  },
+  {
+    "zone": "North Africa",
+    "name": "Kabyle League",
+    "tier": 1,
+    "groups": [
+      "maghrebi_group",
+      "amazigh_group",
+      "arabic_group",
+      "arabian_group"
+    ],
+    "areas": [],
+    "cities": [
+      "bejaia"
+    ],
+    "provinces": [
+      "kabylia_province",
+      "constantine_province"
+    ],
+    "adj": "Kabyle",
+    "tag": "XEV",
+    "key": "efp_xev_f",
+    "required_location_count": 20
+  },
+  {
+    "zone": "North Africa",
+    "name": "Tunisian Sahel League",
+    "tier": 1,
+    "groups": [
+      "maghrebi_group",
+      "amazigh_group",
+      "arabic_group",
+      "arabian_group"
+    ],
+    "areas": [],
+    "cities": [
+      "sousse",
+      "kairouan"
+    ],
+    "provinces": [
+      "sahel_TUN_province",
+      "kairouan_province",
+      "qamuda_province"
+    ],
+    "adj": "Sahelian",
+    "tag": "XEW",
+    "key": "efp_xew_f",
+    "required_location_count": 17
+  },
+  {
+    "zone": "North Africa",
+    "name": "Tripolitanian League",
+    "tier": 1,
+    "groups": [
+      "maghrebi_group",
+      "amazigh_group",
+      "arabic_group",
+      "arabian_group"
+    ],
+    "areas": [
+      "tripolitania_area"
+    ],
+    "cities": [
+      "tripoli"
+    ],
+    "provinces": [],
+    "adj": "Tripolitanian",
+    "tag": "XEX",
+    "key": "efp_xex_f",
+    "required_location_count": 26
+  },
+  {
+    "zone": "North Africa",
+    "name": "Cyrenaican League",
+    "tier": 1,
+    "groups": [
+      "maghrebi_group",
+      "amazigh_group",
+      "arabic_group",
+      "arabian_group"
+    ],
+    "areas": [
+      "cyrenaica_area"
+    ],
+    "cities": [
+      "barca"
+    ],
+    "provinces": [],
+    "adj": "Cyrenaican",
+    "tag": "XEY",
+    "key": "efp_xey_f",
+    "required_location_count": 15
+  },
+  {
+    "zone": "North Africa",
+    "name": "Delta League",
+    "tier": 1,
+    "groups": [
+      "maghrebi_group",
+      "amazigh_group",
+      "arabic_group",
+      "arabian_group"
+    ],
+    "areas": [],
+    "cities": [
+      "alexandria",
+      "mansoura"
+    ],
+    "provinces": [
+      "alexandria_province",
+      "buhayra_province",
+      "dakahliyya_province",
+      "gharbiyya_province",
+      "sharqiyya_province"
+    ],
+    "adj": "Delta",
+    "tag": "XEZ",
+    "key": "efp_xez_f",
+    "required_location_count": 33
+  },
+  {
+    "zone": "North Africa",
+    "name": "Upper Egyptian Union",
+    "tier": 1,
+    "groups": [
+      "maghrebi_group",
+      "amazigh_group",
+      "arabic_group",
+      "arabian_group"
+    ],
+    "areas": [
+      "upper_egypt_area"
+    ],
+    "cities": [
+      "asyut"
+    ],
+    "provinces": [],
+    "adj": "Upper Egyptian",
+    "tag": "XFA",
+    "key": "efp_xfa_f",
+    "required_location_count": 52
+  },
+  {
+    "zone": "North Africa",
+    "name": "Atlas Union",
+    "tier": 2,
+    "groups": [
+      "maghrebi_group",
+      "amazigh_group",
+      "arabic_group",
+      "arabian_group"
+    ],
+    "areas": [
+      "morocco_area",
+      "atlas_high_plateau"
+    ],
+    "cities": [
+      "fez",
+      "marrakesh"
+    ],
+    "provinces": [],
+    "adj": "Atlas",
+    "tag": "XFC",
+    "key": "efp_xfc_f",
+    "required_location_count": 130
+  },
+  {
+    "zone": "North Africa",
+    "name": "Central Maghreb Union",
+    "tier": 2,
+    "groups": [
+      "maghrebi_group",
+      "amazigh_group",
+      "arabic_group",
+      "arabian_group"
+    ],
+    "areas": [
+      "algiers_area",
+      "atlas_high_plateau"
+    ],
+    "cities": [
+      "algiers",
+      "tlemcen"
+    ],
+    "provinces": [],
+    "adj": "Central Maghrebi",
+    "tag": "XFD",
+    "key": "efp_xfd_f",
+    "required_location_count": 80
+  },
+  {
+    "zone": "North Africa",
+    "name": "Ifriqiyan League",
+    "tier": 2,
+    "groups": [
+      "maghrebi_group",
+      "amazigh_group",
+      "arabic_group",
+      "arabian_group"
+    ],
+    "areas": [
+      "tripolitania_area",
+      "cyrenaica_area"
+    ],
+    "cities": [
+      "tripoli",
+      "barca"
+    ],
+    "provinces": [],
+    "adj": "Ifriqiyan",
+    "tag": "XFE",
+    "key": "efp_xfe_f",
+    "required_location_count": 41
+  },
+  {
+    "zone": "North Africa",
+    "name": "Nile Union",
+    "tier": 2,
+    "groups": [
+      "maghrebi_group",
+      "amazigh_group",
+      "arabic_group",
+      "arabian_group"
+    ],
+    "areas": [
+      "lower_egypt_area",
+      "upper_egypt_area"
+    ],
+    "cities": [
+      "cairo",
+      "alexandria",
+      "asyut"
+    ],
+    "provinces": [],
+    "adj": "Nilotic",
+    "tag": "XFF",
+    "key": "efp_xff_f",
+    "required_location_count": 90
+  },
+  {
+    "zone": "North Africa",
+    "name": "Western Maghreb",
+    "tier": 3,
+    "groups": [
+      "maghrebi_group",
+      "amazigh_group",
+      "arabic_group",
+      "arabian_group"
+    ],
+    "areas": [
+      "sus_area",
+      "morocco_area",
+      "atlas_high_plateau",
+      "algiers_area"
+    ],
+    "cities": [
+      "fez",
+      "marrakesh",
+      "tlemcen",
+      "algiers"
+    ],
+    "provinces": [],
+    "adj": "West Maghrebi",
+    "tag": "XFG",
+    "key": "efp_xfg_f",
+    "required_location_count": 200
+  },
+  {
+    "zone": "North Africa",
+    "name": "Ifriqiyan Crown",
+    "tier": 3,
+    "groups": [
+      "maghrebi_group",
+      "amazigh_group",
+      "arabic_group",
+      "arabian_group"
+    ],
+    "areas": [
+      "algiers_area",
+      "tunis_area",
+      "tripolitania_area",
+      "cyrenaica_area"
+    ],
+    "cities": [
+      "algiers",
+      "tunis",
+      "tripoli"
+    ],
+    "provinces": [],
+    "adj": "Ifriqiyan",
+    "tag": "XFH",
+    "key": "efp_xfh_f",
+    "required_location_count": 163
+  },
+  {
+    "zone": "North Africa",
+    "name": "Eastern Maghreb",
+    "tier": 3,
+    "groups": [
+      "maghrebi_group",
+      "amazigh_group",
+      "arabic_group",
+      "arabian_group"
+    ],
+    "areas": [
+      "tunis_area",
+      "tripolitania_area",
+      "cyrenaica_area"
+    ],
+    "cities": [
+      "tunis",
+      "tripoli",
+      "barca"
+    ],
+    "provinces": [],
+    "adj": "East Maghrebi",
+    "tag": "XFI",
+    "key": "efp_xfi_f",
+    "required_location_count": 130
+  },
+  {
+    "zone": "North Africa",
+    "name": "Maghrebi Empire",
+    "tier": 4,
+    "groups": [
+      "maghrebi_group",
+      "amazigh_group",
+      "arabic_group",
+      "arabian_group"
+    ],
+    "areas": [
+      "sus_area",
+      "morocco_area",
+      "atlas_high_plateau",
+      "algiers_area",
+      "tunis_area",
+      "tripolitania_area",
+      "cyrenaica_area"
+    ],
+    "cities": [
+      "fez",
+      "marrakesh",
+      "algiers",
+      "tunis",
+      "tripoli"
+    ],
+    "provinces": [],
+    "adj": "Maghrebi",
+    "tag": "XFJ",
+    "key": "efp_xfj_f",
+    "required_location_count": 330
+  },
+  {
+    "zone": "North Africa",
+    "name": "North African Empire",
+    "tier": 4,
+    "groups": [
+      "maghrebi_group",
+      "amazigh_group",
+      "arabic_group",
+      "arabian_group"
+    ],
+    "areas": [
+      "sus_area",
+      "morocco_area",
+      "atlas_high_plateau",
+      "algiers_area",
+      "tunis_area",
+      "tripolitania_area",
+      "cyrenaica_area",
+      "lower_egypt_area",
+      "upper_egypt_area",
+      "sinai_area"
+    ],
+    "cities": [
+      "fez",
+      "algiers",
+      "tunis",
+      "cairo",
+      "alexandria"
+    ],
+    "provinces": [],
+    "adj": "North African",
+    "tag": "XFK",
+    "key": "efp_xfk_f",
+    "required_location_count": 435
+  },
+  {
+    "zone": "Anatolia",
+    "name": "Bithynian League",
+    "tier": 1,
+    "groups": [
+      "turkic_group",
+      "greek_group",
+      "iranian_group",
+      "caucasian_group"
+    ],
+    "areas": [],
+    "cities": [
+      "bursa"
+    ],
+    "provinces": [
+      "hudavendigar_province",
+      "kocaeli_province"
+    ],
+    "adj": "Bithynian",
+    "tag": "XFL",
+    "key": "efp_xfl_f",
+    "required_location_count": 10
+  },
+  {
+    "zone": "Anatolia",
+    "name": "Cappadocian League",
+    "tier": 1,
+    "groups": [
+      "turkic_group",
+      "greek_group",
+      "iranian_group",
+      "caucasian_group"
+    ],
+    "areas": [],
+    "cities": [
+      "kayseri",
+      "sivas"
+    ],
+    "provinces": [
+      "kayseri_province",
+      "sivas_province",
+      "nigde_province"
+    ],
+    "adj": "Cappadocian",
+    "tag": "XFM",
+    "key": "efp_xfm_f",
+    "required_location_count": 25
+  },
+  {
+    "zone": "Anatolia",
+    "name": "Cilician League",
+    "tier": 1,
+    "groups": [
+      "turkic_group",
+      "greek_group",
+      "iranian_group",
+      "caucasian_group"
+    ],
+    "areas": [],
+    "cities": [
+      "adana",
+      "tarsus"
+    ],
+    "provinces": [
+      "adana_province",
+      "tarsus_province",
+      "sis_province"
+    ],
+    "adj": "Cilician",
+    "tag": "XFN",
+    "key": "efp_xfn_f",
+    "required_location_count": 17
+  },
+  {
+    "zone": "Anatolia",
+    "name": "Pontic League",
+    "tier": 1,
+    "groups": [
+      "turkic_group",
+      "greek_group",
+      "iranian_group",
+      "caucasian_group"
+    ],
+    "areas": [
+      "pontus_area"
+    ],
+    "cities": [
+      "trebizond"
+    ],
+    "provinces": [],
+    "adj": "Pontic",
+    "tag": "XFO",
+    "key": "efp_xfo_f",
+    "required_location_count": 42
+  },
+  {
+    "zone": "Anatolia",
+    "name": "Marmaran Union",
+    "tier": 2,
+    "groups": [
+      "turkic_group",
+      "greek_group",
+      "iranian_group",
+      "caucasian_group"
+    ],
+    "areas": [
+      "marmara_area",
+      "west_anatolia_area"
+    ],
+    "cities": [
+      "bursa",
+      "smyrna"
+    ],
+    "provinces": [],
+    "adj": "Marmaran",
+    "tag": "XFP",
+    "key": "efp_xfp_f",
+    "required_location_count": 99
+  },
+  {
+    "zone": "Anatolia",
+    "name": "Anatolian Plateau Union",
+    "tier": 2,
+    "groups": [
+      "turkic_group",
+      "greek_group",
+      "iranian_group",
+      "caucasian_group"
+    ],
+    "areas": [
+      "cappadocia_area",
+      "central_anatolia_area"
+    ],
+    "cities": [
+      "konya",
+      "kayseri"
+    ],
+    "provinces": [],
+    "adj": "Central Anatolian",
+    "tag": "XFQ",
+    "key": "efp_xfq_f",
+    "required_location_count": 122
+  },
+  {
+    "zone": "Anatolia",
+    "name": "Pontic-Cilician Union",
+    "tier": 2,
+    "groups": [
+      "turkic_group",
+      "greek_group",
+      "iranian_group",
+      "caucasian_group"
+    ],
+    "areas": [
+      "pontus_area",
+      "cilicia_area",
+      "cappadocia_area"
+    ],
+    "cities": [
+      "trebizond",
+      "adana",
+      "sivas"
+    ],
+    "provinces": [],
+    "adj": "Pontic-Cilician",
+    "tag": "XFR",
+    "key": "efp_xfr_f",
+    "required_location_count": 145
+  },
+  {
+    "zone": "Anatolia",
+    "name": "Anatolian Commonwealth",
+    "tier": 3,
+    "groups": [
+      "turkic_group",
+      "greek_group",
+      "iranian_group",
+      "caucasian_group"
+    ],
+    "areas": [
+      "marmara_area",
+      "west_anatolia_area",
+      "central_anatolia_area",
+      "cappadocia_area",
+      "pontus_area",
+      "cilicia_area"
+    ],
+    "cities": [
+      "bursa",
+      "konya",
+      "ankara",
+      "trebizond"
+    ],
+    "provinces": [],
+    "adj": "Anatolian",
+    "tag": "XFS",
+    "key": "efp_xfs_f",
+    "required_location_count": 308
+  },
+  {
+    "zone": "Anatolia",
+    "name": "Anatolian Empire",
+    "tier": 4,
+    "groups": [
+      "turkic_group",
+      "greek_group",
+      "iranian_group",
+      "caucasian_group"
+    ],
+    "areas": [
+      "marmara_area",
+      "west_anatolia_area",
+      "central_anatolia_area",
+      "cappadocia_area",
+      "pontus_area",
+      "cilicia_area",
+      "thrace_area",
+      "armenian_highlands_area",
+      "jazira_area",
+      "levant_area"
+    ],
+    "cities": [
+      "constantinople",
+      "bursa",
+      "konya",
+      "trebizond",
+      "aleppo"
+    ],
+    "provinces": [],
+    "adj": "Anatolian",
+    "tag": "XFT",
+    "key": "efp_xft_f",
+    "required_location_count": 548
+  },
+  {
+    "zone": "Levant and Mesopotamia",
+    "name": "Damascene League",
+    "tier": 1,
+    "groups": [
+      "arabic_group",
+      "arabian_group",
+      "iranian_group",
+      "turkic_group",
+      "caucasian_group",
+      "greek_group"
+    ],
+    "areas": [],
+    "cities": [
+      "damascus"
+    ],
+    "provinces": [
+      "shaam_province",
+      "hawran_province",
+      "hims_province"
+    ],
+    "adj": "Damascene",
+    "tag": "XFU",
+    "key": "efp_xfu_f",
+    "required_location_count": 24
+  },
+  {
+    "zone": "Levant and Mesopotamia",
+    "name": "Aleppine League",
+    "tier": 1,
+    "groups": [
+      "arabic_group",
+      "arabian_group",
+      "iranian_group",
+      "turkic_group",
+      "caucasian_group",
+      "greek_group"
+    ],
+    "areas": [],
+    "cities": [
+      "aleppo",
+      "antioch"
+    ],
+    "provinces": [
+      "halab_province",
+      "antakya_province",
+      "ayntab_province"
+    ],
+    "adj": "Aleppine",
+    "tag": "XFV",
+    "key": "efp_xfv_f",
+    "required_location_count": 19
+  },
+  {
+    "zone": "Levant and Mesopotamia",
+    "name": "Lebanese League",
+    "tier": 1,
+    "groups": [
+      "arabic_group",
+      "arabian_group",
+      "iranian_group",
+      "turkic_group",
+      "caucasian_group",
+      "greek_group"
+    ],
+    "areas": [],
+    "cities": [
+      "beirut"
+    ],
+    "provinces": [
+      "lebanon_province",
+      "latakia_province"
+    ],
+    "adj": "Lebanese",
+    "tag": "XFW",
+    "key": "efp_xfw_f",
+    "required_location_count": 10
+  },
+  {
+    "zone": "Levant and Mesopotamia",
+    "name": "Palestinian League",
+    "tier": 1,
+    "groups": [
+      "arabic_group",
+      "arabian_group",
+      "iranian_group",
+      "turkic_group",
+      "caucasian_group",
+      "greek_group"
+    ],
+    "areas": [],
+    "cities": [
+      "jerusalem"
+    ],
+    "provinces": [
+      "filastin_province",
+      "sharat_province"
+    ],
+    "adj": "Palestinian",
+    "tag": "XFX",
+    "key": "efp_xfx_f",
+    "required_location_count": 19
+  },
+  {
+    "zone": "Levant and Mesopotamia",
+    "name": "Baghdadi League",
+    "tier": 1,
+    "groups": [
+      "arabic_group",
+      "arabian_group",
+      "iranian_group",
+      "turkic_group",
+      "caucasian_group",
+      "greek_group"
+    ],
+    "areas": [],
+    "cities": [
+      "baghdad"
+    ],
+    "provinces": [
+      "baghdad_province",
+      "samarra_province",
+      "wasit_province"
+    ],
+    "adj": "Baghdadi",
+    "tag": "XFY",
+    "key": "efp_xfy_f",
+    "required_location_count": 21
+  },
+  {
+    "zone": "Levant and Mesopotamia",
+    "name": "Basran League",
+    "tier": 1,
+    "groups": [
+      "arabic_group",
+      "arabian_group",
+      "iranian_group",
+      "turkic_group",
+      "caucasian_group",
+      "greek_group"
+    ],
+    "areas": [],
+    "cities": [
+      "basra",
+      "kufa"
+    ],
+    "provinces": [
+      "basra_province",
+      "bataih_province",
+      "kufa_province"
+    ],
+    "adj": "Basran",
+    "tag": "XFZ",
+    "key": "efp_xfz_f",
+    "required_location_count": 18
+  },
+  {
+    "zone": "Levant and Mesopotamia",
+    "name": "Mosul League",
+    "tier": 1,
+    "groups": [
+      "arabic_group",
+      "arabian_group",
+      "iranian_group",
+      "turkic_group",
+      "caucasian_group",
+      "greek_group"
+    ],
+    "areas": [],
+    "cities": [
+      "mosul"
+    ],
+    "provinces": [
+      "mosul_province",
+      "nusaybin_province",
+      "hasankeyf_province"
+    ],
+    "adj": "Mosul",
+    "tag": "XGA",
+    "key": "efp_xga_f",
+    "required_location_count": 21
+  },
+  {
+    "zone": "Levant and Mesopotamia",
+    "name": "Syrian Union",
+    "tier": 2,
+    "groups": [
+      "arabic_group",
+      "arabian_group",
+      "iranian_group",
+      "turkic_group",
+      "caucasian_group",
+      "greek_group"
+    ],
+    "areas": [
+      "levant_area"
+    ],
+    "cities": [
+      "damascus",
+      "aleppo"
+    ],
+    "provinces": [],
+    "adj": "Syrian",
+    "tag": "XGB",
+    "key": "efp_xgb_f",
+    "required_location_count": 81
+  },
+  {
+    "zone": "Levant and Mesopotamia",
+    "name": "Mesopotamian Union",
+    "tier": 2,
+    "groups": [
+      "arabic_group",
+      "arabian_group",
+      "iranian_group",
+      "turkic_group",
+      "caucasian_group",
+      "greek_group"
+    ],
+    "areas": [
+      "iraq_arabi_area",
+      "jazira_area"
+    ],
+    "cities": [
+      "baghdad",
+      "mosul",
+      "basra"
+    ],
+    "provinces": [],
+    "adj": "Mesopotamian",
+    "tag": "XGC",
+    "key": "efp_xgc_f",
+    "required_location_count": 107
+  },
+  {
+    "zone": "Levant and Mesopotamia",
+    "name": "Fertile Crescent",
+    "tier": 3,
+    "groups": [
+      "arabic_group",
+      "arabian_group",
+      "iranian_group",
+      "turkic_group",
+      "caucasian_group",
+      "greek_group"
+    ],
+    "areas": [
+      "levant_area",
+      "iraq_arabi_area",
+      "jazira_area"
+    ],
+    "cities": [
+      "damascus",
+      "aleppo",
+      "baghdad",
+      "mosul"
+    ],
+    "provinces": [],
+    "adj": "Fertile Crescent",
+    "tag": "XGD",
+    "key": "efp_xgd_f",
+    "required_location_count": 188
+  },
+  {
+    "zone": "Levant and Mesopotamia",
+    "name": "Mashriqi Empire",
+    "tier": 4,
+    "groups": [
+      "arabic_group",
+      "arabian_group",
+      "iranian_group",
+      "turkic_group",
+      "caucasian_group",
+      "greek_group"
+    ],
+    "areas": [
+      "levant_area",
+      "iraq_arabi_area",
+      "jazira_area",
+      "sinai_area",
+      "lower_egypt_area",
+      "cilicia_area",
+      "khuzestan_area",
+      "hedjaz_area"
+    ],
+    "cities": [
+      "damascus",
+      "baghdad",
+      "cairo",
+      "mecca"
+    ],
+    "provinces": [],
+    "adj": "Mashriqi",
+    "tag": "XGE",
+    "key": "efp_xge_f",
+    "required_location_count": 405
+  },
+  {
+    "zone": "Arabia",
+    "name": "Hejazi League",
+    "tier": 1,
+    "groups": [
+      "arabian_group",
+      "arabic_group"
+    ],
+    "areas": [],
+    "cities": [
+      "mecca",
+      "medina"
+    ],
+    "provinces": [
+      "mecca_province",
+      "medina_province",
+      "yanbu_province"
+    ],
+    "adj": "Hejazi",
+    "tag": "XGF",
+    "key": "efp_xgf_f",
+    "required_location_count": 18
+  },
+  {
+    "zone": "Arabia",
+    "name": "Najdi League",
+    "tier": 1,
+    "groups": [
+      "arabian_group",
+      "arabic_group"
+    ],
+    "areas": [
+      "najd_area"
+    ],
+    "cities": [
+      "diriyah"
+    ],
+    "provinces": [],
+    "adj": "Najdi",
+    "tag": "XGG",
+    "key": "efp_xgg_f",
+    "required_location_count": 73
+  },
+  {
+    "zone": "Arabia",
+    "name": "Omani League",
+    "tier": 1,
+    "groups": [
+      "arabian_group",
+      "arabic_group"
+    ],
+    "areas": [
+      "oman_area"
+    ],
+    "cities": [
+      "nizwa",
+      "masqat"
+    ],
+    "provinces": [],
+    "adj": "Omani",
+    "tag": "XGH",
+    "key": "efp_xgh_f",
+    "required_location_count": 33
+  },
+  {
+    "zone": "Arabia",
+    "name": "Yemeni League",
+    "tier": 1,
+    "groups": [
+      "arabian_group",
+      "arabic_group"
+    ],
+    "areas": [],
+    "cities": [
+      "sana_yemen",
+      "taizz"
+    ],
+    "provinces": [
+      "sana_province",
+      "ibb_province",
+      "taizz_province"
+    ],
+    "adj": "Yemeni",
+    "tag": "XGI",
+    "key": "efp_xgi_f",
+    "required_location_count": 22
+  },
+  {
+    "zone": "Arabia",
+    "name": "Hadrami League",
+    "tier": 1,
+    "groups": [
+      "arabian_group",
+      "arabic_group"
+    ],
+    "areas": [],
+    "cities": [
+      "shibam"
+    ],
+    "provinces": [
+      "hadramawt_province",
+      "mahra_province",
+      "birali_province"
+    ],
+    "adj": "Hadrami",
+    "tag": "XGJ",
+    "key": "efp_xgj_f",
+    "required_location_count": 25
+  },
+  {
+    "zone": "Arabia",
+    "name": "Western Arabian Union",
+    "tier": 2,
+    "groups": [
+      "arabian_group",
+      "arabic_group"
+    ],
+    "areas": [
+      "hedjaz_area",
+      "hail_area",
+      "north_yemen_area"
+    ],
+    "cities": [
+      "mecca",
+      "medina",
+      "sana_yemen"
+    ],
+    "provinces": [],
+    "adj": "West Arabian",
+    "tag": "XGK",
+    "key": "efp_xgk_f",
+    "required_location_count": 191
+  },
+  {
+    "zone": "Arabia",
+    "name": "Southern Arabian Union",
+    "tier": 2,
+    "groups": [
+      "arabian_group",
+      "arabic_group"
+    ],
+    "areas": [
+      "north_yemen_area",
+      "south_yemen_area",
+      "oman_area"
+    ],
+    "cities": [
+      "sana_yemen",
+      "adan",
+      "masqat"
+    ],
+    "provinces": [],
+    "adj": "South Arabian",
+    "tag": "XGL",
+    "key": "efp_xgl_f",
+    "required_location_count": 154
+  },
+  {
+    "zone": "Arabia",
+    "name": "Eastern Arabian Union",
+    "tier": 2,
+    "groups": [
+      "arabian_group",
+      "arabic_group"
+    ],
+    "areas": [
+      "najd_area",
+      "bahrein_area",
+      "oman_area"
+    ],
+    "cities": [
+      "diriyah",
+      "al_ahsa",
+      "masqat"
+    ],
+    "provinces": [],
+    "adj": "East Arabian",
+    "tag": "XGM",
+    "key": "efp_xgm_f",
+    "required_location_count": 144
+  },
+  {
+    "zone": "Arabia",
+    "name": "Arabian Empire",
+    "tier": 4,
+    "groups": [
+      "arabian_group",
+      "arabic_group"
+    ],
+    "areas": [
+      "hedjaz_area",
+      "hail_area",
+      "najd_area",
+      "bahrein_area",
+      "oman_area",
+      "north_yemen_area",
+      "south_yemen_area",
+      "levant_area",
+      "iraq_arabi_area",
+      "sinai_area"
+    ],
+    "cities": [
+      "mecca",
+      "medina",
+      "masqat",
+      "adan",
+      "damascus",
+      "baghdad"
+    ],
+    "provinces": [],
+    "adj": "Arabian",
+    "tag": "XGN",
+    "key": "efp_xgn_f",
+    "required_location_count": 555
+  },
+  {
+    "zone": "Persia",
+    "name": "Fars League",
+    "tier": 1,
+    "groups": [
+      "iranian_group",
+      "turkic_group"
+    ],
+    "areas": [
+      "fars_area"
+    ],
+    "cities": [
+      "shiraz"
+    ],
+    "provinces": [],
+    "adj": "Fars",
+    "tag": "XGO",
+    "key": "efp_xgo_f",
+    "required_location_count": 85
+  },
+  {
+    "zone": "Persia",
+    "name": "Azerbaijani League",
+    "tier": 1,
+    "groups": [
+      "iranian_group",
+      "turkic_group"
+    ],
+    "areas": [
+      "azerbaijan_area"
+    ],
+    "cities": [
+      "tabriz"
+    ],
+    "provinces": [],
+    "adj": "Azerbaijani",
+    "tag": "XGP",
+    "key": "efp_xgp_f",
+    "required_location_count": 49
+  },
+  {
+    "zone": "Persia",
+    "name": "Caspian League",
+    "tier": 1,
+    "groups": [
+      "iranian_group",
+      "turkic_group"
+    ],
+    "areas": [
+      "mazandaran_area"
+    ],
+    "cities": [
+      "rasht",
+      "amol"
+    ],
+    "provinces": [],
+    "adj": "Caspian",
+    "tag": "XGQ",
+    "key": "efp_xgq_f",
+    "required_location_count": 45
+  },
+  {
+    "zone": "Persia",
+    "name": "Kerman League",
+    "tier": 1,
+    "groups": [
+      "iranian_group",
+      "turkic_group"
+    ],
+    "areas": [
+      "kerman_area"
+    ],
+    "cities": [
+      "kerman"
+    ],
+    "provinces": [],
+    "adj": "Kermani",
+    "tag": "XGR",
+    "key": "efp_xgr_f",
+    "required_location_count": 58
+  },
+  {
+    "zone": "Persia",
+    "name": "Khurasani League",
+    "tier": 1,
+    "groups": [
+      "iranian_group",
+      "turkic_group"
+    ],
+    "areas": [
+      "western_khorasan_area"
+    ],
+    "cities": [
+      "mashhad",
+      "nishapur"
+    ],
+    "provinces": [],
+    "adj": "Khurasani",
+    "tag": "XGS",
+    "key": "efp_xgs_f",
+    "required_location_count": 52
+  },
+  {
+    "zone": "Persia",
+    "name": "Khuzestani League",
+    "tier": 1,
+    "groups": [
+      "iranian_group",
+      "turkic_group"
+    ],
+    "areas": [
+      "khuzestan_area"
+    ],
+    "cities": [
+      "ahvaz"
+    ],
+    "provinces": [],
+    "adj": "Khuzestani",
+    "tag": "XGT",
+    "key": "efp_xgt_f",
+    "required_location_count": 40
+  },
+  {
+    "zone": "Persia",
+    "name": "Kurdish League",
+    "tier": 1,
+    "groups": [
+      "iranian_group",
+      "turkic_group"
+    ],
+    "areas": [
+      "kordestan_area"
+    ],
+    "cities": [
+      "kermanshah"
+    ],
+    "provinces": [],
+    "adj": "Kurdish",
+    "tag": "XGU",
+    "key": "efp_xgu_f",
+    "required_location_count": 29
+  },
+  {
+    "zone": "Persia",
+    "name": "Persian Heartland",
+    "tier": 2,
+    "groups": [
+      "iranian_group",
+      "turkic_group"
+    ],
+    "areas": [
+      "fars_area",
+      "iraq_ajam_area",
+      "khuzestan_area"
+    ],
+    "cities": [
+      "shiraz",
+      "isfahan",
+      "ahvaz"
+    ],
+    "provinces": [],
+    "adj": "Central Persian",
+    "tag": "XGV",
+    "key": "efp_xgv_f",
+    "required_location_count": 200
+  },
+  {
+    "zone": "Persia",
+    "name": "Caspian Union",
+    "tier": 2,
+    "groups": [
+      "iranian_group",
+      "turkic_group"
+    ],
+    "areas": [
+      "mazandaran_area",
+      "azerbaijan_area"
+    ],
+    "cities": [
+      "rasht",
+      "tabriz"
+    ],
+    "provinces": [
+      "qazvin_province"
+    ],
+    "adj": "Caspian",
+    "tag": "XGW",
+    "key": "efp_xgw_f",
+    "required_location_count": 102
+  },
+  {
+    "zone": "Persia",
+    "name": "Khurasanian Union",
+    "tier": 2,
+    "groups": [
+      "iranian_group",
+      "turkic_group"
+    ],
+    "areas": [
+      "western_khorasan_area",
+      "eastern_khorasan_area",
+      "quhestan_area"
+    ],
+    "cities": [
+      "mashhad",
+      "nishapur",
+      "herat"
+    ],
+    "provinces": [],
+    "adj": "Khurasanian",
+    "tag": "XGX",
+    "key": "efp_xgx_f",
+    "required_location_count": 150
+  },
+  {
+    "zone": "Persia",
+    "name": "Southern Persian Union",
+    "tier": 2,
+    "groups": [
+      "iranian_group",
+      "turkic_group"
+    ],
+    "areas": [
+      "fars_area",
+      "kerman_area",
+      "baluchistan_area",
+      "sistan_area"
+    ],
+    "cities": [
+      "shiraz",
+      "kerman"
+    ],
+    "provinces": [],
+    "adj": "South Persian",
+    "tag": "XGY",
+    "key": "efp_xgy_f",
+    "required_location_count": 276
+  },
+  {
+    "zone": "Persia",
+    "name": "Western Persian Crown",
+    "tier": 3,
+    "groups": [
+      "iranian_group",
+      "turkic_group"
+    ],
+    "areas": [
+      "fars_area",
+      "iraq_ajam_area",
+      "khuzestan_area",
+      "kordestan_area",
+      "azerbaijan_area"
+    ],
+    "cities": [
+      "shiraz",
+      "isfahan",
+      "tabriz"
+    ],
+    "provinces": [],
+    "adj": "West Persian",
+    "tag": "XGZ",
+    "key": "efp_xgz_f",
+    "required_location_count": 278
+  },
+  {
+    "zone": "Persia",
+    "name": "Caspian Crown",
+    "tier": 3,
+    "groups": [
+      "iranian_group",
+      "turkic_group"
+    ],
+    "areas": [
+      "mazandaran_area",
+      "azerbaijan_area",
+      "iraq_ajam_area",
+      "western_khorasan_area"
+    ],
+    "cities": [
+      "rasht",
+      "tabriz",
+      "qazvin",
+      "mashhad"
+    ],
+    "provinces": [],
+    "adj": "Caspian",
+    "tag": "XHA",
+    "key": "efp_xha_f",
+    "required_location_count": 221
+  },
+  {
+    "zone": "Persia",
+    "name": "Eastern Persian Crown",
+    "tier": 3,
+    "groups": [
+      "iranian_group",
+      "turkic_group"
+    ],
+    "areas": [
+      "kerman_area",
+      "sistan_area",
+      "baluchistan_area",
+      "quhestan_area",
+      "eastern_khorasan_area",
+      "western_khorasan_area"
+    ],
+    "cities": [
+      "kerman",
+      "herat",
+      "mashhad"
+    ],
+    "provinces": [],
+    "adj": "East Persian",
+    "tag": "XHC",
+    "key": "efp_xhc_f",
+    "required_location_count": 341
+  },
+  {
+    "zone": "Caucasus",
+    "name": "Kartlian League",
+    "tier": 1,
+    "groups": [
+      "caucasian_group",
+      "iranian_group",
+      "turkic_group"
+    ],
+    "areas": [],
+    "cities": [
+      "tbilisi"
+    ],
+    "provinces": [
+      "kartli_province",
+      "kakheti_province"
+    ],
+    "adj": "Kartlian",
+    "tag": "XHD",
+    "key": "efp_xhd_f",
+    "required_location_count": 16
+  },
+  {
+    "zone": "Caucasus",
+    "name": "Western Georgian League",
+    "tier": 1,
+    "groups": [
+      "caucasian_group",
+      "iranian_group",
+      "turkic_group"
+    ],
+    "areas": [],
+    "cities": [
+      "kutaisi"
+    ],
+    "provinces": [
+      "imereti_province",
+      "samegrelo_province",
+      "abkhazia_province"
+    ],
+    "adj": "West Georgian",
+    "tag": "XHE",
+    "key": "efp_xhe_f",
+    "required_location_count": 20
+  },
+  {
+    "zone": "Caucasus",
+    "name": "Armenian Highland League",
+    "tier": 1,
+    "groups": [
+      "caucasian_group",
+      "iranian_group",
+      "turkic_group"
+    ],
+    "areas": [],
+    "cities": [
+      "van"
+    ],
+    "provinces": [
+      "kars_province",
+      "malazgirt_province",
+      "van_province"
+    ],
+    "adj": "Highland Armenian",
+    "tag": "XHF",
+    "key": "efp_xhf_f",
+    "required_location_count": 23
+  },
+  {
+    "zone": "Caucasus",
+    "name": "Shirvani League",
+    "tier": 1,
+    "groups": [
+      "caucasian_group",
+      "iranian_group",
+      "turkic_group"
+    ],
+    "areas": [],
+    "cities": [
+      "baku",
+      "shirvan"
+    ],
+    "provinces": [
+      "shirvan_province",
+      "baku_province",
+      "arran_province"
+    ],
+    "adj": "Shirvani",
+    "tag": "XHG",
+    "key": "efp_xhg_f",
+    "required_location_count": 20
+  },
+  {
+    "zone": "Caucasus",
+    "name": "Caucasian League",
+    "tier": 2,
+    "groups": [
+      "caucasian_group",
+      "iranian_group",
+      "turkic_group"
+    ],
+    "areas": [
+      "georgia_area",
+      "armenia_area",
+      "shirvan_area"
+    ],
+    "cities": [
+      "tbilisi",
+      "yerevan",
+      "baku"
+    ],
+    "provinces": [],
+    "adj": "Caucasian",
+    "tag": "XHH",
+    "key": "efp_xhh_f",
+    "required_location_count": 124
+  },
+  {
+    "zone": "Caucasus",
+    "name": "Caucasian Commonwealth",
+    "tier": 3,
+    "groups": [
+      "caucasian_group",
+      "iranian_group",
+      "turkic_group"
+    ],
+    "areas": [
+      "georgia_area",
+      "armenia_area",
+      "shirvan_area",
+      "armenian_highlands_area",
+      "northern_caucasus_area"
+    ],
+    "cities": [
+      "tbilisi",
+      "yerevan",
+      "baku",
+      "van"
+    ],
+    "provinces": [],
+    "adj": "Caucasian",
+    "tag": "XHI",
+    "key": "efp_xhi_f",
+    "required_location_count": 221
+  },
+  {
+    "zone": "Caucasus",
+    "name": "Caucasian Empire",
+    "tier": 4,
+    "groups": [
+      "caucasian_group",
+      "iranian_group",
+      "turkic_group"
+    ],
+    "areas": [
+      "georgia_area",
+      "armenia_area",
+      "shirvan_area",
+      "armenian_highlands_area",
+      "northern_caucasus_area",
+      "azerbaijan_area",
+      "pontus_area",
+      "cappadocia_area",
+      "jazira_area"
+    ],
+    "cities": [
+      "tbilisi",
+      "yerevan",
+      "tabriz",
+      "trebizond"
+    ],
+    "provinces": [],
+    "adj": "Caucasian",
+    "tag": "XHJ",
+    "key": "efp_xhj_f",
+    "required_location_count": 421
+  },
+  {
+    "zone": "Persia",
+    "name": "Turco-Persian Empire",
+    "tier": 4,
+    "groups": [
+      "iranian_group",
+      "turkic_group"
+    ],
+    "areas": [
+      "azerbaijan_area",
+      "fars_area",
+      "iraq_ajam_area",
+      "khuzestan_area",
+      "kordestan_area",
+      "mazandaran_area",
+      "kerman_area",
+      "sistan_area",
+      "baluchistan_area",
+      "quhestan_area",
+      "western_khorasan_area",
+      "eastern_khorasan_area",
+      "central_anatolia_area",
+      "cappadocia_area"
+    ],
+    "cities": [
+      "tabriz",
+      "isfahan",
+      "shiraz",
+      "mashhad",
+      "herat",
+      "konya"
+    ],
+    "provinces": [],
+    "adj": "Turco-Persian",
+    "tag": "XHK",
+    "key": "efp_xhk_f",
+    "required_location_count": 786
+  }
+]

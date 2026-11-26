@@ -1,0 +1,2248 @@
+XAA = { # Ligurian League; alternate-history union arms
+    pattern = "pattern_solid.dds"
+    color1 = rgb { 189 120 91 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_castle.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XAB = { # Lombard League; alternate-history union arms
+    pattern = "pattern_vertical_split_01.dds"
+    color1 = rgb { 189 142 91 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_castle.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XAD = { # Piedmontese League; alternate-history union arms
+    pattern = "pattern_horizontal_split_01.dds"
+    color1 = rgb { 189 164 91 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_castle.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XAE = { # Emilian League; alternate-history union arms
+    pattern = "pattern_cross.dds"
+    color1 = rgb { 189 185 91 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_castle.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XAF = { # Romagnol League; alternate-history union arms
+    pattern = "pattern_solid.dds"
+    color1 = rgb { 170 189 91 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_castle.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XAG = { # Marcher League; alternate-history union arms
+    pattern = "pattern_vertical_split_01.dds"
+    color1 = rgb { 148 189 91 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_castle.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XAH = { # Apulian League; alternate-history union arms
+    pattern = "pattern_horizontal_split_01.dds"
+    color1 = rgb { 127 189 91 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_castle.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XAI = { # Tuscany-Emilia; alternate-history union arms
+    pattern = "pattern_cross.dds"
+    color1 = rgb { 85 171 70 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_castle.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XAK = { # Etrurian Union; alternate-history union arms
+    pattern = "pattern_solid.dds"
+    color1 = rgb { 70 171 78 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_castle.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XAM = { # Liguria-Piedmont; alternate-history union arms
+    pattern = "pattern_vertical_split_01.dds"
+    color1 = rgb { 70 171 100 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_castle.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XAN = { # Padan League; alternate-history union arms
+    pattern = "pattern_horizontal_split_01.dds"
+    color1 = rgb { 70 171 122 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_castle.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XAQ = { # Adriatic League; alternate-history union arms
+    pattern = "pattern_cross.dds"
+    color1 = rgb { 70 171 145 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_castle.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XAR = { # Southern Italian League; alternate-history union arms
+    pattern = "pattern_solid.dds"
+    color1 = rgb { 70 171 167 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_castle.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XAS = { # Central Italy; alternate-history union arms
+    pattern = "pattern_vertical_split_01.dds"
+    color1 = rgb { 104 173 189 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_castle.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XAT = { # Upper Italy; alternate-history union arms
+    pattern = "pattern_horizontal_split_01.dds"
+    color1 = rgb { 104 154 189 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_castle.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XAV = { # Neckar League; alternate-history union arms
+    pattern = "pattern_cross.dds"
+    color1 = rgb { 95 91 189 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XAW = { # Alsatian League; alternate-history union arms
+    pattern = "pattern_solid.dds"
+    color1 = rgb { 117 91 189 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XAX = { # Thuringian League; alternate-history union arms
+    pattern = "pattern_vertical_split_01.dds"
+    color1 = rgb { 139 91 189 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XAY = { # Brandenburg March; alternate-history union arms
+    pattern = "pattern_horizontal_split_01.dds"
+    color1 = rgb { 161 91 189 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XAZ = { # Holstein League; alternate-history union arms
+    pattern = "pattern_cross.dds"
+    color1 = rgb { 183 91 189 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XBA = { # Hessian League; alternate-history union arms
+    pattern = "pattern_solid.dds"
+    color1 = rgb { 189 91 173 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XBB = { # Main League; alternate-history union arms
+    pattern = "pattern_vertical_split_01.dds"
+    color1 = rgb { 189 91 151 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XBD = { # Elbe Union; alternate-history union arms
+    pattern = "pattern_horizontal_split_01.dds"
+    color1 = rgb { 171 70 110 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XBE = { # Hanseatic Federation; alternate-history union arms
+    pattern = "pattern_cross.dds"
+    color1 = rgb { 171 70 88 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XBF = { # North German Federation; alternate-history union arms
+    pattern = "pattern_solid.dds"
+    color1 = rgb { 189 108 104 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XBG = { # South German Federation; alternate-history union arms
+    pattern = "pattern_vertical_split_01.dds"
+    color1 = rgb { 189 127 104 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XBH = { # Rhenish Federation; alternate-history union arms
+    pattern = "pattern_horizontal_split_01.dds"
+    color1 = rgb { 189 146 104 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XBI = { # Norman Union; alternate-history union arms
+    pattern = "pattern_cross.dds"
+    color1 = rgb { 91 113 189 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_fleur_de_lis.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XBJ = { # Breton Union; alternate-history union arms
+    pattern = "pattern_solid.dds"
+    color1 = rgb { 91 91 189 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_fleur_de_lis.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XBL = { # Burgundian League; alternate-history union arms
+    pattern = "pattern_vertical_split_01.dds"
+    color1 = rgb { 112 91 189 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_fleur_de_lis.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XBM = { # Champenois League; alternate-history union arms
+    pattern = "pattern_horizontal_split_01.dds"
+    color1 = rgb { 134 91 189 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_fleur_de_lis.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XBN = { # Auvergnat Union; alternate-history union arms
+    pattern = "pattern_cross.dds"
+    color1 = rgb { 156 91 189 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_fleur_de_lis.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XBO = { # Provencal Union; alternate-history union arms
+    pattern = "pattern_solid.dds"
+    color1 = rgb { 177 91 189 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_fleur_de_lis.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XBP = { # Gascon League; alternate-history union arms
+    pattern = "pattern_vertical_split_01.dds"
+    color1 = rgb { 189 91 178 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_fleur_de_lis.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XBQ = { # Armorican Union; alternate-history union arms
+    pattern = "pattern_horizontal_split_01.dds"
+    color1 = rgb { 171 70 138 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_fleur_de_lis.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XBR = { # Northern French League; alternate-history union arms
+    pattern = "pattern_cross.dds"
+    color1 = rgb { 171 70 115 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_fleur_de_lis.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XBS = { # Aquitanian Crown; alternate-history union arms
+    pattern = "pattern_solid.dds"
+    color1 = rgb { 171 70 93 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_fleur_de_lis.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XBT = { # Burgundian Union; alternate-history union arms
+    pattern = "pattern_vertical_split_01.dds"
+    color1 = rgb { 171 70 71 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_fleur_de_lis.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XBU = { # Frankish Empire; alternate-history union arms
+    pattern = "pattern_horizontal_split_01.dds"
+    color1 = rgb { 171 101 82 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_fleur_de_lis.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XBV = { # Brabantine League; alternate-history union arms
+    pattern = "pattern_cross.dds"
+    color1 = rgb { 189 91 106 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_lion_rampant_crowned_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XBW = { # Flemish League; alternate-history union arms
+    pattern = "pattern_solid.dds"
+    color1 = rgb { 189 96 91 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_lion_rampant_crowned_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XBX = { # Hollandic League; alternate-history union arms
+    pattern = "pattern_vertical_split_01.dds"
+    color1 = rgb { 189 118 91 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_lion_rampant_crowned_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XBY = { # Frisian Union; alternate-history union arms
+    pattern = "pattern_horizontal_split_01.dds"
+    color1 = rgb { 189 140 91 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_lion_rampant_crowned_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XBZ = { # United Netherlands; alternate-history union arms
+    pattern = "pattern_cross.dds"
+    color1 = rgb { 189 165 104 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_lion_rampant_crowned_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XCA = { # Burgundian Empire; alternate-history union arms
+    pattern = "pattern_solid.dds"
+    color1 = rgb { 171 166 82 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_lion_rampant_crowned_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XCB = { # Asturian League; alternate-history union arms
+    pattern = "pattern_vertical_split_01.dds"
+    color1 = rgb { 101 91 189 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_castle_crown.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XCC = { # Barcelona League; alternate-history union arms
+    pattern = "pattern_horizontal_split_01.dds"
+    color1 = rgb { 123 91 189 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_castle_crown.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XCD = { # Beiran Union; alternate-history union arms
+    pattern = "pattern_cross.dds"
+    color1 = rgb { 145 91 189 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_castle_crown.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XCE = { # Algarvian League; alternate-history union arms
+    pattern = "pattern_solid.dds"
+    color1 = rgb { 167 91 189 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_castle_crown.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XCF = { # Castile-Leon; alternate-history union arms
+    pattern = "pattern_vertical_split_01.dds"
+    color1 = rgb { 189 104 189 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_castle_crown.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XCJ = { # Aragonese Crown; alternate-history union arms
+    pattern = "pattern_horizontal_split_01.dds"
+    color1 = rgb { 189 104 170 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_castle_crown.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XCK = { # Lusitanian Union; alternate-history union arms
+    pattern = "pattern_cross.dds"
+    color1 = rgb { 189 104 151 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_castle_crown.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XCL = { # Mercian League; alternate-history union arms
+    pattern = "pattern_solid.dds"
+    color1 = rgb { 126 189 91 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_lion_rampant_crowned_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XCM = { # West Saxon Union; alternate-history union arms
+    pattern = "pattern_vertical_split_01.dds"
+    color1 = rgb { 104 189 91 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_lion_rampant_crowned_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XCN = { # Gwynedd Union; alternate-history union arms
+    pattern = "pattern_horizontal_split_01.dds"
+    color1 = rgb { 91 189 99 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_lion_rampant_crowned_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XCO = { # Leinster Union; alternate-history union arms
+    pattern = "pattern_cross.dds"
+    color1 = rgb { 91 189 121 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_lion_rampant_crowned_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XCQ = { # United Isles; alternate-history union arms
+    pattern = "pattern_solid.dds"
+    color1 = rgb { 82 171 129 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_lion_rampant_crowned_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XCR = { # Tyrolean Union; alternate-history union arms
+    pattern = "pattern_vertical_split_01.dds"
+    color1 = rgb { 189 91 168 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XCS = { # Moravian League; alternate-history union arms
+    pattern = "pattern_horizontal_split_01.dds"
+    color1 = rgb { 189 91 146 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XCU = { # Transdanubian League; alternate-history union arms
+    pattern = "pattern_cross.dds"
+    color1 = rgb { 189 91 124 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XCV = { # Alpine Confederation; alternate-history union arms
+    pattern = "pattern_solid.dds"
+    color1 = rgb { 189 104 114 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XCW = { # Alpine Empire; alternate-history union arms
+    pattern = "pattern_vertical_split_01.dds"
+    color1 = rgb { 171 91 82 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XCX = { # Danubian Union; alternate-history union arms
+    pattern = "pattern_horizontal_split_01.dds"
+    color1 = rgb { 189 131 104 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XCY = { # Danubian Empire; alternate-history union arms
+    pattern = "pattern_cross.dds"
+    color1 = rgb { 171 131 82 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XCZ = { # Gaelic Commonwealth; alternate-history union arms
+    pattern = "pattern_solid.dds"
+    color1 = rgb { 130 104 189 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_lion_rampant_crowned_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XDB = { # Pannonian Union; alternate-history union arms
+    pattern = "pattern_vertical_split_01.dds"
+    color1 = rgb { 171 170 70 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XDC = { # Greater Polish League; alternate-history union arms
+    pattern = "pattern_horizontal_split_01.dds"
+    color1 = rgb { 91 189 166 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XDD = { # Lesser Polish League; alternate-history union arms
+    pattern = "pattern_cross.dds"
+    color1 = rgb { 91 189 188 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XDE = { # Prussian League; alternate-history union arms
+    pattern = "pattern_solid.dds"
+    color1 = rgb { 91 168 189 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XDF = { # Livonian League; alternate-history union arms
+    pattern = "pattern_vertical_split_01.dds"
+    color1 = rgb { 91 146 189 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XDH = { # Lithuanian Crown; alternate-history union arms
+    pattern = "pattern_horizontal_split_01.dds"
+    color1 = rgb { 70 104 171 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XDI = { # Baltic Federation; alternate-history union arms
+    pattern = "pattern_cross.dds"
+    color1 = rgb { 70 82 171 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XDJ = { # Baltic Commonwealth; alternate-history union arms
+    pattern = "pattern_solid.dds"
+    color1 = rgb { 113 104 189 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XDK = { # Baltic-Ruthenian Empire; alternate-history union arms
+    pattern = "pattern_vertical_split_01.dds"
+    color1 = rgb { 111 82 171 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XDL = { # Vladimir-Suzdal League; alternate-history union arms
+    pattern = "pattern_horizontal_split_01.dds"
+    color1 = rgb { 144 91 189 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XDO = { # Upper Volga League; alternate-history union arms
+    pattern = "pattern_cross.dds"
+    color1 = rgb { 166 91 189 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XDP = { # Oka League; alternate-history union arms
+    pattern = "pattern_solid.dds"
+    color1 = rgb { 188 91 189 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XDQ = { # Novgorod League; alternate-history union arms
+    pattern = "pattern_vertical_split_01.dds"
+    color1 = rgb { 189 91 168 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XDR = { # Pomor League; alternate-history union arms
+    pattern = "pattern_horizontal_split_01.dds"
+    color1 = rgb { 189 91 146 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XDS = { # Muscovite Union; alternate-history union arms
+    pattern = "pattern_cross.dds"
+    color1 = rgb { 171 70 105 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XDT = { # Novgorodian Union; alternate-history union arms
+    pattern = "pattern_solid.dds"
+    color1 = rgb { 171 70 82 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XDU = { # Volga Union; alternate-history union arms
+    pattern = "pattern_vertical_split_01.dds"
+    color1 = rgb { 171 80 70 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XDV = { # Central Rus; alternate-history union arms
+    pattern = "pattern_horizontal_split_01.dds"
+    color1 = rgb { 189 131 104 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XDW = { # Northern Rus; alternate-history union arms
+    pattern = "pattern_cross.dds"
+    color1 = rgb { 189 150 104 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XDX = { # Southern Rus; alternate-history union arms
+    pattern = "pattern_solid.dds"
+    color1 = rgb { 189 169 104 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XDY = { # Volhynian League; alternate-history union arms
+    pattern = "pattern_vertical_split_01.dds"
+    color1 = rgb { 189 188 91 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XDZ = { # Podolian League; alternate-history union arms
+    pattern = "pattern_horizontal_split_01.dds"
+    color1 = rgb { 168 189 91 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XEA = { # Severian League; alternate-history union arms
+    pattern = "pattern_cross.dds"
+    color1 = rgb { 146 189 91 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XEB = { # Dnieper Union; alternate-history union arms
+    pattern = "pattern_solid.dds"
+    color1 = rgb { 105 171 70 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XEC = { # Galician-Volhynian Crown; alternate-history union arms
+    pattern = "pattern_vertical_split_01.dds"
+    color1 = rgb { 82 171 70 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XED = { # Ruthenian Empire; alternate-history union arms
+    pattern = "pattern_horizontal_split_01.dds"
+    color1 = rgb { 82 171 91 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XEE = { # Bosnian League; alternate-history union arms
+    pattern = "pattern_cross.dds"
+    color1 = rgb { 189 91 104 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XEF = { # Slavonian League; alternate-history union arms
+    pattern = "pattern_solid.dds"
+    color1 = rgb { 189 99 91 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XEG = { # Macedonian League; alternate-history union arms
+    pattern = "pattern_vertical_split_01.dds"
+    color1 = rgb { 189 121 91 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XEI = { # Morean League; alternate-history union arms
+    pattern = "pattern_horizontal_split_01.dds"
+    color1 = rgb { 189 142 91 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XEJ = { # Wallachian Union; alternate-history union arms
+    pattern = "pattern_cross.dds"
+    color1 = rgb { 189 164 91 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XEK = { # Danubian Principalities; alternate-history union arms
+    pattern = "pattern_solid.dds"
+    color1 = rgb { 171 168 70 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XEL = { # Illyrian League; alternate-history union arms
+    pattern = "pattern_vertical_split_01.dds"
+    color1 = rgb { 151 171 70 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XEM = { # Aegean League; alternate-history union arms
+    pattern = "pattern_horizontal_split_01.dds"
+    color1 = rgb { 129 171 70 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XEN = { # Illyrian Union; alternate-history union arms
+    pattern = "pattern_cross.dds"
+    color1 = rgb { 135 189 104 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XEO = { # Hellenic Commonwealth; alternate-history union arms
+    pattern = "pattern_solid.dds"
+    color1 = rgb { 116 189 104 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XEP = { # Balkan League; alternate-history union arms
+    pattern = "pattern_vertical_split_01.dds"
+    color1 = rgb { 104 189 111 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XEQ = { # Balkan Empire; alternate-history union arms
+    pattern = "pattern_horizontal_split_01.dds"
+    color1 = rgb { 82 171 109 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XER = { # Carpathian Empire; alternate-history union arms
+    pattern = "pattern_cross.dds"
+    color1 = rgb { 82 171 129 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XES = { # Rif League; alternate-history union arms
+    pattern = "pattern_solid.dds"
+    color1 = rgb { 188 189 91 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_crescent_charge.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XET = { # Sous Union; alternate-history union arms
+    pattern = "pattern_vertical_split_01.dds"
+    color1 = rgb { 166 189 91 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_crescent_charge.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XEU = { # Tlemcen League; alternate-history union arms
+    pattern = "pattern_horizontal_split_01.dds"
+    color1 = rgb { 144 189 91 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_crescent_charge.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XEV = { # Kabyle League; alternate-history union arms
+    pattern = "pattern_cross.dds"
+    color1 = rgb { 123 189 91 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_crescent_charge.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XEW = { # Tunisian Sahel League; alternate-history union arms
+    pattern = "pattern_solid.dds"
+    color1 = rgb { 101 189 91 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_crescent_charge.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XEX = { # Tripolitanian League; alternate-history union arms
+    pattern = "pattern_vertical_split_01.dds"
+    color1 = rgb { 91 189 102 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_crescent_charge.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XEY = { # Cyrenaican League; alternate-history union arms
+    pattern = "pattern_horizontal_split_01.dds"
+    color1 = rgb { 91 189 124 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_crescent_charge.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XEZ = { # Delta League; alternate-history union arms
+    pattern = "pattern_cross.dds"
+    color1 = rgb { 91 189 146 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_crescent_charge.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XFA = { # Upper Egyptian Union; alternate-history union arms
+    pattern = "pattern_solid.dds"
+    color1 = rgb { 91 189 168 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_crescent_charge.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XFC = { # Atlas Union; alternate-history union arms
+    pattern = "pattern_vertical_split_01.dds"
+    color1 = rgb { 70 170 171 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_crescent_charge.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XFD = { # Central Maghreb Union; alternate-history union arms
+    pattern = "pattern_horizontal_split_01.dds"
+    color1 = rgb { 70 148 171 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_crescent_charge.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XFE = { # Ifriqiyan League; alternate-history union arms
+    pattern = "pattern_cross.dds"
+    color1 = rgb { 70 125 171 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_crescent_charge.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XFF = { # Nile Union; alternate-history union arms
+    pattern = "pattern_solid.dds"
+    color1 = rgb { 70 103 171 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_crescent_charge.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XFG = { # Western Maghreb; alternate-history union arms
+    pattern = "pattern_vertical_split_01.dds"
+    color1 = rgb { 104 113 189 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_crescent_charge.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XFH = { # Ifriqiyan Crown; alternate-history union arms
+    pattern = "pattern_horizontal_split_01.dds"
+    color1 = rgb { 114 104 189 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_crescent_charge.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XFI = { # Eastern Maghreb; alternate-history union arms
+    pattern = "pattern_cross.dds"
+    color1 = rgb { 132 104 189 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_crescent_charge.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XFJ = { # Maghrebi Empire; alternate-history union arms
+    pattern = "pattern_solid.dds"
+    color1 = rgb { 132 82 171 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_crescent_charge.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XFK = { # North African Empire; alternate-history union arms
+    pattern = "pattern_vertical_split_01.dds"
+    color1 = rgb { 151 82 171 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_crescent_charge.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XFL = { # Bithynian League; alternate-history union arms
+    pattern = "pattern_horizontal_split_01.dds"
+    color1 = rgb { 91 151 189 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XFM = { # Cappadocian League; alternate-history union arms
+    pattern = "pattern_cross.dds"
+    color1 = rgb { 91 129 189 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XFN = { # Cilician League; alternate-history union arms
+    pattern = "pattern_solid.dds"
+    color1 = rgb { 91 107 189 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XFO = { # Pontic League; alternate-history union arms
+    pattern = "pattern_vertical_split_01.dds"
+    color1 = rgb { 95 91 189 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XFP = { # Marmaran Union; alternate-history union arms
+    pattern = "pattern_horizontal_split_01.dds"
+    color1 = rgb { 97 70 171 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XFQ = { # Anatolian Plateau Union; alternate-history union arms
+    pattern = "pattern_cross.dds"
+    color1 = rgb { 120 70 171 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XFR = { # Pontic-Cilician Union; alternate-history union arms
+    pattern = "pattern_solid.dds"
+    color1 = rgb { 142 70 171 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XFS = { # Anatolian Commonwealth; alternate-history union arms
+    pattern = "pattern_vertical_split_01.dds"
+    color1 = rgb { 183 104 189 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XFT = { # Anatolian Empire; alternate-history union arms
+    pattern = "pattern_horizontal_split_01.dds"
+    color1 = rgb { 171 82 157 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XFU = { # Damascene League; alternate-history union arms
+    pattern = "pattern_cross.dds"
+    color1 = rgb { 94 189 91 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_castle_crown.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XFV = { # Aleppine League; alternate-history union arms
+    pattern = "pattern_solid.dds"
+    color1 = rgb { 91 189 109 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_castle_crown.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XFW = { # Lebanese League; alternate-history union arms
+    pattern = "pattern_vertical_split_01.dds"
+    color1 = rgb { 91 189 130 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_castle_crown.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XFX = { # Palestinian League; alternate-history union arms
+    pattern = "pattern_horizontal_split_01.dds"
+    color1 = rgb { 91 189 152 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_castle_crown.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XFY = { # Baghdadi League; alternate-history union arms
+    pattern = "pattern_cross.dds"
+    color1 = rgb { 91 189 174 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_castle_crown.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XFZ = { # Basran League; alternate-history union arms
+    pattern = "pattern_solid.dds"
+    color1 = rgb { 91 182 189 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_castle_crown.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XGA = { # Mosul League; alternate-history union arms
+    pattern = "pattern_vertical_split_01.dds"
+    color1 = rgb { 91 160 189 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_castle_crown.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XGB = { # Syrian Union; alternate-history union arms
+    pattern = "pattern_horizontal_split_01.dds"
+    color1 = rgb { 70 119 171 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_castle_crown.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XGC = { # Mesopotamian Union; alternate-history union arms
+    pattern = "pattern_cross.dds"
+    color1 = rgb { 70 96 171 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_castle_crown.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XGD = { # Fertile Crescent; alternate-history union arms
+    pattern = "pattern_solid.dds"
+    color1 = rgb { 104 107 189 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_castle_crown.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XGE = { # Mashriqi Empire; alternate-history union arms
+    pattern = "pattern_vertical_split_01.dds"
+    color1 = rgb { 98 82 171 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_castle_crown.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XGF = { # Hejazi League; alternate-history union arms
+    pattern = "pattern_horizontal_split_01.dds"
+    color1 = rgb { 91 157 189 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_crescent_charge.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XGG = { # Najdi League; alternate-history union arms
+    pattern = "pattern_cross.dds"
+    color1 = rgb { 91 135 189 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_crescent_charge.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XGH = { # Omani League; alternate-history union arms
+    pattern = "pattern_solid.dds"
+    color1 = rgb { 91 113 189 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_crescent_charge.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XGI = { # Yemeni League; alternate-history union arms
+    pattern = "pattern_vertical_split_01.dds"
+    color1 = rgb { 91 92 189 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_crescent_charge.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XGJ = { # Hadrami League; alternate-history union arms
+    pattern = "pattern_horizontal_split_01.dds"
+    color1 = rgb { 111 91 189 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_crescent_charge.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XGK = { # Western Arabian Union; alternate-history union arms
+    pattern = "pattern_cross.dds"
+    color1 = rgb { 114 70 171 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_crescent_charge.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XGL = { # Southern Arabian Union; alternate-history union arms
+    pattern = "pattern_solid.dds"
+    color1 = rgb { 136 70 171 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_crescent_charge.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XGM = { # Eastern Arabian Union; alternate-history union arms
+    pattern = "pattern_vertical_split_01.dds"
+    color1 = rgb { 159 70 171 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_crescent_charge.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XGN = { # Arabian Empire; alternate-history union arms
+    pattern = "pattern_horizontal_split_01.dds"
+    color1 = rgb { 171 82 162 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_crescent_charge.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XGO = { # Fars League; alternate-history union arms
+    pattern = "pattern_cross.dds"
+    color1 = rgb { 141 189 91 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_lion_rampant_crowned_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XGP = { # Azerbaijani League; alternate-history union arms
+    pattern = "pattern_solid.dds"
+    color1 = rgb { 120 189 91 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_lion_rampant_crowned_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XGQ = { # Caspian League; alternate-history union arms
+    pattern = "pattern_vertical_split_01.dds"
+    color1 = rgb { 98 189 91 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_lion_rampant_crowned_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XGR = { # Kerman League; alternate-history union arms
+    pattern = "pattern_horizontal_split_01.dds"
+    color1 = rgb { 91 189 105 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_lion_rampant_crowned_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XGS = { # Khurasani League; alternate-history union arms
+    pattern = "pattern_cross.dds"
+    color1 = rgb { 91 189 127 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_lion_rampant_crowned_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XGT = { # Khuzestani League; alternate-history union arms
+    pattern = "pattern_solid.dds"
+    color1 = rgb { 91 189 149 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_lion_rampant_crowned_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XGU = { # Kurdish League; alternate-history union arms
+    pattern = "pattern_vertical_split_01.dds"
+    color1 = rgb { 91 189 170 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_lion_rampant_crowned_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XGV = { # Persian Heartland; alternate-history union arms
+    pattern = "pattern_horizontal_split_01.dds"
+    color1 = rgb { 70 167 171 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_lion_rampant_crowned_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XGW = { # Caspian Union; alternate-history union arms
+    pattern = "pattern_cross.dds"
+    color1 = rgb { 70 145 171 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_lion_rampant_crowned_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XGX = { # Khurasanian Union; alternate-history union arms
+    pattern = "pattern_solid.dds"
+    color1 = rgb { 70 122 171 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_lion_rampant_crowned_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XGY = { # Southern Persian Union; alternate-history union arms
+    pattern = "pattern_vertical_split_01.dds"
+    color1 = rgb { 70 100 171 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_lion_rampant_crowned_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XGZ = { # Western Persian Crown; alternate-history union arms
+    pattern = "pattern_horizontal_split_01.dds"
+    color1 = rgb { 104 110 189 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_lion_rampant_crowned_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XHA = { # Caspian Crown; alternate-history union arms
+    pattern = "pattern_cross.dds"
+    color1 = rgb { 116 104 189 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_lion_rampant_crowned_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XHC = { # Eastern Persian Crown; alternate-history union arms
+    pattern = "pattern_solid.dds"
+    color1 = rgb { 135 104 189 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_lion_rampant_crowned_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XHD = { # Kartlian League; alternate-history union arms
+    pattern = "pattern_vertical_split_01.dds"
+    color1 = rgb { 184 189 91 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XHE = { # Western Georgian League; alternate-history union arms
+    pattern = "pattern_horizontal_split_01.dds"
+    color1 = rgb { 162 189 91 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XHF = { # Armenian Highland League; alternate-history union arms
+    pattern = "pattern_cross.dds"
+    color1 = rgb { 140 189 91 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XHG = { # Shirvani League; alternate-history union arms
+    pattern = "pattern_solid.dds"
+    color1 = rgb { 118 189 91 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XHH = { # Caucasian League; alternate-history union arms
+    pattern = "pattern_vertical_split_01.dds"
+    color1 = rgb { 76 171 70 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XHI = { # Caucasian Commonwealth; alternate-history union arms
+    pattern = "pattern_horizontal_split_01.dds"
+    color1 = rgb { 104 189 117 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XHJ = { # Caucasian Empire; alternate-history union arms
+    pattern = "pattern_cross.dds"
+    color1 = rgb { 82 171 116 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_eagle_doubleheaded_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}
+
+XHK = { # Turco-Persian Empire; alternate-history union arms
+    pattern = "pattern_solid.dds"
+    color1 = rgb { 171 95 82 }
+    color2 = "white"
+    color3 = "yellow"
+    colored_emblem = {
+        texture = "ce_lion_rampant_crowned_wide.dds"
+        color1 = "yellow"
+        color2 = "black"
+        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
+    }
+}

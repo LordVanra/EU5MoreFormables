@@ -1,0 +1,14 @@
+{
+  "name": "More Formables",
+  "id": "arnav.european_formable_progression",
+  "version": "1.0.0",
+  "game_id": "eu5",
+  "supported_game_version": "1.4.*",
+  "short_description": "173 formables across Europe, North Africa and the Middle East, with progression through tiers 1-4.",
+  "tags": [
+    "Gameplay",
+    "Historical"
+  ],
+  "relationships": [],
+  "game_custom_data": {}
+}

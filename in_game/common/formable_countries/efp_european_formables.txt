@@ -1,0 +1,7409 @@
+# Italy / tier 1: Ligurian League
+efp_xaa_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:italian_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:liguria_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:genoa
+    }
+    name = XAA
+    flag = XAA
+    adjective = XAA_ADJ
+    tag = XAA
+    color = efp_map_XAA
+    areas = { liguria_area }
+    form_effect = {
+
+    }
+}
+
+# Italy / tier 1: Lombard League
+efp_xab_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:italian_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:lombardy_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:milano
+    }
+    name = XAB
+    flag = XAB
+    adjective = XAB_ADJ
+    tag = XAB
+    color = efp_map_XAB
+    areas = { lombardy_area }
+    form_effect = {
+
+    }
+}
+
+# Italy / tier 1: Piedmontese League
+efp_xad_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:italian_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:piemonte_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:turin
+    }
+    name = XAD
+    flag = XAD
+    adjective = XAD_ADJ
+    tag = XAD
+    color = efp_map_XAD
+    areas = { piemonte_area }
+    form_effect = {
+
+    }
+}
+
+# Italy / tier 1: Emilian League
+efp_xae_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:italian_group
+
+            }
+        }
+        capital = {
+            OR = {
+                province_definition = province_definition:bologna_province
+                province_definition = province_definition:modena_province
+                province_definition = province_definition:parma_province
+                province_definition = province_definition:reggioem_province
+                province_definition = province_definition:ferrara_province
+                province_definition = province_definition:piacenza_province
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:bologna
+        owns = location:modena
+    }
+    name = XAE
+    flag = XAE
+    adjective = XAE_ADJ
+    tag = XAE
+    color = efp_map_XAE
+    provinces = { bologna_province modena_province parma_province reggioem_province ferrara_province piacenza_province }
+    form_effect = {
+
+    }
+}
+
+# Italy / tier 1: Romagnol League
+efp_xaf_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:italian_group
+
+            }
+        }
+        capital = {
+            OR = {
+                province_definition = province_definition:romagna_province
+                province_definition = province_definition:urbino_province
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:ravenna
+    }
+    name = XAF
+    flag = XAF
+    adjective = XAF_ADJ
+    tag = XAF
+    color = efp_map_XAF
+    provinces = { romagna_province urbino_province }
+    form_effect = {
+
+    }
+}
+
+# Italy / tier 1: Marcher League
+efp_xag_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:italian_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:marche_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:ancona
+    }
+    name = XAG
+    flag = XAG
+    adjective = XAG_ADJ
+    tag = XAG
+    color = efp_map_XAG
+    areas = { marche_area }
+    form_effect = {
+
+    }
+}
+
+# Italy / tier 1: Apulian League
+efp_xah_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:italian_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:apulia_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:bari
+    }
+    name = XAH
+    flag = XAH
+    adjective = XAH_ADJ
+    tag = XAH
+    color = efp_map_XAH
+    areas = { apulia_area }
+    form_effect = {
+
+    }
+}
+
+# Italy / tier 2: Tuscany-Emilia
+efp_xai_f = {
+    level = 2
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:italian_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:tuscany_area
+                area = area:emilia_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:florence
+        owns = location:bologna
+    }
+    name = XAI
+    flag = XAI
+    adjective = XAI_ADJ
+    tag = XAI
+    color = efp_map_XAI
+    areas = { tuscany_area emilia_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 2 }
+            set_country_rank_effect = { rank = country_rank:rank_duchy }
+        }
+    }
+}
+
+# Italy / tier 2: Etrurian Union
+efp_xak_f = {
+    level = 2
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:italian_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:tuscany_area
+                area = area:lazio_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:florence
+        owns = location:rome
+    }
+    name = XAK
+    flag = XAK
+    adjective = XAK_ADJ
+    tag = XAK
+    color = efp_map_XAK
+    areas = { tuscany_area lazio_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 2 }
+            set_country_rank_effect = { rank = country_rank:rank_duchy }
+        }
+    }
+}
+
+# Italy / tier 2: Liguria-Piedmont
+efp_xam_f = {
+    level = 2
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:italian_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:liguria_area
+                area = area:piemonte_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:genoa
+        owns = location:turin
+    }
+    name = XAM
+    flag = XAM
+    adjective = XAM_ADJ
+    tag = XAM
+    color = efp_map_XAM
+    areas = { liguria_area piemonte_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 2 }
+            set_country_rank_effect = { rank = country_rank:rank_duchy }
+        }
+    }
+}
+
+# Italy / tier 2: Padan League
+efp_xan_f = {
+    level = 2
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:italian_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:lombardy_area
+                area = area:emilia_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:milano
+        owns = location:bologna
+    }
+    name = XAN
+    flag = XAN
+    adjective = XAN_ADJ
+    tag = XAN
+    color = efp_map_XAN
+    areas = { lombardy_area emilia_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 2 }
+            set_country_rank_effect = { rank = country_rank:rank_duchy }
+        }
+    }
+}
+
+# Italy / tier 2: Adriatic League
+efp_xaq_f = {
+    level = 2
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:italian_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:veneto_area
+                area = area:marche_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:venice
+        owns = location:ancona
+    }
+    name = XAQ
+    flag = XAQ
+    adjective = XAQ_ADJ
+    tag = XAQ
+    color = efp_map_XAQ
+    areas = { veneto_area marche_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 2 }
+            set_country_rank_effect = { rank = country_rank:rank_duchy }
+        }
+    }
+}
+
+# Italy / tier 2: Southern Italian League
+efp_xar_f = {
+    level = 2
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:italian_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:campania_area
+                area = area:apulia_area
+                area = area:basilicata_area
+                area = area:abruzzo_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:naples
+        owns = location:bari
+    }
+    name = XAR
+    flag = XAR
+    adjective = XAR_ADJ
+    tag = XAR
+    color = efp_map_XAR
+    areas = { campania_area apulia_area basilicata_area abruzzo_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 2 }
+            set_country_rank_effect = { rank = country_rank:rank_duchy }
+        }
+    }
+}
+
+# Italy / tier 3: Central Italy
+efp_xas_f = {
+    level = 3
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:italian_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:tuscany_area
+                area = area:emilia_area
+                area = area:marche_area
+                area = area:lazio_area
+                area = area:abruzzo_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:florence
+        owns = location:bologna
+        owns = location:rome
+    }
+    name = XAS
+    flag = XAS
+    adjective = XAS_ADJ
+    tag = XAS
+    color = efp_map_XAS
+    areas = { tuscany_area emilia_area marche_area lazio_area abruzzo_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 3 }
+            set_country_rank_effect = { rank = country_rank:rank_kingdom }
+        }
+    }
+}
+
+# Italy / tier 3: Upper Italy
+efp_xat_f = {
+    level = 3
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:italian_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:liguria_area
+                area = area:piemonte_area
+                area = area:lombardy_area
+                area = area:emilia_area
+                area = area:veneto_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:genoa
+        owns = location:milano
+        owns = location:venice
+    }
+    name = XAT
+    flag = XAT
+    adjective = XAT_ADJ
+    tag = XAT
+    color = efp_map_XAT
+    areas = { liguria_area piemonte_area lombardy_area emilia_area veneto_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 3 }
+            set_country_rank_effect = { rank = country_rank:rank_kingdom }
+        }
+    }
+}
+
+# Germany / tier 1: Neckar League
+efp_xav_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:german_group
+
+            }
+        }
+        capital = {
+            OR = {
+                province_definition = province_definition:neckar_province
+                province_definition = province_definition:hohenloher_ebene_province
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:stuttgart
+    }
+    name = XAV
+    flag = XAV
+    adjective = XAV_ADJ
+    tag = XAV
+    color = efp_map_XAV
+    provinces = { neckar_province hohenloher_ebene_province }
+    form_effect = {
+
+    }
+}
+
+# Germany / tier 1: Alsatian League
+efp_xaw_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:german_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:alsace_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:strasbourg
+    }
+    name = XAW
+    flag = XAW
+    adjective = XAW_ADJ
+    tag = XAW
+    color = efp_map_XAW
+    areas = { alsace_area }
+    form_effect = {
+
+    }
+}
+
+# Germany / tier 1: Thuringian League
+efp_xax_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:german_group
+
+            }
+        }
+        capital = {
+            OR = {
+                province_definition = province_definition:thuringer_becken_province
+                province_definition = province_definition:thuringer_wald_province
+                province_definition = province_definition:saale_province
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:erfurt
+    }
+    name = XAX
+    flag = XAX
+    adjective = XAX_ADJ
+    tag = XAX
+    color = efp_map_XAX
+    provinces = { thuringer_becken_province thuringer_wald_province saale_province }
+    form_effect = {
+
+    }
+}
+
+# Germany / tier 1: Brandenburg March
+efp_xay_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:german_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:brandenburg_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:brandenburg
+    }
+    name = XAY
+    flag = XAY
+    adjective = XAY_ADJ
+    tag = XAY
+    color = efp_map_XAY
+    areas = { brandenburg_area }
+    form_effect = {
+
+    }
+}
+
+# Germany / tier 1: Holstein League
+efp_xaz_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:german_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:holstein_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:kiel
+    }
+    name = XAZ
+    flag = XAZ
+    adjective = XAZ_ADJ
+    tag = XAZ
+    color = efp_map_XAZ
+    areas = { holstein_area }
+    form_effect = {
+
+    }
+}
+
+# Germany / tier 1: Hessian League
+efp_xba_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:german_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:hesse_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:kassel
+    }
+    name = XBA
+    flag = XBA
+    adjective = XBA_ADJ
+    tag = XBA
+    color = efp_map_XBA
+    areas = { hesse_area }
+    form_effect = {
+
+    }
+}
+
+# Germany / tier 1: Main League
+efp_xbb_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:german_group
+
+            }
+        }
+        capital = {
+            OR = {
+                province_definition = province_definition:main_franconia_province
+                province_definition = province_definition:frankische_schweiz_province
+                province_definition = province_definition:frankenwald_province
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:wurzburg
+        owns = location:bamberg
+    }
+    name = XBB
+    flag = XBB
+    adjective = XBB_ADJ
+    tag = XBB
+    color = efp_map_XBB
+    provinces = { main_franconia_province frankische_schweiz_province frankenwald_province }
+    form_effect = {
+
+    }
+}
+
+# Germany / tier 2: Elbe Union
+efp_xbd_f = {
+    level = 2
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:german_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:brandenburg_area
+                area = area:upper_saxony_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:berlin
+        owns = location:dresden
+    }
+    name = XBD
+    flag = XBD
+    adjective = XBD_ADJ
+    tag = XBD
+    color = efp_map_XBD
+    areas = { brandenburg_area upper_saxony_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 2 }
+            set_country_rank_effect = { rank = country_rank:rank_duchy }
+        }
+    }
+}
+
+# Germany / tier 2: Hanseatic Federation
+efp_xbe_f = {
+    level = 2
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:german_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:holstein_area
+                area = area:lower_saxony_area
+                area = area:mecklenburg_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:hamburg
+        owns = location:lubeck
+    }
+    name = XBE
+    flag = XBE
+    adjective = XBE_ADJ
+    tag = XBE
+    color = efp_map_XBE
+    areas = { holstein_area lower_saxony_area mecklenburg_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 2 }
+            set_country_rank_effect = { rank = country_rank:rank_duchy }
+        }
+    }
+}
+
+# Germany / tier 3: North German Federation
+efp_xbf_f = {
+    level = 3
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:german_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:holstein_area
+                area = area:lower_saxony_area
+                area = area:mecklenburg_area
+                area = area:pomerania_area
+                area = area:brandenburg_area
+                area = area:upper_saxony_area
+                area = area:westphalia_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:hamburg
+        owns = location:berlin
+        owns = location:dresden
+    }
+    name = XBF
+    flag = XBF
+    adjective = XBF_ADJ
+    tag = XBF
+    color = efp_map_XBF
+    areas = { holstein_area lower_saxony_area mecklenburg_area pomerania_area brandenburg_area upper_saxony_area westphalia_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 3 }
+            set_country_rank_effect = { rank = country_rank:rank_kingdom }
+        }
+    }
+}
+
+# Germany / tier 3: South German Federation
+efp_xbg_f = {
+    level = 3
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:german_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:swabia_area
+                area = area:franconia_area
+                area = area:bavaria_area
+                area = area:upper_rhine_area
+                area = area:alsace_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:munich
+        owns = location:nuremberg
+        owns = location:stuttgart
+    }
+    name = XBG
+    flag = XBG
+    adjective = XBG_ADJ
+    tag = XBG
+    color = efp_map_XBG
+    areas = { swabia_area franconia_area bavaria_area upper_rhine_area alsace_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 3 }
+            set_country_rank_effect = { rank = country_rank:rank_kingdom }
+        }
+    }
+}
+
+# Germany / tier 3: Rhenish Federation
+efp_xbh_f = {
+    level = 3
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:german_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:rhineland_area
+                area = area:upper_rhine_area
+                area = area:alsace_area
+                area = area:hesse_area
+                area = area:westphalia_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:cologne
+        owns = location:mainz
+        owns = location:strasbourg
+    }
+    name = XBH
+    flag = XBH
+    adjective = XBH_ADJ
+    tag = XBH
+    color = efp_map_XBH
+    areas = { rhineland_area upper_rhine_area alsace_area hesse_area westphalia_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 3 }
+            set_country_rank_effect = { rank = country_rank:rank_kingdom }
+        }
+    }
+}
+
+# France / tier 1: Norman Union
+efp_xbi_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:celtic_group
+                has_culture_group = culture_group:french_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:normandy_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:rouen
+    }
+    name = XBI
+    flag = XBI
+    adjective = XBI_ADJ
+    tag = XBI
+    color = efp_map_XBI
+    areas = { normandy_area }
+    form_effect = {
+
+    }
+}
+
+# France / tier 1: Breton Union
+efp_xbj_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:celtic_group
+                has_culture_group = culture_group:french_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:brittany_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:rennes
+    }
+    name = XBJ
+    flag = XBJ
+    adjective = XBJ_ADJ
+    tag = XBJ
+    color = efp_map_XBJ
+    areas = { brittany_area }
+    form_effect = {
+
+    }
+}
+
+# France / tier 1: Burgundian League
+efp_xbl_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:celtic_group
+                has_culture_group = culture_group:french_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:burgundy_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:dijon
+    }
+    name = XBL
+    flag = XBL
+    adjective = XBL_ADJ
+    tag = XBL
+    color = efp_map_XBL
+    areas = { burgundy_area }
+    form_effect = {
+
+    }
+}
+
+# France / tier 1: Champenois League
+efp_xbm_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:celtic_group
+                has_culture_group = culture_group:french_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:champagne_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:troyes
+    }
+    name = XBM
+    flag = XBM
+    adjective = XBM_ADJ
+    tag = XBM
+    color = efp_map_XBM
+    areas = { champagne_area }
+    form_effect = {
+
+    }
+}
+
+# France / tier 1: Auvergnat Union
+efp_xbn_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:celtic_group
+                has_culture_group = culture_group:french_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:auvergne_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:clermont
+    }
+    name = XBN
+    flag = XBN
+    adjective = XBN_ADJ
+    tag = XBN
+    color = efp_map_XBN
+    areas = { auvergne_area }
+    form_effect = {
+
+    }
+}
+
+# France / tier 1: Provencal Union
+efp_xbo_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:celtic_group
+                has_culture_group = culture_group:french_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:provence_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:aix_en_provence
+    }
+    name = XBO
+    flag = XBO
+    adjective = XBO_ADJ
+    tag = XBO
+    color = efp_map_XBO
+    areas = { provence_area }
+    form_effect = {
+
+    }
+}
+
+# France / tier 1: Gascon League
+efp_xbp_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:celtic_group
+                has_culture_group = culture_group:french_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:gascony_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:auch
+    }
+    name = XBP
+    flag = XBP
+    adjective = XBP_ADJ
+    tag = XBP
+    color = efp_map_XBP
+    areas = { gascony_area }
+    form_effect = {
+
+    }
+}
+
+# France / tier 2: Armorican Union
+efp_xbq_f = {
+    level = 2
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:celtic_group
+                has_culture_group = culture_group:french_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:brittany_area
+                area = area:anjou_area
+                area = area:poitou_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:rennes
+        owns = location:nantes
+        owns = location:angers
+    }
+    name = XBQ
+    flag = XBQ
+    adjective = XBQ_ADJ
+    tag = XBQ
+    color = efp_map_XBQ
+    areas = { brittany_area anjou_area poitou_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 2 }
+            set_country_rank_effect = { rank = country_rank:rank_duchy }
+        }
+    }
+}
+
+# France / tier 2: Northern French League
+efp_xbr_f = {
+    level = 2
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:celtic_group
+                has_culture_group = culture_group:french_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:normandy_area
+                area = area:picardy_area
+                area = area:ile_de_france_area
+                area = area:champagne_area
+                area = area:orleanais_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:paris
+        owns = location:rouen
+        owns = location:troyes
+    }
+    name = XBR
+    flag = XBR
+    adjective = XBR_ADJ
+    tag = XBR
+    color = efp_map_XBR
+    areas = { normandy_area picardy_area ile_de_france_area champagne_area orleanais_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 2 }
+            set_country_rank_effect = { rank = country_rank:rank_duchy }
+        }
+    }
+}
+
+# France / tier 2: Aquitanian Crown
+efp_xbs_f = {
+    level = 2
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:celtic_group
+                has_culture_group = culture_group:french_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:guyenne_area
+                area = area:gascony_area
+                area = area:poitou_area
+                area = area:auvergne_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:bordeaux
+        owns = location:poitiers
+    }
+    name = XBS
+    flag = XBS
+    adjective = XBS_ADJ
+    tag = XBS
+    color = efp_map_XBS
+    areas = { guyenne_area gascony_area poitou_area auvergne_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 2 }
+            set_country_rank_effect = { rank = country_rank:rank_duchy }
+        }
+    }
+}
+
+# France / tier 2: Burgundian Union
+efp_xbt_f = {
+    level = 2
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:celtic_group
+                has_culture_group = culture_group:french_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:burgundy_area
+                area = area:franche_comte_area
+                area = area:lorraine_area
+                area = area:champagne_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:dijon
+        owns = location:besancon
+        owns = location:nancy
+    }
+    name = XBT
+    flag = XBT
+    adjective = XBT_ADJ
+    tag = XBT
+    color = efp_map_XBT
+    areas = { burgundy_area franche_comte_area lorraine_area champagne_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 2 }
+            set_country_rank_effect = { rank = country_rank:rank_duchy }
+        }
+    }
+}
+
+# France / tier 4: Frankish Empire
+efp_xbu_f = {
+    level = 4
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:celtic_group
+                has_culture_group = culture_group:french_group
+                has_culture_group = culture_group:german_group
+                has_culture_group = culture_group:netherlandish_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:ile_de_france_area
+                area = area:orleanais_area
+                area = area:champagne_area
+                area = area:picardy_area
+                area = area:normandy_area
+                area = area:anjou_area
+                area = area:poitou_area
+                area = area:guyenne_area
+                area = area:gascony_area
+                area = area:auvergne_area
+                area = area:burgundy_area
+                area = area:franche_comte_area
+                area = area:lorraine_area
+                area = area:lyonnais_area
+                area = area:languedoc_area
+                area = area:provence_area
+                area = area:brabant_area
+                area = area:flanders_area
+                area = area:wallonia_area
+                area = area:rhineland_area
+                area = area:upper_rhine_area
+                area = area:alsace_area
+                area = area:hesse_area
+                area = area:westphalia_area
+                area = area:franconia_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:paris
+        owns = location:aachen
+        owns = location:dijon
+    }
+    name = XBU
+    flag = XBU
+    adjective = XBU_ADJ
+    tag = XBU
+    color = efp_map_XBU
+    areas = { ile_de_france_area orleanais_area champagne_area picardy_area normandy_area anjou_area poitou_area guyenne_area gascony_area auvergne_area burgundy_area franche_comte_area lorraine_area lyonnais_area languedoc_area provence_area brabant_area flanders_area wallonia_area rhineland_area upper_rhine_area alsace_area hesse_area westphalia_area franconia_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 4 }
+            set_country_rank_effect = { rank = country_rank:rank_empire }
+        }
+    }
+}
+
+# Low Countries / tier 1: Brabantine League
+efp_xbv_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:french_group
+                has_culture_group = culture_group:german_group
+                has_culture_group = culture_group:netherlandish_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:brabant_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:brussels
+    }
+    name = XBV
+    flag = XBV
+    adjective = XBV_ADJ
+    tag = XBV
+    color = efp_map_XBV
+    areas = { brabant_area }
+    form_effect = {
+
+    }
+}
+
+# Low Countries / tier 1: Flemish League
+efp_xbw_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:french_group
+                has_culture_group = culture_group:german_group
+                has_culture_group = culture_group:netherlandish_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:flanders_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:bruges
+    }
+    name = XBW
+    flag = XBW
+    adjective = XBW_ADJ
+    tag = XBW
+    color = efp_map_XBW
+    areas = { flanders_area }
+    form_effect = {
+
+    }
+}
+
+# Low Countries / tier 1: Hollandic League
+efp_xbx_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:french_group
+                has_culture_group = culture_group:german_group
+                has_culture_group = culture_group:netherlandish_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:holland_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:amsterdam
+    }
+    name = XBX
+    flag = XBX
+    adjective = XBX_ADJ
+    tag = XBX
+    color = efp_map_XBX
+    areas = { holland_area }
+    form_effect = {
+
+    }
+}
+
+# Low Countries / tier 1: Frisian Union
+efp_xby_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:french_group
+                has_culture_group = culture_group:german_group
+                has_culture_group = culture_group:netherlandish_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:friesland_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:leeuwarden
+    }
+    name = XBY
+    flag = XBY
+    adjective = XBY_ADJ
+    tag = XBY
+    color = efp_map_XBY
+    areas = { friesland_area }
+    form_effect = {
+
+    }
+}
+
+# Low Countries / tier 3: United Netherlands
+efp_xbz_f = {
+    level = 3
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:french_group
+                has_culture_group = culture_group:german_group
+                has_culture_group = culture_group:netherlandish_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:brabant_area
+                area = area:flanders_area
+                area = area:holland_area
+                area = area:friesland_area
+                area = area:wallonia_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:brussels
+        owns = location:amsterdam
+        owns = location:bruges
+    }
+    name = XBZ
+    flag = XBZ
+    adjective = XBZ_ADJ
+    tag = XBZ
+    color = efp_map_XBZ
+    areas = { brabant_area flanders_area holland_area friesland_area wallonia_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 3 }
+            set_country_rank_effect = { rank = country_rank:rank_kingdom }
+        }
+    }
+}
+
+# Low Countries / tier 4: Burgundian Empire
+efp_xca_f = {
+    level = 4
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:celtic_group
+                has_culture_group = culture_group:french_group
+                has_culture_group = culture_group:german_group
+                has_culture_group = culture_group:netherlandish_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:brabant_area
+                area = area:flanders_area
+                area = area:holland_area
+                area = area:friesland_area
+                area = area:wallonia_area
+                area = area:lorraine_area
+                area = area:burgundy_area
+                area = area:franche_comte_area
+                area = area:champagne_area
+                area = area:rhineland_area
+                area = area:alsace_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:brussels
+        owns = location:dijon
+        owns = location:aachen
+    }
+    name = XCA
+    flag = XCA
+    adjective = XCA_ADJ
+    tag = XCA
+    color = efp_map_XCA
+    areas = { brabant_area flanders_area holland_area friesland_area wallonia_area lorraine_area burgundy_area franche_comte_area champagne_area rhineland_area alsace_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 4 }
+            set_country_rank_effect = { rank = country_rank:rank_empire }
+        }
+    }
+}
+
+# Iberia / tier 1: Asturian League
+efp_xcb_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:iberian_group
+
+            }
+        }
+        capital = {
+            OR = {
+                province_definition = province_definition:east_asturias_province
+                province_definition = province_definition:west_asturias_province
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:oviedo
+    }
+    name = XCB
+    flag = XCB
+    adjective = XCB_ADJ
+    tag = XCB
+    color = efp_map_XCB
+    provinces = { east_asturias_province west_asturias_province }
+    form_effect = {
+
+    }
+}
+
+# Iberia / tier 1: Barcelona League
+efp_xcc_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:iberian_group
+
+            }
+        }
+        capital = {
+            OR = {
+                province_definition = province_definition:barcelona_province
+                province_definition = province_definition:girona_province
+                province_definition = province_definition:osona_province
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:barcelona
+    }
+    name = XCC
+    flag = XCC
+    adjective = XCC_ADJ
+    tag = XCC
+    color = efp_map_XCC
+    provinces = { barcelona_province girona_province osona_province }
+    form_effect = {
+
+    }
+}
+
+# Iberia / tier 1: Beiran Union
+efp_xcd_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:iberian_group
+
+            }
+        }
+        capital = {
+            OR = {
+                province_definition = province_definition:beira_alta_province
+                province_definition = province_definition:beira_baixa_province
+                province_definition = province_definition:beira_litoral_province
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:coimbra
+    }
+    name = XCD
+    flag = XCD
+    adjective = XCD_ADJ
+    tag = XCD
+    color = efp_map_XCD
+    provinces = { beira_alta_province beira_baixa_province beira_litoral_province }
+    form_effect = {
+
+    }
+}
+
+# Iberia / tier 1: Algarvian League
+efp_xce_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:iberian_group
+
+            }
+        }
+        capital = {
+            OR = {
+                province_definition = province_definition:algarve_province
+                province_definition = province_definition:baixo_alentejo_province
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:faro
+    }
+    name = XCE
+    flag = XCE
+    adjective = XCE_ADJ
+    tag = XCE
+    color = efp_map_XCE
+    provinces = { algarve_province baixo_alentejo_province }
+    form_effect = {
+
+    }
+}
+
+# Iberia / tier 3: Castile-Leon
+efp_xcf_f = {
+    level = 3
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:iberian_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:castile_area
+                area = area:leon_area
+                area = area:galicia_area
+                area = area:extremadura_area
+                area = area:toledo_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:toledo
+        owns = location:burgos
+        owns = location:leon
+    }
+    name = XCF
+    flag = XCF
+    adjective = XCF_ADJ
+    tag = XCF
+    color = efp_map_XCF
+    areas = { castile_area leon_area galicia_area extremadura_area toledo_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 3 }
+            set_country_rank_effect = { rank = country_rank:rank_kingdom }
+        }
+    }
+}
+
+# Iberia / tier 3: Aragonese Crown
+efp_xcj_f = {
+    level = 3
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:iberian_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:aragon_area
+                area = area:catalonia_area
+                area = area:valencia_area
+                area = area:balearics_area
+                area = area:sardinia_area
+                area = area:sicily_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:zaragoza
+        owns = location:barcelona
+        owns = location:valencia
+    }
+    name = XCJ
+    flag = XCJ
+    adjective = XCJ_ADJ
+    tag = XCJ
+    color = efp_map_XCJ
+    areas = { aragon_area catalonia_area valencia_area balearics_area sardinia_area sicily_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 3 }
+            set_country_rank_effect = { rank = country_rank:rank_kingdom }
+        }
+    }
+}
+
+# Iberia / tier 3: Lusitanian Union
+efp_xck_f = {
+    level = 3
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:iberian_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:north_portugal_area
+                area = area:south_portugal_area
+                area = area:galicia_area
+                area = area:leon_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:lisbon
+        owns = location:porto
+        owns = location:santiago_compostela
+    }
+    name = XCK
+    flag = XCK
+    adjective = XCK_ADJ
+    tag = XCK
+    color = efp_map_XCK
+    areas = { north_portugal_area south_portugal_area galicia_area leon_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 3 }
+            set_country_rank_effect = { rank = country_rank:rank_kingdom }
+        }
+    }
+}
+
+# British Isles / tier 1: Mercian League
+efp_xcl_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:british_group
+                has_culture_group = culture_group:celtic_group
+                has_culture_group = culture_group:hibernian_group
+                has_culture_group = culture_group:scottish_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:midlands_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:birmingham
+    }
+    name = XCL
+    flag = XCL
+    adjective = XCL_ADJ
+    tag = XCL
+    color = efp_map_XCL
+    areas = { midlands_area }
+    form_effect = {
+
+    }
+}
+
+# British Isles / tier 1: West Saxon Union
+efp_xcm_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:british_group
+                has_culture_group = culture_group:celtic_group
+                has_culture_group = culture_group:hibernian_group
+                has_culture_group = culture_group:scottish_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:west_country_area
+                province_definition = province_definition:hampshire_province
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:winchester
+    }
+    name = XCM
+    flag = XCM
+    adjective = XCM_ADJ
+    tag = XCM
+    color = efp_map_XCM
+    areas = { west_country_area }
+    provinces = { hampshire_province }
+    form_effect = {
+
+    }
+}
+
+# British Isles / tier 1: Gwynedd Union
+efp_xcn_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:british_group
+                has_culture_group = culture_group:celtic_group
+                has_culture_group = culture_group:hibernian_group
+                has_culture_group = culture_group:scottish_group
+
+            }
+        }
+        capital = {
+            OR = {
+                province_definition = province_definition:gwynedd_province
+                province_definition = province_definition:powys_province
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:carnarvon
+    }
+    name = XCN
+    flag = XCN
+    adjective = XCN_ADJ
+    tag = XCN
+    color = efp_map_XCN
+    provinces = { gwynedd_province powys_province }
+    form_effect = {
+
+    }
+}
+
+# British Isles / tier 1: Leinster Union
+efp_xco_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:british_group
+                has_culture_group = culture_group:celtic_group
+                has_culture_group = culture_group:hibernian_group
+                has_culture_group = culture_group:scottish_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:leinster_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:dublin
+    }
+    name = XCO
+    flag = XCO
+    adjective = XCO_ADJ
+    tag = XCO
+    color = efp_map_XCO
+    areas = { leinster_area }
+    form_effect = {
+
+    }
+}
+
+# British Isles / tier 4: United Isles
+efp_xcq_f = {
+    level = 4
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:british_group
+                has_culture_group = culture_group:celtic_group
+                has_culture_group = culture_group:hibernian_group
+                has_culture_group = culture_group:scottish_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:home_counties_area
+                area = area:midlands_area
+                area = area:northumbria_area
+                area = area:east_anglia_area
+                area = area:west_country_area
+                area = area:scottish_highlands_area
+                area = area:hebrides_area
+                area = area:scottish_lowlands_area
+                area = area:wales_area
+                area = area:leinster_area
+                area = area:ulster_area
+                area = area:connaught_area
+                area = area:munster_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:london
+        owns = location:edinburgh
+        owns = location:dublin
+    }
+    name = XCQ
+    flag = XCQ
+    adjective = XCQ_ADJ
+    tag = XCQ
+    color = efp_map_XCQ
+    areas = { home_counties_area midlands_area northumbria_area east_anglia_area west_country_area scottish_highlands_area hebrides_area scottish_lowlands_area wales_area leinster_area ulster_area connaught_area munster_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 4 }
+            set_country_rank_effect = { rank = country_rank:rank_empire }
+        }
+    }
+}
+
+# Central Europe / tier 1: Tyrolean Union
+efp_xcr_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:french_group
+                has_culture_group = culture_group:german_group
+                has_culture_group = culture_group:italian_group
+                has_culture_group = culture_group:swiss_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:tirol_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:innsbruck
+    }
+    name = XCR
+    flag = XCR
+    adjective = XCR_ADJ
+    tag = XCR
+    color = efp_map_XCR
+    areas = { tirol_area }
+    form_effect = {
+
+    }
+}
+
+# Central Europe / tier 1: Moravian League
+efp_xcs_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:bohemian_group
+                has_culture_group = culture_group:carpathian_group
+                has_culture_group = culture_group:german_group
+                has_culture_group = culture_group:hungarian_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:moravia_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:brno
+    }
+    name = XCS
+    flag = XCS
+    adjective = XCS_ADJ
+    tag = XCS
+    color = efp_map_XCS
+    areas = { moravia_area }
+    form_effect = {
+
+    }
+}
+
+# Central Europe / tier 1: Transdanubian League
+efp_xcu_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:bohemian_group
+                has_culture_group = culture_group:carpathian_group
+                has_culture_group = culture_group:german_group
+                has_culture_group = culture_group:hungarian_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:transdanubia_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:fehervar
+    }
+    name = XCU
+    flag = XCU
+    adjective = XCU_ADJ
+    tag = XCU
+    color = efp_map_XCU
+    areas = { transdanubia_area }
+    form_effect = {
+
+    }
+}
+
+# Central Europe / tier 3: Alpine Confederation
+efp_xcv_f = {
+    level = 3
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:french_group
+                has_culture_group = culture_group:german_group
+                has_culture_group = culture_group:italian_group
+                has_culture_group = culture_group:swiss_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:central_switzerland_area
+                area = area:eastern_switzerland_area
+                area = area:western_switzerland_area
+                area = area:tirol_area
+                area = area:salzburg_area
+                area = area:carinthia_area
+                area = area:savoy_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:bern
+        owns = location:innsbruck
+        owns = location:chambery
+    }
+    name = XCV
+    flag = XCV
+    adjective = XCV_ADJ
+    tag = XCV
+    color = efp_map_XCV
+    areas = { central_switzerland_area eastern_switzerland_area western_switzerland_area tirol_area salzburg_area carinthia_area savoy_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 3 }
+            set_country_rank_effect = { rank = country_rank:rank_kingdom }
+        }
+    }
+}
+
+# Central Europe / tier 4: Alpine Empire
+efp_xcw_f = {
+    level = 4
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:french_group
+                has_culture_group = culture_group:german_group
+                has_culture_group = culture_group:italian_group
+                has_culture_group = culture_group:swiss_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:central_switzerland_area
+                area = area:eastern_switzerland_area
+                area = area:western_switzerland_area
+                area = area:tirol_area
+                area = area:salzburg_area
+                area = area:carinthia_area
+                area = area:savoy_area
+                area = area:austria_area
+                area = area:upper_austria_area
+                area = area:styria_area
+                area = area:piemonte_area
+                area = area:lombardy_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:bern
+        owns = location:innsbruck
+        owns = location:vienna
+        owns = location:milano
+    }
+    name = XCW
+    flag = XCW
+    adjective = XCW_ADJ
+    tag = XCW
+    color = efp_map_XCW
+    areas = { central_switzerland_area eastern_switzerland_area western_switzerland_area tirol_area salzburg_area carinthia_area savoy_area austria_area upper_austria_area styria_area piemonte_area lombardy_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 4 }
+            set_country_rank_effect = { rank = country_rank:rank_empire }
+        }
+    }
+}
+
+# Central Europe / tier 3: Danubian Union
+efp_xcx_f = {
+    level = 3
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:bohemian_group
+                has_culture_group = culture_group:carpathian_group
+                has_culture_group = culture_group:german_group
+                has_culture_group = culture_group:hungarian_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:austria_area
+                area = area:upper_austria_area
+                area = area:styria_area
+                area = area:carinthia_area
+                area = area:bohemia_area
+                area = area:moravia_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:vienna
+        owns = location:prague
+        owns = location:brno
+    }
+    name = XCX
+    flag = XCX
+    adjective = XCX_ADJ
+    tag = XCX
+    color = efp_map_XCX
+    areas = { austria_area upper_austria_area styria_area carinthia_area bohemia_area moravia_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 3 }
+            set_country_rank_effect = { rank = country_rank:rank_kingdom }
+        }
+    }
+}
+
+# Central Europe / tier 4: Danubian Empire
+efp_xcy_f = {
+    level = 4
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:bohemian_group
+                has_culture_group = culture_group:carpathian_group
+                has_culture_group = culture_group:german_group
+                has_culture_group = culture_group:hungarian_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:austria_area
+                area = area:upper_austria_area
+                area = area:styria_area
+                area = area:carinthia_area
+                area = area:bohemia_area
+                area = area:moravia_area
+                area = area:slovakia_area
+                area = area:north_alfold_area
+                area = area:south_alfold_area
+                area = area:transdanubia_area
+                area = area:transylvania_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:vienna
+        owns = location:prague
+        owns = location:buda
+    }
+    name = XCY
+    flag = XCY
+    adjective = XCY_ADJ
+    tag = XCY
+    color = efp_map_XCY
+    areas = { austria_area upper_austria_area styria_area carinthia_area bohemia_area moravia_area slovakia_area north_alfold_area south_alfold_area transdanubia_area transylvania_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 4 }
+            set_country_rank_effect = { rank = country_rank:rank_empire }
+        }
+    }
+}
+
+# British Isles / tier 3: Gaelic Commonwealth
+efp_xcz_f = {
+    level = 3
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:british_group
+                has_culture_group = culture_group:celtic_group
+                has_culture_group = culture_group:hibernian_group
+                has_culture_group = culture_group:scottish_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:leinster_area
+                area = area:ulster_area
+                area = area:connaught_area
+                area = area:munster_area
+                area = area:hebrides_area
+                area = area:scottish_highlands_area
+                area = area:scottish_lowlands_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:dublin
+        owns = location:edinburgh
+    }
+    name = XCZ
+    flag = XCZ
+    adjective = XCZ_ADJ
+    tag = XCZ
+    color = efp_map_XCZ
+    areas = { leinster_area ulster_area connaught_area munster_area hebrides_area scottish_highlands_area scottish_lowlands_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 3 }
+            set_country_rank_effect = { rank = country_rank:rank_kingdom }
+        }
+    }
+}
+
+# Central Europe / tier 2: Pannonian Union
+efp_xdb_f = {
+    level = 2
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:bohemian_group
+                has_culture_group = culture_group:carpathian_group
+                has_culture_group = culture_group:german_group
+                has_culture_group = culture_group:hungarian_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:transdanubia_area
+                area = area:north_alfold_area
+                area = area:south_alfold_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:buda
+        owns = location:fehervar
+    }
+    name = XDB
+    flag = XDB
+    adjective = XDB_ADJ
+    tag = XDB
+    color = efp_map_XDB
+    areas = { transdanubia_area north_alfold_area south_alfold_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 2 }
+            set_country_rank_effect = { rank = country_rank:rank_duchy }
+        }
+    }
+}
+
+# Eastern Europe / tier 1: Greater Polish League
+efp_xdc_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:baltic_group
+                has_culture_group = culture_group:finnic_group
+                has_culture_group = culture_group:lithuanian_group
+                has_culture_group = culture_group:polish_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:greater_poland_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:poznan
+    }
+    name = XDC
+    flag = XDC
+    adjective = XDC_ADJ
+    tag = XDC
+    color = efp_map_XDC
+    areas = { greater_poland_area }
+    form_effect = {
+
+    }
+}
+
+# Eastern Europe / tier 1: Lesser Polish League
+efp_xdd_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:baltic_group
+                has_culture_group = culture_group:finnic_group
+                has_culture_group = culture_group:lithuanian_group
+                has_culture_group = culture_group:polish_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:lesser_poland_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:krakow
+    }
+    name = XDD
+    flag = XDD
+    adjective = XDD_ADJ
+    tag = XDD
+    color = efp_map_XDD
+    areas = { lesser_poland_area }
+    form_effect = {
+
+    }
+}
+
+# Eastern Europe / tier 1: Prussian League
+efp_xde_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:baltic_group
+                has_culture_group = culture_group:finnic_group
+                has_culture_group = culture_group:german_group
+                has_culture_group = culture_group:lithuanian_group
+                has_culture_group = culture_group:polish_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:prussia_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:konigsberg
+    }
+    name = XDE
+    flag = XDE
+    adjective = XDE_ADJ
+    tag = XDE
+    color = efp_map_XDE
+    areas = { prussia_area }
+    form_effect = {
+
+    }
+}
+
+# Eastern Europe / tier 1: Livonian League
+efp_xdf_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:baltic_group
+                has_culture_group = culture_group:finnic_group
+                has_culture_group = culture_group:lithuanian_group
+                has_culture_group = culture_group:polish_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:baltic_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:riga
+    }
+    name = XDF
+    flag = XDF
+    adjective = XDF_ADJ
+    tag = XDF
+    color = efp_map_XDF
+    areas = { baltic_area }
+    form_effect = {
+
+    }
+}
+
+# Eastern Europe / tier 2: Lithuanian Crown
+efp_xdh_f = {
+    level = 2
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:baltic_group
+                has_culture_group = culture_group:finnic_group
+                has_culture_group = culture_group:lithuanian_group
+                has_culture_group = culture_group:polish_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:lithuania_area
+                area = area:samogitia_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:vilnius
+        owns = location:kaunas
+    }
+    name = XDH
+    flag = XDH
+    adjective = XDH_ADJ
+    tag = XDH
+    color = efp_map_XDH
+    areas = { lithuania_area samogitia_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 2 }
+            set_country_rank_effect = { rank = country_rank:rank_duchy }
+        }
+    }
+}
+
+# Eastern Europe / tier 2: Baltic Federation
+efp_xdi_f = {
+    level = 2
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:baltic_group
+                has_culture_group = culture_group:finnic_group
+                has_culture_group = culture_group:german_group
+                has_culture_group = culture_group:lithuanian_group
+                has_culture_group = culture_group:polish_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:baltic_area
+                area = area:prussia_area
+                area = area:samogitia_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:riga
+        owns = location:konigsberg
+    }
+    name = XDI
+    flag = XDI
+    adjective = XDI_ADJ
+    tag = XDI
+    color = efp_map_XDI
+    areas = { baltic_area prussia_area samogitia_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 2 }
+            set_country_rank_effect = { rank = country_rank:rank_duchy }
+        }
+    }
+}
+
+# Eastern Europe / tier 3: Baltic Commonwealth
+efp_xdj_f = {
+    level = 3
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:baltic_group
+                has_culture_group = culture_group:finnic_group
+                has_culture_group = culture_group:german_group
+                has_culture_group = culture_group:lithuanian_group
+                has_culture_group = culture_group:polish_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:baltic_area
+                area = area:prussia_area
+                area = area:samogitia_area
+                area = area:lithuania_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:riga
+        owns = location:konigsberg
+        owns = location:vilnius
+    }
+    name = XDJ
+    flag = XDJ
+    adjective = XDJ_ADJ
+    tag = XDJ
+    color = efp_map_XDJ
+    areas = { baltic_area prussia_area samogitia_area lithuania_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 3 }
+            set_country_rank_effect = { rank = country_rank:rank_kingdom }
+        }
+    }
+}
+
+# Eastern Europe / tier 4: Baltic-Ruthenian Empire
+efp_xdk_f = {
+    level = 4
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:baltic_group
+                has_culture_group = culture_group:finnic_group
+                has_culture_group = culture_group:lithuanian_group
+                has_culture_group = culture_group:polish_group
+                has_culture_group = culture_group:russian_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:baltic_area
+                area = area:prussia_area
+                area = area:samogitia_area
+                area = area:lithuania_area
+                area = area:central_poland_area
+                area = area:greater_poland_area
+                area = area:lesser_poland_area
+                area = area:mazovia_area
+                area = area:silesia_area
+                area = area:black_ruthenia_area
+                area = area:white_ruthenia_area
+                area = area:polesia_area
+                area = area:volhynia_area
+                area = area:red_ruthenia_area
+                area = area:right_bank_ukraine_area
+                area = area:left_bank_ukraine_area
+                area = area:podolia_area
+                area = area:severia_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:krakow
+        owns = location:warsaw
+        owns = location:vilnius
+        owns = location:kyiv
+        owns = location:riga
+    }
+    name = XDK
+    flag = XDK
+    adjective = XDK_ADJ
+    tag = XDK
+    color = efp_map_XDK
+    areas = { baltic_area prussia_area samogitia_area lithuania_area central_poland_area greater_poland_area lesser_poland_area mazovia_area silesia_area black_ruthenia_area white_ruthenia_area polesia_area volhynia_area red_ruthenia_area right_bank_ukraine_area left_bank_ukraine_area podolia_area severia_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 4 }
+            set_country_rank_effect = { rank = country_rank:rank_empire }
+        }
+    }
+}
+
+# Eastern Europe / tier 1: Vladimir-Suzdal League
+efp_xdl_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:russian_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:vladimir_area
+                area = area:suzdal_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:vladimir
+        owns = location:suzdal
+    }
+    name = XDL
+    flag = XDL
+    adjective = XDL_ADJ
+    tag = XDL
+    color = efp_map_XDL
+    areas = { vladimir_area suzdal_area }
+    form_effect = {
+
+    }
+}
+
+# Eastern Europe / tier 1: Upper Volga League
+efp_xdo_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:russian_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:tver_area
+                area = area:yaroslavl_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:tver
+        owns = location:yaroslavl
+    }
+    name = XDO
+    flag = XDO
+    adjective = XDO_ADJ
+    tag = XDO
+    color = efp_map_XDO
+    areas = { tver_area yaroslavl_area }
+    form_effect = {
+
+    }
+}
+
+# Eastern Europe / tier 1: Oka League
+efp_xdp_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:russian_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:oka_area
+                area = area:ryazan_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:ryazan
+    }
+    name = XDP
+    flag = XDP
+    adjective = XDP_ADJ
+    tag = XDP
+    color = efp_map_XDP
+    areas = { oka_area ryazan_area }
+    form_effect = {
+
+    }
+}
+
+# Eastern Europe / tier 1: Novgorod League
+efp_xdq_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:russian_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:east_novgorod_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:novgorod
+    }
+    name = XDQ
+    flag = XDQ
+    adjective = XDQ_ADJ
+    tag = XDQ
+    color = efp_map_XDQ
+    areas = { east_novgorod_area }
+    form_effect = {
+
+    }
+}
+
+# Eastern Europe / tier 1: Pomor League
+efp_xdr_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:russian_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:pomorye_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:kargopol
+    }
+    name = XDR
+    flag = XDR
+    adjective = XDR_ADJ
+    tag = XDR
+    color = efp_map_XDR
+    areas = { pomorye_area }
+    form_effect = {
+
+    }
+}
+
+# Eastern Europe / tier 2: Muscovite Union
+efp_xds_f = {
+    level = 2
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:russian_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:moscow_area
+                area = area:tver_area
+                area = area:vladimir_area
+                area = area:suzdal_area
+                area = area:oka_area
+                area = area:ryazan_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:moscow
+        owns = location:tver
+        owns = location:vladimir
+    }
+    name = XDS
+    flag = XDS
+    adjective = XDS_ADJ
+    tag = XDS
+    color = efp_map_XDS
+    areas = { moscow_area tver_area vladimir_area suzdal_area oka_area ryazan_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 2 }
+            set_country_rank_effect = { rank = country_rank:rank_duchy }
+        }
+    }
+}
+
+# Eastern Europe / tier 2: Novgorodian Union
+efp_xdt_f = {
+    level = 2
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:russian_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:west_novgorod_area
+                area = area:east_novgorod_area
+                area = area:beloozero_area
+                area = area:pomorye_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:novgorod
+        owns = location:beloozero
+    }
+    name = XDT
+    flag = XDT
+    adjective = XDT_ADJ
+    tag = XDT
+    color = efp_map_XDT
+    areas = { west_novgorod_area east_novgorod_area beloozero_area pomorye_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 2 }
+            set_country_rank_effect = { rank = country_rank:rank_duchy }
+        }
+    }
+}
+
+# Eastern Europe / tier 2: Volga Union
+efp_xdu_f = {
+    level = 2
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:russian_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:nizhny_novgorod_area
+                area = area:samara_area
+                area = area:suzdal_area
+                area = area:yaroslavl_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:nizhny_novgorod
+        owns = location:yaroslavl
+    }
+    name = XDU
+    flag = XDU
+    adjective = XDU_ADJ
+    tag = XDU
+    color = efp_map_XDU
+    areas = { nizhny_novgorod_area samara_area suzdal_area yaroslavl_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 2 }
+            set_country_rank_effect = { rank = country_rank:rank_duchy }
+        }
+    }
+}
+
+# Eastern Europe / tier 3: Central Rus
+efp_xdv_f = {
+    level = 3
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:russian_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:moscow_area
+                area = area:tver_area
+                area = area:vladimir_area
+                area = area:suzdal_area
+                area = area:oka_area
+                area = area:ryazan_area
+                area = area:smolensk_area
+                area = area:nizhny_novgorod_area
+                area = area:yaroslavl_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:moscow
+        owns = location:tver
+        owns = location:vladimir
+    }
+    name = XDV
+    flag = XDV
+    adjective = XDV_ADJ
+    tag = XDV
+    color = efp_map_XDV
+    areas = { moscow_area tver_area vladimir_area suzdal_area oka_area ryazan_area smolensk_area nizhny_novgorod_area yaroslavl_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 3 }
+            set_country_rank_effect = { rank = country_rank:rank_kingdom }
+        }
+    }
+}
+
+# Eastern Europe / tier 3: Northern Rus
+efp_xdw_f = {
+    level = 3
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:russian_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:west_novgorod_area
+                area = area:east_novgorod_area
+                area = area:beloozero_area
+                area = area:pomorye_area
+                area = area:arkhangelsk_area
+                area = area:totma_area
+                area = area:tver_area
+                area = area:yaroslavl_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:novgorod
+        owns = location:beloozero
+        owns = location:tver
+    }
+    name = XDW
+    flag = XDW
+    adjective = XDW_ADJ
+    tag = XDW
+    color = efp_map_XDW
+    areas = { west_novgorod_area east_novgorod_area beloozero_area pomorye_area arkhangelsk_area totma_area tver_area yaroslavl_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 3 }
+            set_country_rank_effect = { rank = country_rank:rank_kingdom }
+        }
+    }
+}
+
+# Eastern Europe / tier 3: Southern Rus
+efp_xdx_f = {
+    level = 3
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:russian_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:moscow_area
+                area = area:ryazan_area
+                area = area:oka_area
+                area = area:tambov_area
+                area = area:samara_area
+                area = area:nizhny_novgorod_area
+                area = area:severia_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:moscow
+        owns = location:ryazan
+        owns = location:nizhny_novgorod
+    }
+    name = XDX
+    flag = XDX
+    adjective = XDX_ADJ
+    tag = XDX
+    color = efp_map_XDX
+    areas = { moscow_area ryazan_area oka_area tambov_area samara_area nizhny_novgorod_area severia_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 3 }
+            set_country_rank_effect = { rank = country_rank:rank_kingdom }
+        }
+    }
+}
+
+# Eastern Europe / tier 1: Volhynian League
+efp_xdy_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:russian_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:volhynia_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:lutsk
+    }
+    name = XDY
+    flag = XDY
+    adjective = XDY_ADJ
+    tag = XDY
+    color = efp_map_XDY
+    areas = { volhynia_area }
+    form_effect = {
+
+    }
+}
+
+# Eastern Europe / tier 1: Podolian League
+efp_xdz_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:russian_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:podolia_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:kamianets_podilskyi
+    }
+    name = XDZ
+    flag = XDZ
+    adjective = XDZ_ADJ
+    tag = XDZ
+    color = efp_map_XDZ
+    areas = { podolia_area }
+    form_effect = {
+
+    }
+}
+
+# Eastern Europe / tier 1: Severian League
+efp_xea_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:russian_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:severia_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:chernihiv
+    }
+    name = XEA
+    flag = XEA
+    adjective = XEA_ADJ
+    tag = XEA
+    color = efp_map_XEA
+    areas = { severia_area }
+    form_effect = {
+
+    }
+}
+
+# Eastern Europe / tier 2: Dnieper Union
+efp_xeb_f = {
+    level = 2
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:russian_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:right_bank_ukraine_area
+                area = area:left_bank_ukraine_area
+                area = area:severia_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:kyiv
+        owns = location:chernihiv
+    }
+    name = XEB
+    flag = XEB
+    adjective = XEB_ADJ
+    tag = XEB
+    color = efp_map_XEB
+    areas = { right_bank_ukraine_area left_bank_ukraine_area severia_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 2 }
+            set_country_rank_effect = { rank = country_rank:rank_duchy }
+        }
+    }
+}
+
+# Eastern Europe / tier 2: Galician-Volhynian Crown
+efp_xec_f = {
+    level = 2
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:russian_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:red_ruthenia_area
+                area = area:volhynia_area
+                area = area:podolia_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:lviv
+        owns = location:lutsk
+    }
+    name = XEC
+    flag = XEC
+    adjective = XEC_ADJ
+    tag = XEC
+    color = efp_map_XEC
+    areas = { red_ruthenia_area volhynia_area podolia_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 2 }
+            set_country_rank_effect = { rank = country_rank:rank_duchy }
+        }
+    }
+}
+
+# Eastern Europe / tier 4: Ruthenian Empire
+efp_xed_f = {
+    level = 4
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:russian_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:black_ruthenia_area
+                area = area:white_ruthenia_area
+                area = area:polesia_area
+                area = area:volhynia_area
+                area = area:red_ruthenia_area
+                area = area:right_bank_ukraine_area
+                area = area:left_bank_ukraine_area
+                area = area:podolia_area
+                area = area:severia_area
+                area = area:smolensk_area
+                area = area:ryazan_area
+                area = area:moldavia_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:kyiv
+        owns = location:lviv
+        owns = location:smolensk
+    }
+    name = XED
+    flag = XED
+    adjective = XED_ADJ
+    tag = XED
+    color = efp_map_XED
+    areas = { black_ruthenia_area white_ruthenia_area polesia_area volhynia_area red_ruthenia_area right_bank_ukraine_area left_bank_ukraine_area podolia_area severia_area smolensk_area ryazan_area moldavia_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 4 }
+            set_country_rank_effect = { rank = country_rank:rank_empire }
+        }
+    }
+}
+
+# Balkans / tier 1: Bosnian League
+efp_xee_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:carpathian_group
+                has_culture_group = culture_group:greek_group
+                has_culture_group = culture_group:romanian_group
+                has_culture_group = culture_group:south_slavic_group
+                this = culture:albanian
+            }
+        }
+        capital = {
+            OR = {
+                area = area:bosnia_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:vrhbosna
+    }
+    name = XEE
+    flag = XEE
+    adjective = XEE_ADJ
+    tag = XEE
+    color = efp_map_XEE
+    areas = { bosnia_area }
+    form_effect = {
+
+    }
+}
+
+# Balkans / tier 1: Slavonian League
+efp_xef_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:carpathian_group
+                has_culture_group = culture_group:greek_group
+                has_culture_group = culture_group:romanian_group
+                has_culture_group = culture_group:south_slavic_group
+                this = culture:albanian
+            }
+        }
+        capital = {
+            OR = {
+                area = area:slavonia_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:osijek
+    }
+    name = XEF
+    flag = XEF
+    adjective = XEF_ADJ
+    tag = XEF
+    color = efp_map_XEF
+    areas = { slavonia_area }
+    form_effect = {
+
+    }
+}
+
+# Balkans / tier 1: Macedonian League
+efp_xeg_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:carpathian_group
+                has_culture_group = culture_group:greek_group
+                has_culture_group = culture_group:romanian_group
+                has_culture_group = culture_group:south_slavic_group
+                this = culture:albanian
+            }
+        }
+        capital = {
+            OR = {
+                area = area:macedonia_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:skopje
+    }
+    name = XEG
+    flag = XEG
+    adjective = XEG_ADJ
+    tag = XEG
+    color = efp_map_XEG
+    areas = { macedonia_area }
+    form_effect = {
+
+    }
+}
+
+# Balkans / tier 1: Morean League
+efp_xei_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:carpathian_group
+                has_culture_group = culture_group:greek_group
+                has_culture_group = culture_group:romanian_group
+                has_culture_group = culture_group:south_slavic_group
+                this = culture:albanian
+            }
+        }
+        capital = {
+            OR = {
+                area = area:morea_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:mystras
+    }
+    name = XEI
+    flag = XEI
+    adjective = XEI_ADJ
+    tag = XEI
+    color = efp_map_XEI
+    areas = { morea_area }
+    form_effect = {
+
+    }
+}
+
+# Balkans / tier 1: Wallachian Union
+efp_xej_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:carpathian_group
+                has_culture_group = culture_group:greek_group
+                has_culture_group = culture_group:romanian_group
+                has_culture_group = culture_group:south_slavic_group
+                this = culture:albanian
+            }
+        }
+        capital = {
+            OR = {
+                area = area:wallachia_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:targoviste
+    }
+    name = XEJ
+    flag = XEJ
+    adjective = XEJ_ADJ
+    tag = XEJ
+    color = efp_map_XEJ
+    areas = { wallachia_area }
+    form_effect = {
+
+    }
+}
+
+# Balkans / tier 2: Danubian Principalities
+efp_xek_f = {
+    level = 2
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:carpathian_group
+                has_culture_group = culture_group:greek_group
+                has_culture_group = culture_group:romanian_group
+                has_culture_group = culture_group:south_slavic_group
+                this = culture:albanian
+            }
+        }
+        capital = {
+            OR = {
+                area = area:wallachia_area
+                area = area:moldavia_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:targoviste
+        owns = location:suceava
+    }
+    name = XEK
+    flag = XEK
+    adjective = XEK_ADJ
+    tag = XEK
+    color = efp_map_XEK
+    areas = { wallachia_area moldavia_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 2 }
+            set_country_rank_effect = { rank = country_rank:rank_duchy }
+        }
+    }
+}
+
+# Balkans / tier 2: Illyrian League
+efp_xel_f = {
+    level = 2
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:carpathian_group
+                has_culture_group = culture_group:greek_group
+                has_culture_group = culture_group:romanian_group
+                has_culture_group = culture_group:south_slavic_group
+                this = culture:albanian
+            }
+        }
+        capital = {
+            OR = {
+                area = area:slavonia_area
+                area = area:croatia_area
+                area = area:bosnia_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:zagreb
+        owns = location:vrhbosna
+    }
+    name = XEL
+    flag = XEL
+    adjective = XEL_ADJ
+    tag = XEL
+    color = efp_map_XEL
+    areas = { slavonia_area croatia_area bosnia_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 2 }
+            set_country_rank_effect = { rank = country_rank:rank_duchy }
+        }
+    }
+}
+
+# Balkans / tier 2: Aegean League
+efp_xem_f = {
+    level = 2
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:carpathian_group
+                has_culture_group = culture_group:greek_group
+                has_culture_group = culture_group:romanian_group
+                has_culture_group = culture_group:south_slavic_group
+                this = culture:albanian
+            }
+        }
+        capital = {
+            OR = {
+                area = area:morea_area
+                area = area:aegean_archipelago_area
+                province_definition = province_definition:attica_province
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:athens
+        owns = location:mystras
+    }
+    name = XEM
+    flag = XEM
+    adjective = XEM_ADJ
+    tag = XEM
+    color = efp_map_XEM
+    areas = { morea_area aegean_archipelago_area }
+    provinces = { attica_province }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 2 }
+            set_country_rank_effect = { rank = country_rank:rank_duchy }
+        }
+    }
+}
+
+# Balkans / tier 3: Illyrian Union
+efp_xen_f = {
+    level = 3
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:carpathian_group
+                has_culture_group = culture_group:greek_group
+                has_culture_group = culture_group:romanian_group
+                has_culture_group = culture_group:south_slavic_group
+                this = culture:albanian
+            }
+        }
+        capital = {
+            OR = {
+                area = area:slovenia_area
+                area = area:slavonia_area
+                area = area:croatia_area
+                area = area:bosnia_area
+                area = area:serbia_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:zagreb
+        owns = location:belgrad
+        owns = location:vrhbosna
+    }
+    name = XEN
+    flag = XEN
+    adjective = XEN_ADJ
+    tag = XEN
+    color = efp_map_XEN
+    areas = { slovenia_area slavonia_area croatia_area bosnia_area serbia_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 3 }
+            set_country_rank_effect = { rank = country_rank:rank_kingdom }
+        }
+    }
+}
+
+# Balkans / tier 3: Hellenic Commonwealth
+efp_xeo_f = {
+    level = 3
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:carpathian_group
+                has_culture_group = culture_group:greek_group
+                has_culture_group = culture_group:romanian_group
+                has_culture_group = culture_group:south_slavic_group
+                this = culture:albanian
+            }
+        }
+        capital = {
+            OR = {
+                area = area:morea_area
+                area = area:aegean_archipelago_area
+                area = area:northern_greece_area
+                area = area:macedonia_area
+                area = area:thrace_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:athens
+        owns = location:thessaloniki
+        owns = location:constantinople
+    }
+    name = XEO
+    flag = XEO
+    adjective = XEO_ADJ
+    tag = XEO
+    color = efp_map_XEO
+    areas = { morea_area aegean_archipelago_area northern_greece_area macedonia_area thrace_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 3 }
+            set_country_rank_effect = { rank = country_rank:rank_kingdom }
+        }
+    }
+}
+
+# Balkans / tier 3: Balkan League
+efp_xep_f = {
+    level = 3
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:carpathian_group
+                has_culture_group = culture_group:greek_group
+                has_culture_group = culture_group:romanian_group
+                has_culture_group = culture_group:south_slavic_group
+                this = culture:albanian
+            }
+        }
+        capital = {
+            OR = {
+                area = area:serbia_area
+                area = area:bulgaria_area
+                area = area:macedonia_area
+                area = area:albania_area
+                area = area:northern_greece_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:belgrad
+        owns = location:skopje
+        owns = location:sredets
+    }
+    name = XEP
+    flag = XEP
+    adjective = XEP_ADJ
+    tag = XEP
+    color = efp_map_XEP
+    areas = { serbia_area bulgaria_area macedonia_area albania_area northern_greece_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 3 }
+            set_country_rank_effect = { rank = country_rank:rank_kingdom }
+        }
+    }
+}
+
+# Balkans / tier 4: Balkan Empire
+efp_xeq_f = {
+    level = 4
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:carpathian_group
+                has_culture_group = culture_group:greek_group
+                has_culture_group = culture_group:romanian_group
+                has_culture_group = culture_group:south_slavic_group
+                this = culture:albanian
+            }
+        }
+        capital = {
+            OR = {
+                area = area:slovenia_area
+                area = area:slavonia_area
+                area = area:croatia_area
+                area = area:bosnia_area
+                area = area:serbia_area
+                area = area:bulgaria_area
+                area = area:macedonia_area
+                area = area:albania_area
+                area = area:northern_greece_area
+                area = area:thrace_area
+                area = area:morea_area
+                area = area:aegean_archipelago_area
+                area = area:wallachia_area
+                area = area:moldavia_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:belgrad
+        owns = location:constantinople
+        owns = location:athens
+        owns = location:sredets
+    }
+    name = XEQ
+    flag = XEQ
+    adjective = XEQ_ADJ
+    tag = XEQ
+    color = efp_map_XEQ
+    areas = { slovenia_area slavonia_area croatia_area bosnia_area serbia_area bulgaria_area macedonia_area albania_area northern_greece_area thrace_area morea_area aegean_archipelago_area wallachia_area moldavia_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 4 }
+            set_country_rank_effect = { rank = country_rank:rank_empire }
+        }
+    }
+}
+
+# Balkans / tier 4: Carpathian Empire
+efp_xer_f = {
+    level = 4
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:bohemian_group
+                has_culture_group = culture_group:carpathian_group
+                has_culture_group = culture_group:german_group
+                has_culture_group = culture_group:greek_group
+                has_culture_group = culture_group:hungarian_group
+                has_culture_group = culture_group:romanian_group
+                has_culture_group = culture_group:south_slavic_group
+                this = culture:albanian
+            }
+        }
+        capital = {
+            OR = {
+                area = area:wallachia_area
+                area = area:moldavia_area
+                area = area:transylvania_area
+                area = area:slovakia_area
+                area = area:transdanubia_area
+                area = area:north_alfold_area
+                area = area:south_alfold_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:buda
+        owns = location:targoviste
+        owns = location:suceava
+    }
+    name = XER
+    flag = XER
+    adjective = XER_ADJ
+    tag = XER
+    color = efp_map_XER
+    areas = { wallachia_area moldavia_area transylvania_area slovakia_area transdanubia_area north_alfold_area south_alfold_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 4 }
+            set_country_rank_effect = { rank = country_rank:rank_empire }
+        }
+    }
+}
+
+# North Africa / tier 1: Rif League
+efp_xes_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:amazigh_group
+                has_culture_group = culture_group:arabian_group
+                has_culture_group = culture_group:arabic_group
+                has_culture_group = culture_group:maghrebi_group
+
+            }
+        }
+        capital = {
+            OR = {
+                province_definition = province_definition:errif_province
+                province_definition = province_definition:kert_province
+                province_definition = province_definition:habat_province
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:tetouan
+    }
+    name = XES
+    flag = XES
+    adjective = XES_ADJ
+    tag = XES
+    color = efp_map_XES
+    provinces = { errif_province kert_province habat_province }
+    form_effect = {
+
+    }
+}
+
+# North Africa / tier 1: Sous Union
+efp_xet_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:amazigh_group
+                has_culture_group = culture_group:arabian_group
+                has_culture_group = culture_group:arabic_group
+                has_culture_group = culture_group:maghrebi_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:sus_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:taroudant
+    }
+    name = XET
+    flag = XET
+    adjective = XET_ADJ
+    tag = XET
+    color = efp_map_XET
+    areas = { sus_area }
+    form_effect = {
+
+    }
+}
+
+# North Africa / tier 1: Tlemcen League
+efp_xeu_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:amazigh_group
+                has_culture_group = culture_group:arabian_group
+                has_culture_group = culture_group:arabic_group
+                has_culture_group = culture_group:maghrebi_group
+
+            }
+        }
+        capital = {
+            OR = {
+                province_definition = province_definition:tlemcen_province
+                province_definition = province_definition:oran_province
+                province_definition = province_definition:oujda_province
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:tlemcen
+        owns = location:oran
+    }
+    name = XEU
+    flag = XEU
+    adjective = XEU_ADJ
+    tag = XEU
+    color = efp_map_XEU
+    provinces = { tlemcen_province oran_province oujda_province }
+    form_effect = {
+
+    }
+}
+
+# North Africa / tier 1: Kabyle League
+efp_xev_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:amazigh_group
+                has_culture_group = culture_group:arabian_group
+                has_culture_group = culture_group:arabic_group
+                has_culture_group = culture_group:maghrebi_group
+
+            }
+        }
+        capital = {
+            OR = {
+                province_definition = province_definition:kabylia_province
+                province_definition = province_definition:constantine_province
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:bejaia
+    }
+    name = XEV
+    flag = XEV
+    adjective = XEV_ADJ
+    tag = XEV
+    color = efp_map_XEV
+    provinces = { kabylia_province constantine_province }
+    form_effect = {
+
+    }
+}
+
+# North Africa / tier 1: Tunisian Sahel League
+efp_xew_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:amazigh_group
+                has_culture_group = culture_group:arabian_group
+                has_culture_group = culture_group:arabic_group
+                has_culture_group = culture_group:maghrebi_group
+
+            }
+        }
+        capital = {
+            OR = {
+                province_definition = province_definition:sahel_TUN_province
+                province_definition = province_definition:kairouan_province
+                province_definition = province_definition:qamuda_province
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:sousse
+        owns = location:kairouan
+    }
+    name = XEW
+    flag = XEW
+    adjective = XEW_ADJ
+    tag = XEW
+    color = efp_map_XEW
+    provinces = { sahel_TUN_province kairouan_province qamuda_province }
+    form_effect = {
+
+    }
+}
+
+# North Africa / tier 1: Tripolitanian League
+efp_xex_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:amazigh_group
+                has_culture_group = culture_group:arabian_group
+                has_culture_group = culture_group:arabic_group
+                has_culture_group = culture_group:maghrebi_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:tripolitania_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:tripoli
+    }
+    name = XEX
+    flag = XEX
+    adjective = XEX_ADJ
+    tag = XEX
+    color = efp_map_XEX
+    areas = { tripolitania_area }
+    form_effect = {
+
+    }
+}
+
+# North Africa / tier 1: Cyrenaican League
+efp_xey_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:amazigh_group
+                has_culture_group = culture_group:arabian_group
+                has_culture_group = culture_group:arabic_group
+                has_culture_group = culture_group:maghrebi_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:cyrenaica_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:barca
+    }
+    name = XEY
+    flag = XEY
+    adjective = XEY_ADJ
+    tag = XEY
+    color = efp_map_XEY
+    areas = { cyrenaica_area }
+    form_effect = {
+
+    }
+}
+
+# North Africa / tier 1: Delta League
+efp_xez_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:amazigh_group
+                has_culture_group = culture_group:arabian_group
+                has_culture_group = culture_group:arabic_group
+                has_culture_group = culture_group:maghrebi_group
+
+            }
+        }
+        capital = {
+            OR = {
+                province_definition = province_definition:alexandria_province
+                province_definition = province_definition:buhayra_province
+                province_definition = province_definition:dakahliyya_province
+                province_definition = province_definition:gharbiyya_province
+                province_definition = province_definition:sharqiyya_province
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:alexandria
+        owns = location:mansoura
+    }
+    name = XEZ
+    flag = XEZ
+    adjective = XEZ_ADJ
+    tag = XEZ
+    color = efp_map_XEZ
+    provinces = { alexandria_province buhayra_province dakahliyya_province gharbiyya_province sharqiyya_province }
+    form_effect = {
+
+    }
+}
+
+# North Africa / tier 1: Upper Egyptian Union
+efp_xfa_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:amazigh_group
+                has_culture_group = culture_group:arabian_group
+                has_culture_group = culture_group:arabic_group
+                has_culture_group = culture_group:maghrebi_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:upper_egypt_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:asyut
+    }
+    name = XFA
+    flag = XFA
+    adjective = XFA_ADJ
+    tag = XFA
+    color = efp_map_XFA
+    areas = { upper_egypt_area }
+    form_effect = {
+
+    }
+}
+
+# North Africa / tier 2: Atlas Union
+efp_xfc_f = {
+    level = 2
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:amazigh_group
+                has_culture_group = culture_group:arabian_group
+                has_culture_group = culture_group:arabic_group
+                has_culture_group = culture_group:maghrebi_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:morocco_area
+                area = area:atlas_high_plateau
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:fez
+        owns = location:marrakesh
+    }
+    name = XFC
+    flag = XFC
+    adjective = XFC_ADJ
+    tag = XFC
+    color = efp_map_XFC
+    areas = { morocco_area atlas_high_plateau }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 2 }
+            set_country_rank_effect = { rank = country_rank:rank_duchy }
+        }
+    }
+}
+
+# North Africa / tier 2: Central Maghreb Union
+efp_xfd_f = {
+    level = 2
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:amazigh_group
+                has_culture_group = culture_group:arabian_group
+                has_culture_group = culture_group:arabic_group
+                has_culture_group = culture_group:maghrebi_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:algiers_area
+                area = area:atlas_high_plateau
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:algiers
+        owns = location:tlemcen
+    }
+    name = XFD
+    flag = XFD
+    adjective = XFD_ADJ
+    tag = XFD
+    color = efp_map_XFD
+    areas = { algiers_area atlas_high_plateau }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 2 }
+            set_country_rank_effect = { rank = country_rank:rank_duchy }
+        }
+    }
+}
+
+# North Africa / tier 2: Ifriqiyan League
+efp_xfe_f = {
+    level = 2
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:amazigh_group
+                has_culture_group = culture_group:arabian_group
+                has_culture_group = culture_group:arabic_group
+                has_culture_group = culture_group:maghrebi_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:tripolitania_area
+                area = area:cyrenaica_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:tripoli
+        owns = location:barca
+    }
+    name = XFE
+    flag = XFE
+    adjective = XFE_ADJ
+    tag = XFE
+    color = efp_map_XFE
+    areas = { tripolitania_area cyrenaica_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 2 }
+            set_country_rank_effect = { rank = country_rank:rank_duchy }
+        }
+    }
+}
+
+# North Africa / tier 2: Nile Union
+efp_xff_f = {
+    level = 2
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:amazigh_group
+                has_culture_group = culture_group:arabian_group
+                has_culture_group = culture_group:arabic_group
+                has_culture_group = culture_group:maghrebi_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:lower_egypt_area
+                area = area:upper_egypt_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:cairo
+        owns = location:alexandria
+        owns = location:asyut
+    }
+    name = XFF
+    flag = XFF
+    adjective = XFF_ADJ
+    tag = XFF
+    color = efp_map_XFF
+    areas = { lower_egypt_area upper_egypt_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 2 }
+            set_country_rank_effect = { rank = country_rank:rank_duchy }
+        }
+    }
+}
+
+# North Africa / tier 3: Western Maghreb
+efp_xfg_f = {
+    level = 3
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:amazigh_group
+                has_culture_group = culture_group:arabian_group
+                has_culture_group = culture_group:arabic_group
+                has_culture_group = culture_group:maghrebi_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:sus_area
+                area = area:morocco_area
+                area = area:atlas_high_plateau
+                area = area:algiers_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:fez
+        owns = location:marrakesh
+        owns = location:tlemcen
+        owns = location:algiers
+    }
+    name = XFG
+    flag = XFG
+    adjective = XFG_ADJ
+    tag = XFG
+    color = efp_map_XFG
+    areas = { sus_area morocco_area atlas_high_plateau algiers_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 3 }
+            set_country_rank_effect = { rank = country_rank:rank_kingdom }
+        }
+    }
+}
+
+# North Africa / tier 3: Ifriqiyan Crown
+efp_xfh_f = {
+    level = 3
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:amazigh_group
+                has_culture_group = culture_group:arabian_group
+                has_culture_group = culture_group:arabic_group
+                has_culture_group = culture_group:maghrebi_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:algiers_area
+                area = area:tunis_area
+                area = area:tripolitania_area
+                area = area:cyrenaica_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:algiers
+        owns = location:tunis
+        owns = location:tripoli
+    }
+    name = XFH
+    flag = XFH
+    adjective = XFH_ADJ
+    tag = XFH
+    color = efp_map_XFH
+    areas = { algiers_area tunis_area tripolitania_area cyrenaica_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 3 }
+            set_country_rank_effect = { rank = country_rank:rank_kingdom }
+        }
+    }
+}
+
+# North Africa / tier 3: Eastern Maghreb
+efp_xfi_f = {
+    level = 3
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:amazigh_group
+                has_culture_group = culture_group:arabian_group
+                has_culture_group = culture_group:arabic_group
+                has_culture_group = culture_group:maghrebi_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:tunis_area
+                area = area:tripolitania_area
+                area = area:cyrenaica_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:tunis
+        owns = location:tripoli
+        owns = location:barca
+    }
+    name = XFI
+    flag = XFI
+    adjective = XFI_ADJ
+    tag = XFI
+    color = efp_map_XFI
+    areas = { tunis_area tripolitania_area cyrenaica_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 3 }
+            set_country_rank_effect = { rank = country_rank:rank_kingdom }
+        }
+    }
+}
+
+# North Africa / tier 4: Maghrebi Empire
+efp_xfj_f = {
+    level = 4
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:amazigh_group
+                has_culture_group = culture_group:arabian_group
+                has_culture_group = culture_group:arabic_group
+                has_culture_group = culture_group:maghrebi_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:sus_area
+                area = area:morocco_area
+                area = area:atlas_high_plateau
+                area = area:algiers_area
+                area = area:tunis_area
+                area = area:tripolitania_area
+                area = area:cyrenaica_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:fez
+        owns = location:marrakesh
+        owns = location:algiers
+        owns = location:tunis
+        owns = location:tripoli
+    }
+    name = XFJ
+    flag = XFJ
+    adjective = XFJ_ADJ
+    tag = XFJ
+    color = efp_map_XFJ
+    areas = { sus_area morocco_area atlas_high_plateau algiers_area tunis_area tripolitania_area cyrenaica_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 4 }
+            set_country_rank_effect = { rank = country_rank:rank_empire }
+        }
+    }
+}
+
+# North Africa / tier 4: North African Empire
+efp_xfk_f = {
+    level = 4
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:amazigh_group
+                has_culture_group = culture_group:arabian_group
+                has_culture_group = culture_group:arabic_group
+                has_culture_group = culture_group:maghrebi_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:sus_area
+                area = area:morocco_area
+                area = area:atlas_high_plateau
+                area = area:algiers_area
+                area = area:tunis_area
+                area = area:tripolitania_area
+                area = area:cyrenaica_area
+                area = area:lower_egypt_area
+                area = area:upper_egypt_area
+                area = area:sinai_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:fez
+        owns = location:algiers
+        owns = location:tunis
+        owns = location:cairo
+        owns = location:alexandria
+    }
+    name = XFK
+    flag = XFK
+    adjective = XFK_ADJ
+    tag = XFK
+    color = efp_map_XFK
+    areas = { sus_area morocco_area atlas_high_plateau algiers_area tunis_area tripolitania_area cyrenaica_area lower_egypt_area upper_egypt_area sinai_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 4 }
+            set_country_rank_effect = { rank = country_rank:rank_empire }
+        }
+    }
+}
+
+# Anatolia / tier 1: Bithynian League
+efp_xfl_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:caucasian_group
+                has_culture_group = culture_group:greek_group
+                has_culture_group = culture_group:iranian_group
+                has_culture_group = culture_group:turkic_group
+
+            }
+        }
+        capital = {
+            OR = {
+                province_definition = province_definition:hudavendigar_province
+                province_definition = province_definition:kocaeli_province
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:bursa
+    }
+    name = XFL
+    flag = XFL
+    adjective = XFL_ADJ
+    tag = XFL
+    color = efp_map_XFL
+    provinces = { hudavendigar_province kocaeli_province }
+    form_effect = {
+
+    }
+}
+
+# Anatolia / tier 1: Cappadocian League
+efp_xfm_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:caucasian_group
+                has_culture_group = culture_group:greek_group
+                has_culture_group = culture_group:iranian_group
+                has_culture_group = culture_group:turkic_group
+
+            }
+        }
+        capital = {
+            OR = {
+                province_definition = province_definition:kayseri_province
+                province_definition = province_definition:sivas_province
+                province_definition = province_definition:nigde_province
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:kayseri
+        owns = location:sivas
+    }
+    name = XFM
+    flag = XFM
+    adjective = XFM_ADJ
+    tag = XFM
+    color = efp_map_XFM
+    provinces = { kayseri_province sivas_province nigde_province }
+    form_effect = {
+
+    }
+}
+
+# Anatolia / tier 1: Cilician League
+efp_xfn_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:caucasian_group
+                has_culture_group = culture_group:greek_group
+                has_culture_group = culture_group:iranian_group
+                has_culture_group = culture_group:turkic_group
+
+            }
+        }
+        capital = {
+            OR = {
+                province_definition = province_definition:adana_province
+                province_definition = province_definition:tarsus_province
+                province_definition = province_definition:sis_province
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:adana
+        owns = location:tarsus
+    }
+    name = XFN
+    flag = XFN
+    adjective = XFN_ADJ
+    tag = XFN
+    color = efp_map_XFN
+    provinces = { adana_province tarsus_province sis_province }
+    form_effect = {
+
+    }
+}
+
+# Anatolia / tier 1: Pontic League
+efp_xfo_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:caucasian_group
+                has_culture_group = culture_group:greek_group
+                has_culture_group = culture_group:iranian_group
+                has_culture_group = culture_group:turkic_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:pontus_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:trebizond
+    }
+    name = XFO
+    flag = XFO
+    adjective = XFO_ADJ
+    tag = XFO
+    color = efp_map_XFO
+    areas = { pontus_area }
+    form_effect = {
+
+    }
+}
+
+# Anatolia / tier 2: Marmaran Union
+efp_xfp_f = {
+    level = 2
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:caucasian_group
+                has_culture_group = culture_group:greek_group
+                has_culture_group = culture_group:iranian_group
+                has_culture_group = culture_group:turkic_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:marmara_area
+                area = area:west_anatolia_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:bursa
+        owns = location:smyrna
+    }
+    name = XFP
+    flag = XFP
+    adjective = XFP_ADJ
+    tag = XFP
+    color = efp_map_XFP
+    areas = { marmara_area west_anatolia_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 2 }
+            set_country_rank_effect = { rank = country_rank:rank_duchy }
+        }
+    }
+}
+
+# Anatolia / tier 2: Anatolian Plateau Union
+efp_xfq_f = {
+    level = 2
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:caucasian_group
+                has_culture_group = culture_group:greek_group
+                has_culture_group = culture_group:iranian_group
+                has_culture_group = culture_group:turkic_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:cappadocia_area
+                area = area:central_anatolia_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:konya
+        owns = location:kayseri
+    }
+    name = XFQ
+    flag = XFQ
+    adjective = XFQ_ADJ
+    tag = XFQ
+    color = efp_map_XFQ
+    areas = { cappadocia_area central_anatolia_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 2 }
+            set_country_rank_effect = { rank = country_rank:rank_duchy }
+        }
+    }
+}
+
+# Anatolia / tier 2: Pontic-Cilician Union
+efp_xfr_f = {
+    level = 2
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:caucasian_group
+                has_culture_group = culture_group:greek_group
+                has_culture_group = culture_group:iranian_group
+                has_culture_group = culture_group:turkic_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:pontus_area
+                area = area:cilicia_area
+                area = area:cappadocia_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:trebizond
+        owns = location:adana
+        owns = location:sivas
+    }
+    name = XFR
+    flag = XFR
+    adjective = XFR_ADJ
+    tag = XFR
+    color = efp_map_XFR
+    areas = { pontus_area cilicia_area cappadocia_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 2 }
+            set_country_rank_effect = { rank = country_rank:rank_duchy }
+        }
+    }
+}
+
+# Anatolia / tier 3: Anatolian Commonwealth
+efp_xfs_f = {
+    level = 3
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:caucasian_group
+                has_culture_group = culture_group:greek_group
+                has_culture_group = culture_group:iranian_group
+                has_culture_group = culture_group:turkic_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:marmara_area
+                area = area:west_anatolia_area
+                area = area:central_anatolia_area
+                area = area:cappadocia_area
+                area = area:pontus_area
+                area = area:cilicia_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:bursa
+        owns = location:konya
+        owns = location:ankara
+        owns = location:trebizond
+    }
+    name = XFS
+    flag = XFS
+    adjective = XFS_ADJ
+    tag = XFS
+    color = efp_map_XFS
+    areas = { marmara_area west_anatolia_area central_anatolia_area cappadocia_area pontus_area cilicia_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 3 }
+            set_country_rank_effect = { rank = country_rank:rank_kingdom }
+        }
+    }
+}
+
+# Anatolia / tier 4: Anatolian Empire
+efp_xft_f = {
+    level = 4
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:caucasian_group
+                has_culture_group = culture_group:greek_group
+                has_culture_group = culture_group:iranian_group
+                has_culture_group = culture_group:turkic_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:marmara_area
+                area = area:west_anatolia_area
+                area = area:central_anatolia_area
+                area = area:cappadocia_area
+                area = area:pontus_area
+                area = area:cilicia_area
+                area = area:thrace_area
+                area = area:armenian_highlands_area
+                area = area:jazira_area
+                area = area:levant_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:constantinople
+        owns = location:bursa
+        owns = location:konya
+        owns = location:trebizond
+        owns = location:aleppo
+    }
+    name = XFT
+    flag = XFT
+    adjective = XFT_ADJ
+    tag = XFT
+    color = efp_map_XFT
+    areas = { marmara_area west_anatolia_area central_anatolia_area cappadocia_area pontus_area cilicia_area thrace_area armenian_highlands_area jazira_area levant_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 4 }
+            set_country_rank_effect = { rank = country_rank:rank_empire }
+        }
+    }
+}
+
+# Levant and Mesopotamia / tier 1: Damascene League
+efp_xfu_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:arabian_group
+                has_culture_group = culture_group:arabic_group
+                has_culture_group = culture_group:caucasian_group
+                has_culture_group = culture_group:greek_group
+                has_culture_group = culture_group:iranian_group
+                has_culture_group = culture_group:turkic_group
+
+            }
+        }
+        capital = {
+            OR = {
+                province_definition = province_definition:shaam_province
+                province_definition = province_definition:hawran_province
+                province_definition = province_definition:hims_province
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:damascus
+    }
+    name = XFU
+    flag = XFU
+    adjective = XFU_ADJ
+    tag = XFU
+    color = efp_map_XFU
+    provinces = { shaam_province hawran_province hims_province }
+    form_effect = {
+
+    }
+}
+
+# Levant and Mesopotamia / tier 1: Aleppine League
+efp_xfv_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:arabian_group
+                has_culture_group = culture_group:arabic_group
+                has_culture_group = culture_group:caucasian_group
+                has_culture_group = culture_group:greek_group
+                has_culture_group = culture_group:iranian_group
+                has_culture_group = culture_group:turkic_group
+
+            }
+        }
+        capital = {
+            OR = {
+                province_definition = province_definition:halab_province
+                province_definition = province_definition:antakya_province
+                province_definition = province_definition:ayntab_province
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:aleppo
+        owns = location:antioch
+    }
+    name = XFV
+    flag = XFV
+    adjective = XFV_ADJ
+    tag = XFV
+    color = efp_map_XFV
+    provinces = { halab_province antakya_province ayntab_province }
+    form_effect = {
+
+    }
+}
+
+# Levant and Mesopotamia / tier 1: Lebanese League
+efp_xfw_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:arabian_group
+                has_culture_group = culture_group:arabic_group
+                has_culture_group = culture_group:caucasian_group
+                has_culture_group = culture_group:greek_group
+                has_culture_group = culture_group:iranian_group
+                has_culture_group = culture_group:turkic_group
+
+            }
+        }
+        capital = {
+            OR = {
+                province_definition = province_definition:lebanon_province
+                province_definition = province_definition:latakia_province
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:beirut
+    }
+    name = XFW
+    flag = XFW
+    adjective = XFW_ADJ
+    tag = XFW
+    color = efp_map_XFW
+    provinces = { lebanon_province latakia_province }
+    form_effect = {
+
+    }
+}
+
+# Levant and Mesopotamia / tier 1: Palestinian League
+efp_xfx_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:arabian_group
+                has_culture_group = culture_group:arabic_group
+                has_culture_group = culture_group:caucasian_group
+                has_culture_group = culture_group:greek_group
+                has_culture_group = culture_group:iranian_group
+                has_culture_group = culture_group:turkic_group
+
+            }
+        }
+        capital = {
+            OR = {
+                province_definition = province_definition:filastin_province
+                province_definition = province_definition:sharat_province
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:jerusalem
+    }
+    name = XFX
+    flag = XFX
+    adjective = XFX_ADJ
+    tag = XFX
+    color = efp_map_XFX
+    provinces = { filastin_province sharat_province }
+    form_effect = {
+
+    }
+}
+
+# Levant and Mesopotamia / tier 1: Baghdadi League
+efp_xfy_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:arabian_group
+                has_culture_group = culture_group:arabic_group
+                has_culture_group = culture_group:caucasian_group
+                has_culture_group = culture_group:greek_group
+                has_culture_group = culture_group:iranian_group
+                has_culture_group = culture_group:turkic_group
+
+            }
+        }
+        capital = {
+            OR = {
+                province_definition = province_definition:baghdad_province
+                province_definition = province_definition:samarra_province
+                province_definition = province_definition:wasit_province
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:baghdad
+    }
+    name = XFY
+    flag = XFY
+    adjective = XFY_ADJ
+    tag = XFY
+    color = efp_map_XFY
+    provinces = { baghdad_province samarra_province wasit_province }
+    form_effect = {
+
+    }
+}
+
+# Levant and Mesopotamia / tier 1: Basran League
+efp_xfz_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:arabian_group
+                has_culture_group = culture_group:arabic_group
+                has_culture_group = culture_group:caucasian_group
+                has_culture_group = culture_group:greek_group
+                has_culture_group = culture_group:iranian_group
+                has_culture_group = culture_group:turkic_group
+
+            }
+        }
+        capital = {
+            OR = {
+                province_definition = province_definition:basra_province
+                province_definition = province_definition:bataih_province
+                province_definition = province_definition:kufa_province
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:basra
+        owns = location:kufa
+    }
+    name = XFZ
+    flag = XFZ
+    adjective = XFZ_ADJ
+    tag = XFZ
+    color = efp_map_XFZ
+    provinces = { basra_province bataih_province kufa_province }
+    form_effect = {
+
+    }
+}
+
+# Levant and Mesopotamia / tier 1: Mosul League
+efp_xga_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:arabian_group
+                has_culture_group = culture_group:arabic_group
+                has_culture_group = culture_group:caucasian_group
+                has_culture_group = culture_group:greek_group
+                has_culture_group = culture_group:iranian_group
+                has_culture_group = culture_group:turkic_group
+
+            }
+        }
+        capital = {
+            OR = {
+                province_definition = province_definition:mosul_province
+                province_definition = province_definition:nusaybin_province
+                province_definition = province_definition:hasankeyf_province
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:mosul
+    }
+    name = XGA
+    flag = XGA
+    adjective = XGA_ADJ
+    tag = XGA
+    color = efp_map_XGA
+    provinces = { mosul_province nusaybin_province hasankeyf_province }
+    form_effect = {
+
+    }
+}
+
+# Levant and Mesopotamia / tier 2: Syrian Union
+efp_xgb_f = {
+    level = 2
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:arabian_group
+                has_culture_group = culture_group:arabic_group
+                has_culture_group = culture_group:caucasian_group
+                has_culture_group = culture_group:greek_group
+                has_culture_group = culture_group:iranian_group
+                has_culture_group = culture_group:turkic_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:levant_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:damascus
+        owns = location:aleppo
+    }
+    name = XGB
+    flag = XGB
+    adjective = XGB_ADJ
+    tag = XGB
+    color = efp_map_XGB
+    areas = { levant_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 2 }
+            set_country_rank_effect = { rank = country_rank:rank_duchy }
+        }
+    }
+}
+
+# Levant and Mesopotamia / tier 2: Mesopotamian Union
+efp_xgc_f = {
+    level = 2
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:arabian_group
+                has_culture_group = culture_group:arabic_group
+                has_culture_group = culture_group:caucasian_group
+                has_culture_group = culture_group:greek_group
+                has_culture_group = culture_group:iranian_group
+                has_culture_group = culture_group:turkic_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:iraq_arabi_area
+                area = area:jazira_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:baghdad
+        owns = location:mosul
+        owns = location:basra
+    }
+    name = XGC
+    flag = XGC
+    adjective = XGC_ADJ
+    tag = XGC
+    color = efp_map_XGC
+    areas = { iraq_arabi_area jazira_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 2 }
+            set_country_rank_effect = { rank = country_rank:rank_duchy }
+        }
+    }
+}
+
+# Levant and Mesopotamia / tier 3: Fertile Crescent
+efp_xgd_f = {
+    level = 3
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:arabian_group
+                has_culture_group = culture_group:arabic_group
+                has_culture_group = culture_group:caucasian_group
+                has_culture_group = culture_group:greek_group
+                has_culture_group = culture_group:iranian_group
+                has_culture_group = culture_group:turkic_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:levant_area
+                area = area:iraq_arabi_area
+                area = area:jazira_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:damascus
+        owns = location:aleppo
+        owns = location:baghdad
+        owns = location:mosul
+    }
+    name = XGD
+    flag = XGD
+    adjective = XGD_ADJ
+    tag = XGD
+    color = efp_map_XGD
+    areas = { levant_area iraq_arabi_area jazira_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 3 }
+            set_country_rank_effect = { rank = country_rank:rank_kingdom }
+        }
+    }
+}
+
+# Levant and Mesopotamia / tier 4: Mashriqi Empire
+efp_xge_f = {
+    level = 4
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:arabian_group
+                has_culture_group = culture_group:arabic_group
+                has_culture_group = culture_group:caucasian_group
+                has_culture_group = culture_group:greek_group
+                has_culture_group = culture_group:iranian_group
+                has_culture_group = culture_group:turkic_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:levant_area
+                area = area:iraq_arabi_area
+                area = area:jazira_area
+                area = area:sinai_area
+                area = area:lower_egypt_area
+                area = area:cilicia_area
+                area = area:khuzestan_area
+                area = area:hedjaz_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:damascus
+        owns = location:baghdad
+        owns = location:cairo
+        owns = location:mecca
+    }
+    name = XGE
+    flag = XGE
+    adjective = XGE_ADJ
+    tag = XGE
+    color = efp_map_XGE
+    areas = { levant_area iraq_arabi_area jazira_area sinai_area lower_egypt_area cilicia_area khuzestan_area hedjaz_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 4 }
+            set_country_rank_effect = { rank = country_rank:rank_empire }
+        }
+    }
+}
+
+# Arabia / tier 1: Hejazi League
+efp_xgf_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:arabian_group
+                has_culture_group = culture_group:arabic_group
+
+            }
+        }
+        capital = {
+            OR = {
+                province_definition = province_definition:mecca_province
+                province_definition = province_definition:medina_province
+                province_definition = province_definition:yanbu_province
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:mecca
+        owns = location:medina
+    }
+    name = XGF
+    flag = XGF
+    adjective = XGF_ADJ
+    tag = XGF
+    color = efp_map_XGF
+    provinces = { mecca_province medina_province yanbu_province }
+    form_effect = {
+
+    }
+}
+
+# Arabia / tier 1: Najdi League
+efp_xgg_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:arabian_group
+                has_culture_group = culture_group:arabic_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:najd_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:diriyah
+    }
+    name = XGG
+    flag = XGG
+    adjective = XGG_ADJ
+    tag = XGG
+    color = efp_map_XGG
+    areas = { najd_area }
+    form_effect = {
+
+    }
+}
+
+# Arabia / tier 1: Omani League
+efp_xgh_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:arabian_group
+                has_culture_group = culture_group:arabic_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:oman_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:nizwa
+        owns = location:masqat
+    }
+    name = XGH
+    flag = XGH
+    adjective = XGH_ADJ
+    tag = XGH
+    color = efp_map_XGH
+    areas = { oman_area }
+    form_effect = {
+
+    }
+}
+
+# Arabia / tier 1: Yemeni League
+efp_xgi_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:arabian_group
+                has_culture_group = culture_group:arabic_group
+
+            }
+        }
+        capital = {
+            OR = {
+                province_definition = province_definition:sana_province
+                province_definition = province_definition:ibb_province
+                province_definition = province_definition:taizz_province
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:sana_yemen
+        owns = location:taizz
+    }
+    name = XGI
+    flag = XGI
+    adjective = XGI_ADJ
+    tag = XGI
+    color = efp_map_XGI
+    provinces = { sana_province ibb_province taizz_province }
+    form_effect = {
+
+    }
+}
+
+# Arabia / tier 1: Hadrami League
+efp_xgj_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:arabian_group
+                has_culture_group = culture_group:arabic_group
+
+            }
+        }
+        capital = {
+            OR = {
+                province_definition = province_definition:hadramawt_province
+                province_definition = province_definition:mahra_province
+                province_definition = province_definition:birali_province
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:shibam
+    }
+    name = XGJ
+    flag = XGJ
+    adjective = XGJ_ADJ
+    tag = XGJ
+    color = efp_map_XGJ
+    provinces = { hadramawt_province mahra_province birali_province }
+    form_effect = {
+
+    }
+}
+
+# Arabia / tier 2: Western Arabian Union
+efp_xgk_f = {
+    level = 2
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:arabian_group
+                has_culture_group = culture_group:arabic_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:hedjaz_area
+                area = area:hail_area
+                area = area:north_yemen_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:mecca
+        owns = location:medina
+        owns = location:sana_yemen
+    }
+    name = XGK
+    flag = XGK
+    adjective = XGK_ADJ
+    tag = XGK
+    color = efp_map_XGK
+    areas = { hedjaz_area hail_area north_yemen_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 2 }
+            set_country_rank_effect = { rank = country_rank:rank_duchy }
+        }
+    }
+}
+
+# Arabia / tier 2: Southern Arabian Union
+efp_xgl_f = {
+    level = 2
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:arabian_group
+                has_culture_group = culture_group:arabic_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:north_yemen_area
+                area = area:south_yemen_area
+                area = area:oman_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:sana_yemen
+        owns = location:adan
+        owns = location:masqat
+    }
+    name = XGL
+    flag = XGL
+    adjective = XGL_ADJ
+    tag = XGL
+    color = efp_map_XGL
+    areas = { north_yemen_area south_yemen_area oman_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 2 }
+            set_country_rank_effect = { rank = country_rank:rank_duchy }
+        }
+    }
+}
+
+# Arabia / tier 2: Eastern Arabian Union
+efp_xgm_f = {
+    level = 2
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:arabian_group
+                has_culture_group = culture_group:arabic_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:najd_area
+                area = area:bahrein_area
+                area = area:oman_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:diriyah
+        owns = location:al_ahsa
+        owns = location:masqat
+    }
+    name = XGM
+    flag = XGM
+    adjective = XGM_ADJ
+    tag = XGM
+    color = efp_map_XGM
+    areas = { najd_area bahrein_area oman_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 2 }
+            set_country_rank_effect = { rank = country_rank:rank_duchy }
+        }
+    }
+}
+
+# Arabia / tier 4: Arabian Empire
+efp_xgn_f = {
+    level = 4
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:arabian_group
+                has_culture_group = culture_group:arabic_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:hedjaz_area
+                area = area:hail_area
+                area = area:najd_area
+                area = area:bahrein_area
+                area = area:oman_area
+                area = area:north_yemen_area
+                area = area:south_yemen_area
+                area = area:levant_area
+                area = area:iraq_arabi_area
+                area = area:sinai_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:mecca
+        owns = location:medina
+        owns = location:masqat
+        owns = location:adan
+        owns = location:damascus
+        owns = location:baghdad
+    }
+    name = XGN
+    flag = XGN
+    adjective = XGN_ADJ
+    tag = XGN
+    color = efp_map_XGN
+    areas = { hedjaz_area hail_area najd_area bahrein_area oman_area north_yemen_area south_yemen_area levant_area iraq_arabi_area sinai_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 4 }
+            set_country_rank_effect = { rank = country_rank:rank_empire }
+        }
+    }
+}
+
+# Persia / tier 1: Fars League
+efp_xgo_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:iranian_group
+                has_culture_group = culture_group:turkic_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:fars_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:shiraz
+    }
+    name = XGO
+    flag = XGO
+    adjective = XGO_ADJ
+    tag = XGO
+    color = efp_map_XGO
+    areas = { fars_area }
+    form_effect = {
+
+    }
+}
+
+# Persia / tier 1: Azerbaijani League
+efp_xgp_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:iranian_group
+                has_culture_group = culture_group:turkic_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:azerbaijan_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:tabriz
+    }
+    name = XGP
+    flag = XGP
+    adjective = XGP_ADJ
+    tag = XGP
+    color = efp_map_XGP
+    areas = { azerbaijan_area }
+    form_effect = {
+
+    }
+}
+
+# Persia / tier 1: Caspian League
+efp_xgq_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:iranian_group
+                has_culture_group = culture_group:turkic_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:mazandaran_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:rasht
+        owns = location:amol
+    }
+    name = XGQ
+    flag = XGQ
+    adjective = XGQ_ADJ
+    tag = XGQ
+    color = efp_map_XGQ
+    areas = { mazandaran_area }
+    form_effect = {
+
+    }
+}
+
+# Persia / tier 1: Kerman League
+efp_xgr_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:iranian_group
+                has_culture_group = culture_group:turkic_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:kerman_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:kerman
+    }
+    name = XGR
+    flag = XGR
+    adjective = XGR_ADJ
+    tag = XGR
+    color = efp_map_XGR
+    areas = { kerman_area }
+    form_effect = {
+
+    }
+}
+
+# Persia / tier 1: Khurasani League
+efp_xgs_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:iranian_group
+                has_culture_group = culture_group:turkic_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:western_khorasan_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:mashhad
+        owns = location:nishapur
+    }
+    name = XGS
+    flag = XGS
+    adjective = XGS_ADJ
+    tag = XGS
+    color = efp_map_XGS
+    areas = { western_khorasan_area }
+    form_effect = {
+
+    }
+}
+
+# Persia / tier 1: Khuzestani League
+efp_xgt_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:iranian_group
+                has_culture_group = culture_group:turkic_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:khuzestan_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:ahvaz
+    }
+    name = XGT
+    flag = XGT
+    adjective = XGT_ADJ
+    tag = XGT
+    color = efp_map_XGT
+    areas = { khuzestan_area }
+    form_effect = {
+
+    }
+}
+
+# Persia / tier 1: Kurdish League
+efp_xgu_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:iranian_group
+                has_culture_group = culture_group:turkic_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:kordestan_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:kermanshah
+    }
+    name = XGU
+    flag = XGU
+    adjective = XGU_ADJ
+    tag = XGU
+    color = efp_map_XGU
+    areas = { kordestan_area }
+    form_effect = {
+
+    }
+}
+
+# Persia / tier 2: Persian Heartland
+efp_xgv_f = {
+    level = 2
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:iranian_group
+                has_culture_group = culture_group:turkic_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:fars_area
+                area = area:iraq_ajam_area
+                area = area:khuzestan_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:shiraz
+        owns = location:isfahan
+        owns = location:ahvaz
+    }
+    name = XGV
+    flag = XGV
+    adjective = XGV_ADJ
+    tag = XGV
+    color = efp_map_XGV
+    areas = { fars_area iraq_ajam_area khuzestan_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 2 }
+            set_country_rank_effect = { rank = country_rank:rank_duchy }
+        }
+    }
+}
+
+# Persia / tier 2: Caspian Union
+efp_xgw_f = {
+    level = 2
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:iranian_group
+                has_culture_group = culture_group:turkic_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:mazandaran_area
+                area = area:azerbaijan_area
+                province_definition = province_definition:qazvin_province
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:rasht
+        owns = location:tabriz
+    }
+    name = XGW
+    flag = XGW
+    adjective = XGW_ADJ
+    tag = XGW
+    color = efp_map_XGW
+    areas = { mazandaran_area azerbaijan_area }
+    provinces = { qazvin_province }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 2 }
+            set_country_rank_effect = { rank = country_rank:rank_duchy }
+        }
+    }
+}
+
+# Persia / tier 2: Khurasanian Union
+efp_xgx_f = {
+    level = 2
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:iranian_group
+                has_culture_group = culture_group:turkic_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:western_khorasan_area
+                area = area:eastern_khorasan_area
+                area = area:quhestan_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:mashhad
+        owns = location:nishapur
+        owns = location:herat
+    }
+    name = XGX
+    flag = XGX
+    adjective = XGX_ADJ
+    tag = XGX
+    color = efp_map_XGX
+    areas = { western_khorasan_area eastern_khorasan_area quhestan_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 2 }
+            set_country_rank_effect = { rank = country_rank:rank_duchy }
+        }
+    }
+}
+
+# Persia / tier 2: Southern Persian Union
+efp_xgy_f = {
+    level = 2
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:iranian_group
+                has_culture_group = culture_group:turkic_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:fars_area
+                area = area:kerman_area
+                area = area:baluchistan_area
+                area = area:sistan_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:shiraz
+        owns = location:kerman
+    }
+    name = XGY
+    flag = XGY
+    adjective = XGY_ADJ
+    tag = XGY
+    color = efp_map_XGY
+    areas = { fars_area kerman_area baluchistan_area sistan_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 2 }
+            set_country_rank_effect = { rank = country_rank:rank_duchy }
+        }
+    }
+}
+
+# Persia / tier 3: Western Persian Crown
+efp_xgz_f = {
+    level = 3
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:iranian_group
+                has_culture_group = culture_group:turkic_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:fars_area
+                area = area:iraq_ajam_area
+                area = area:khuzestan_area
+                area = area:kordestan_area
+                area = area:azerbaijan_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:shiraz
+        owns = location:isfahan
+        owns = location:tabriz
+    }
+    name = XGZ
+    flag = XGZ
+    adjective = XGZ_ADJ
+    tag = XGZ
+    color = efp_map_XGZ
+    areas = { fars_area iraq_ajam_area khuzestan_area kordestan_area azerbaijan_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 3 }
+            set_country_rank_effect = { rank = country_rank:rank_kingdom }
+        }
+    }
+}
+
+# Persia / tier 3: Caspian Crown
+efp_xha_f = {
+    level = 3
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:iranian_group
+                has_culture_group = culture_group:turkic_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:mazandaran_area
+                area = area:azerbaijan_area
+                area = area:iraq_ajam_area
+                area = area:western_khorasan_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:rasht
+        owns = location:tabriz
+        owns = location:qazvin
+        owns = location:mashhad
+    }
+    name = XHA
+    flag = XHA
+    adjective = XHA_ADJ
+    tag = XHA
+    color = efp_map_XHA
+    areas = { mazandaran_area azerbaijan_area iraq_ajam_area western_khorasan_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 3 }
+            set_country_rank_effect = { rank = country_rank:rank_kingdom }
+        }
+    }
+}
+
+# Persia / tier 3: Eastern Persian Crown
+efp_xhc_f = {
+    level = 3
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:iranian_group
+                has_culture_group = culture_group:turkic_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:kerman_area
+                area = area:sistan_area
+                area = area:baluchistan_area
+                area = area:quhestan_area
+                area = area:eastern_khorasan_area
+                area = area:western_khorasan_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:kerman
+        owns = location:herat
+        owns = location:mashhad
+    }
+    name = XHC
+    flag = XHC
+    adjective = XHC_ADJ
+    tag = XHC
+    color = efp_map_XHC
+    areas = { kerman_area sistan_area baluchistan_area quhestan_area eastern_khorasan_area western_khorasan_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 3 }
+            set_country_rank_effect = { rank = country_rank:rank_kingdom }
+        }
+    }
+}
+
+# Caucasus / tier 1: Kartlian League
+efp_xhd_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:caucasian_group
+                has_culture_group = culture_group:iranian_group
+                has_culture_group = culture_group:turkic_group
+
+            }
+        }
+        capital = {
+            OR = {
+                province_definition = province_definition:kartli_province
+                province_definition = province_definition:kakheti_province
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:tbilisi
+    }
+    name = XHD
+    flag = XHD
+    adjective = XHD_ADJ
+    tag = XHD
+    color = efp_map_XHD
+    provinces = { kartli_province kakheti_province }
+    form_effect = {
+
+    }
+}
+
+# Caucasus / tier 1: Western Georgian League
+efp_xhe_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:caucasian_group
+                has_culture_group = culture_group:iranian_group
+                has_culture_group = culture_group:turkic_group
+
+            }
+        }
+        capital = {
+            OR = {
+                province_definition = province_definition:imereti_province
+                province_definition = province_definition:samegrelo_province
+                province_definition = province_definition:abkhazia_province
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:kutaisi
+    }
+    name = XHE
+    flag = XHE
+    adjective = XHE_ADJ
+    tag = XHE
+    color = efp_map_XHE
+    provinces = { imereti_province samegrelo_province abkhazia_province }
+    form_effect = {
+
+    }
+}
+
+# Caucasus / tier 1: Armenian Highland League
+efp_xhf_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:caucasian_group
+                has_culture_group = culture_group:iranian_group
+                has_culture_group = culture_group:turkic_group
+
+            }
+        }
+        capital = {
+            OR = {
+                province_definition = province_definition:kars_province
+                province_definition = province_definition:malazgirt_province
+                province_definition = province_definition:van_province
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:van
+    }
+    name = XHF
+    flag = XHF
+    adjective = XHF_ADJ
+    tag = XHF
+    color = efp_map_XHF
+    provinces = { kars_province malazgirt_province van_province }
+    form_effect = {
+
+    }
+}
+
+# Caucasus / tier 1: Shirvani League
+efp_xhg_f = {
+    level = 1
+    required_locations_fraction = 0.7
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:caucasian_group
+                has_culture_group = culture_group:iranian_group
+                has_culture_group = culture_group:turkic_group
+
+            }
+        }
+        capital = {
+            OR = {
+                province_definition = province_definition:shirvan_province
+                province_definition = province_definition:baku_province
+                province_definition = province_definition:arran_province
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:baku
+        owns = location:shirvan
+    }
+    name = XHG
+    flag = XHG
+    adjective = XHG_ADJ
+    tag = XHG
+    color = efp_map_XHG
+    provinces = { shirvan_province baku_province arran_province }
+    form_effect = {
+
+    }
+}
+
+# Caucasus / tier 2: Caucasian League
+efp_xhh_f = {
+    level = 2
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:caucasian_group
+                has_culture_group = culture_group:iranian_group
+                has_culture_group = culture_group:turkic_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:georgia_area
+                area = area:armenia_area
+                area = area:shirvan_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:tbilisi
+        owns = location:yerevan
+        owns = location:baku
+    }
+    name = XHH
+    flag = XHH
+    adjective = XHH_ADJ
+    tag = XHH
+    color = efp_map_XHH
+    areas = { georgia_area armenia_area shirvan_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 2 }
+            set_country_rank_effect = { rank = country_rank:rank_duchy }
+        }
+    }
+}
+
+# Caucasus / tier 3: Caucasian Commonwealth
+efp_xhi_f = {
+    level = 3
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:caucasian_group
+                has_culture_group = culture_group:iranian_group
+                has_culture_group = culture_group:turkic_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:georgia_area
+                area = area:armenia_area
+                area = area:shirvan_area
+                area = area:armenian_highlands_area
+                area = area:northern_caucasus_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:tbilisi
+        owns = location:yerevan
+        owns = location:baku
+        owns = location:van
+    }
+    name = XHI
+    flag = XHI
+    adjective = XHI_ADJ
+    tag = XHI
+    color = efp_map_XHI
+    areas = { georgia_area armenia_area shirvan_area armenian_highlands_area northern_caucasus_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 3 }
+            set_country_rank_effect = { rank = country_rank:rank_kingdom }
+        }
+    }
+}
+
+# Caucasus / tier 4: Caucasian Empire
+efp_xhj_f = {
+    level = 4
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:caucasian_group
+                has_culture_group = culture_group:iranian_group
+                has_culture_group = culture_group:turkic_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:georgia_area
+                area = area:armenia_area
+                area = area:shirvan_area
+                area = area:armenian_highlands_area
+                area = area:northern_caucasus_area
+                area = area:azerbaijan_area
+                area = area:pontus_area
+                area = area:cappadocia_area
+                area = area:jazira_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:tbilisi
+        owns = location:yerevan
+        owns = location:tabriz
+        owns = location:trebizond
+    }
+    name = XHJ
+    flag = XHJ
+    adjective = XHJ_ADJ
+    tag = XHJ
+    color = efp_map_XHJ
+    areas = { georgia_area armenia_area shirvan_area armenian_highlands_area northern_caucasus_area azerbaijan_area pontus_area cappadocia_area jazira_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 4 }
+            set_country_rank_effect = { rank = country_rank:rank_empire }
+        }
+    }
+}
+
+# Persia / tier 4: Turco-Persian Empire
+efp_xhk_f = {
+    level = 4
+    required_locations_fraction = 0.65
+    rule = plausible
+    capital_required = yes
+    potential = {
+        culture = {
+            OR = {
+                has_culture_group = culture_group:iranian_group
+                has_culture_group = culture_group:turkic_group
+
+            }
+        }
+        capital = {
+            OR = {
+                area = area:azerbaijan_area
+                area = area:fars_area
+                area = area:iraq_ajam_area
+                area = area:khuzestan_area
+                area = area:kordestan_area
+                area = area:mazandaran_area
+                area = area:kerman_area
+                area = area:sistan_area
+                area = area:baluchistan_area
+                area = area:quhestan_area
+                area = area:western_khorasan_area
+                area = area:eastern_khorasan_area
+                area = area:central_anatolia_area
+                area = area:cappadocia_area
+            }
+        }
+    }
+    allow = {
+        is_subject = no
+        at_war = no
+        in_civil_war = no
+        owns = location:tabriz
+        owns = location:isfahan
+        owns = location:shiraz
+        owns = location:mashhad
+        owns = location:herat
+        owns = location:konya
+    }
+    name = XHK
+    flag = XHK
+    adjective = XHK_ADJ
+    tag = XHK
+    color = efp_map_XHK
+    areas = { azerbaijan_area fars_area iraq_ajam_area khuzestan_area kordestan_area mazandaran_area kerman_area sistan_area baluchistan_area quhestan_area western_khorasan_area eastern_khorasan_area central_anatolia_area cappadocia_area }
+    form_effect = {
+        if = {
+            limit = { country_rank_level < 4 }
+            set_country_rank_effect = { rank = country_rank:rank_empire }
+        }
+    }
+}

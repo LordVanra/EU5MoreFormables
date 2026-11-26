@@ -1,0 +1,8 @@
+{
+  "formables": 173,
+  "script_fixture_assertions": 2116,
+  "progression_routes": 31,
+  "structural_and_reference_checks": "passed",
+  "engine_tested": false,
+  "note": "Fixture checks interpret emitted mod predicates; they do not substitute for engine loading or gameplay tests."
+}
