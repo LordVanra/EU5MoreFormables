@@ -298,7 +298,7 @@ efp_xai_f = {
     }
 }
 
-# Italy / tier 2: Etrurian Union
+# Italy / tier 2: Etruria
 efp_xak_f = {
     level = 2
     required_locations_fraction = 0.65
@@ -853,7 +853,7 @@ efp_xbb_f = {
     }
 }
 
-# Germany / tier 2: Elbe Union
+# Germany / tier 2: Elbe
 efp_xbd_f = {
     level = 2
     required_locations_fraction = 0.65
@@ -1073,7 +1073,7 @@ efp_xbh_f = {
     }
 }
 
-# France / tier 1: Norman Union
+# France / tier 1: Normandy
 efp_xbi_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -1110,7 +1110,7 @@ efp_xbi_f = {
     }
 }
 
-# France / tier 1: Breton Union
+# France / tier 1: Brittany
 efp_xbj_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -1221,7 +1221,7 @@ efp_xbm_f = {
     }
 }
 
-# France / tier 1: Auvergnat Union
+# France / tier 1: Auvergne
 efp_xbn_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -1258,7 +1258,7 @@ efp_xbn_f = {
     }
 }
 
-# France / tier 1: Provencal Union
+# France / tier 1: Provence
 efp_xbo_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -1332,7 +1332,7 @@ efp_xbp_f = {
     }
 }
 
-# France / tier 2: Armorican Union
+# France / tier 2: Armorica
 efp_xbq_f = {
     level = 2
     required_locations_fraction = 0.65
@@ -1422,7 +1422,7 @@ efp_xbr_f = {
     }
 }
 
-# France / tier 2: Aquitanian Crown
+# France / tier 2: Aquitaine
 efp_xbs_f = {
     level = 2
     required_locations_fraction = 0.65
@@ -1466,7 +1466,7 @@ efp_xbs_f = {
     }
 }
 
-# France / tier 2: Burgundian Union
+# France / tier 2: Burgundy
 efp_xbt_f = {
     level = 2
     required_locations_fraction = 0.65
@@ -1693,7 +1693,7 @@ efp_xbx_f = {
     }
 }
 
-# Low Countries / tier 1: Frisian Union
+# Low Countries / tier 1: Frisia
 efp_xby_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -1907,7 +1907,7 @@ efp_xcc_f = {
     }
 }
 
-# Iberia / tier 1: Beiran Union
+# Iberia / tier 1: Beira
 efp_xcd_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -2027,7 +2027,7 @@ efp_xcf_f = {
     }
 }
 
-# Iberia / tier 3: Aragonese Crown
+# Iberia / tier 3: Aragon
 efp_xcj_f = {
     level = 3
     required_locations_fraction = 0.65
@@ -2073,7 +2073,7 @@ efp_xcj_f = {
     }
 }
 
-# Iberia / tier 3: Lusitanian Union
+# Iberia / tier 3: Lusitania
 efp_xck_f = {
     level = 3
     required_locations_fraction = 0.65
@@ -2156,7 +2156,7 @@ efp_xcl_f = {
     }
 }
 
-# British Isles / tier 1: West Saxon Union
+# British Isles / tier 1: Wessex
 efp_xcm_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -2197,7 +2197,7 @@ efp_xcm_f = {
     }
 }
 
-# British Isles / tier 1: Gwynedd Union
+# British Isles / tier 1: Gwynedd
 efp_xcn_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -2237,7 +2237,7 @@ efp_xcn_f = {
     }
 }
 
-# British Isles / tier 1: Leinster Union
+# British Isles / tier 1: Leinster
 efp_xco_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -2332,7 +2332,7 @@ efp_xcq_f = {
     }
 }
 
-# Central Europe / tier 1: Tyrolean Union
+# Central Europe / tier 1: Tyrol
 efp_xcr_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -2555,7 +2555,7 @@ efp_xcw_f = {
     }
 }
 
-# Central Europe / tier 3: Danubian Union
+# Central Europe / tier 3: Danube
 efp_xcx_f = {
     level = 3
     required_locations_fraction = 0.65
@@ -2604,7 +2604,7 @@ efp_xcx_f = {
     }
 }
 
-# Central Europe / tier 4: Danubian Empire
+# Central Europe / tier 4: Danube
 efp_xcy_f = {
     level = 4
     required_locations_fraction = 0.65
@@ -2707,7 +2707,7 @@ efp_xcz_f = {
     }
 }
 
-# Central Europe / tier 2: Pannonian Union
+# Central Europe / tier 2: Pannonia
 efp_xdb_f = {
     level = 2
     required_locations_fraction = 0.65
@@ -2909,7 +2909,7 @@ efp_xdf_f = {
     }
 }
 
-# Eastern Europe / tier 2: Lithuanian Crown
+# Eastern Europe / tier 2: Lithuania
 efp_xdh_f = {
     level = 2
     required_locations_fraction = 0.65
@@ -3296,7 +3296,7 @@ efp_xdr_f = {
     }
 }
 
-# Eastern Europe / tier 2: Muscovite Union
+# Eastern Europe / tier 2: Muscovy
 efp_xds_f = {
     level = 2
     required_locations_fraction = 0.65
@@ -3342,7 +3342,7 @@ efp_xds_f = {
     }
 }
 
-# Eastern Europe / tier 2: Novgorodian Union
+# Eastern Europe / tier 2: Novgorod
 efp_xdt_f = {
     level = 2
     required_locations_fraction = 0.65
@@ -3385,7 +3385,7 @@ efp_xdt_f = {
     }
 }
 
-# Eastern Europe / tier 2: Volga Union
+# Eastern Europe / tier 2: Volga
 efp_xdu_f = {
     level = 2
     required_locations_fraction = 0.65
@@ -3680,7 +3680,7 @@ efp_xea_f = {
     }
 }
 
-# Eastern Europe / tier 2: Dnieper Union
+# Eastern Europe / tier 2: Dnieper
 efp_xeb_f = {
     level = 2
     required_locations_fraction = 0.65
@@ -3722,7 +3722,7 @@ efp_xeb_f = {
     }
 }
 
-# Eastern Europe / tier 2: Galician-Volhynian Crown
+# Eastern Europe / tier 2: Galicia-Volhynia
 efp_xec_f = {
     level = 2
     required_locations_fraction = 0.65
@@ -3972,7 +3972,7 @@ efp_xei_f = {
     }
 }
 
-# Balkans / tier 1: Wallachian Union
+# Balkans / tier 1: Wallachia
 efp_xej_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -4055,7 +4055,7 @@ efp_xek_f = {
     }
 }
 
-# Balkans / tier 2: Illyrian League
+# Balkans / tier 2: Illyria
 efp_xel_f = {
     level = 2
     required_locations_fraction = 0.65
@@ -4146,7 +4146,7 @@ efp_xem_f = {
     }
 }
 
-# Balkans / tier 3: Illyrian Union
+# Balkans / tier 3: Illyria
 efp_xen_f = {
     level = 3
     required_locations_fraction = 0.65
@@ -4442,7 +4442,7 @@ efp_xes_f = {
     }
 }
 
-# North Africa / tier 1: Sous Union
+# North Africa / tier 1: Sous
 efp_xet_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -4727,7 +4727,7 @@ efp_xez_f = {
     }
 }
 
-# North Africa / tier 1: Upper Egyptian Union
+# North Africa / tier 1: Upper Egypt
 efp_xfa_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -4766,7 +4766,7 @@ efp_xfa_f = {
     }
 }
 
-# North Africa / tier 2: Atlas Union
+# North Africa / tier 2: Atlas
 efp_xfc_f = {
     level = 2
     required_locations_fraction = 0.65
@@ -4810,7 +4810,7 @@ efp_xfc_f = {
     }
 }
 
-# North Africa / tier 2: Central Maghreb Union
+# North Africa / tier 2: Central Maghreb
 efp_xfd_f = {
     level = 2
     required_locations_fraction = 0.65
@@ -4898,7 +4898,7 @@ efp_xfe_f = {
     }
 }
 
-# North Africa / tier 2: Nile Union
+# North Africa / tier 2: Nile
 efp_xff_f = {
     level = 2
     required_locations_fraction = 0.65
@@ -4991,7 +4991,7 @@ efp_xfg_f = {
     }
 }
 
-# North Africa / tier 3: Ifriqiyan Crown
+# North Africa / tier 3: Ifriqiya
 efp_xfh_f = {
     level = 3
     required_locations_fraction = 0.65
@@ -5354,7 +5354,7 @@ efp_xfo_f = {
     }
 }
 
-# Anatolia / tier 2: Marmaran Union
+# Anatolia / tier 2: Marmara
 efp_xfp_f = {
     level = 2
     required_locations_fraction = 0.65
@@ -5398,7 +5398,7 @@ efp_xfp_f = {
     }
 }
 
-# Anatolia / tier 2: Anatolian Plateau Union
+# Anatolia / tier 2: Anatolian Plateau
 efp_xfq_f = {
     level = 2
     required_locations_fraction = 0.65
@@ -5442,7 +5442,7 @@ efp_xfq_f = {
     }
 }
 
-# Anatolia / tier 2: Pontic-Cilician Union
+# Anatolia / tier 2: Pontus-Cilicia
 efp_xfr_f = {
     level = 2
     required_locations_fraction = 0.65
@@ -5894,7 +5894,7 @@ efp_xga_f = {
     }
 }
 
-# Levant and Mesopotamia / tier 2: Syrian Union
+# Levant and Mesopotamia / tier 2: Syria
 efp_xgb_f = {
     level = 2
     required_locations_fraction = 0.65
@@ -5939,7 +5939,7 @@ efp_xgb_f = {
     }
 }
 
-# Levant and Mesopotamia / tier 2: Mesopotamian Union
+# Levant and Mesopotamia / tier 2: Mesopotamia
 efp_xgc_f = {
     level = 2
     required_locations_fraction = 0.65
@@ -6283,7 +6283,7 @@ efp_xgj_f = {
     }
 }
 
-# Arabia / tier 2: Western Arabian Union
+# Arabia / tier 2: West Arabia
 efp_xgk_f = {
     level = 2
     required_locations_fraction = 0.65
@@ -6327,7 +6327,7 @@ efp_xgk_f = {
     }
 }
 
-# Arabia / tier 2: Southern Arabian Union
+# Arabia / tier 2: South Arabia
 efp_xgl_f = {
     level = 2
     required_locations_fraction = 0.65
@@ -6371,7 +6371,7 @@ efp_xgl_f = {
     }
 }
 
-# Arabia / tier 2: Eastern Arabian Union
+# Arabia / tier 2: East Arabia
 efp_xgm_f = {
     level = 2
     required_locations_fraction = 0.65
@@ -6774,7 +6774,7 @@ efp_xgv_f = {
     }
 }
 
-# Persia / tier 2: Caspian Union
+# Persia / tier 2: Caspia
 efp_xgw_f = {
     level = 2
     required_locations_fraction = 0.65
@@ -6818,7 +6818,7 @@ efp_xgw_f = {
     }
 }
 
-# Persia / tier 2: Khurasanian Union
+# Persia / tier 2: Khurasan
 efp_xgx_f = {
     level = 2
     required_locations_fraction = 0.65
@@ -6862,7 +6862,7 @@ efp_xgx_f = {
     }
 }
 
-# Persia / tier 2: Southern Persian Union
+# Persia / tier 2: South Persia
 efp_xgy_f = {
     level = 2
     required_locations_fraction = 0.65
@@ -6906,7 +6906,7 @@ efp_xgy_f = {
     }
 }
 
-# Persia / tier 3: Western Persian Crown
+# Persia / tier 3: West Persia
 efp_xgz_f = {
     level = 3
     required_locations_fraction = 0.65
@@ -6952,7 +6952,7 @@ efp_xgz_f = {
     }
 }
 
-# Persia / tier 3: Caspian Crown
+# Persia / tier 3: Caspia
 efp_xha_f = {
     level = 3
     required_locations_fraction = 0.65
@@ -6998,7 +6998,7 @@ efp_xha_f = {
     }
 }
 
-# Persia / tier 3: Eastern Persian Crown
+# Persia / tier 3: East Persia
 efp_xhc_f = {
     level = 3
     required_locations_fraction = 0.65

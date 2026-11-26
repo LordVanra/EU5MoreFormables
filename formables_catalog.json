@@ -178,7 +178,7 @@
   },
   {
     "zone": "Italy",
-    "name": "Etrurian Union",
+    "name": "Etruria",
     "tier": 2,
     "groups": [
       "italian_group"
@@ -196,7 +196,7 @@
     "tag": "XAK",
     "key": "efp_xak_f",
     "stable_name": "Etrurian Union",
-    "description": "Unite the lands of Etrurian Union under one banner.",
+    "description": "Unite the lands of Etruria under one banner.",
     "required_location_count": 40
   },
   {
@@ -503,7 +503,7 @@
   },
   {
     "zone": "Germany",
-    "name": "Elbe Union",
+    "name": "Elbe",
     "tier": 2,
     "groups": [
       "german_group"
@@ -521,7 +521,7 @@
     "tag": "XBD",
     "key": "efp_xbd_f",
     "stable_name": "Elbe Union",
-    "description": "Unite the lands of Elbe Union under one banner.",
+    "description": "Unite the lands of Elbe under one banner.",
     "required_location_count": 90
   },
   {
@@ -633,7 +633,7 @@
   },
   {
     "zone": "France",
-    "name": "Norman Union",
+    "name": "Normandy",
     "tier": 1,
     "groups": [
       "french_group",
@@ -650,12 +650,12 @@
     "tag": "XBI",
     "key": "efp_xbi_f",
     "stable_name": "Norman Union",
-    "description": "Unite the lands of Norman Union under one banner.",
+    "description": "Unite the lands of Normandy under one banner.",
     "required_location_count": 28
   },
   {
     "zone": "France",
-    "name": "Breton Union",
+    "name": "Brittany",
     "tier": 1,
     "groups": [
       "french_group",
@@ -672,7 +672,7 @@
     "tag": "XBJ",
     "key": "efp_xbj_f",
     "stable_name": "Breton Union",
-    "description": "Unite the lands of Breton Union under one banner.",
+    "description": "Unite the lands of Brittany under one banner.",
     "required_location_count": 27
   },
   {
@@ -721,7 +721,7 @@
   },
   {
     "zone": "France",
-    "name": "Auvergnat Union",
+    "name": "Auvergne",
     "tier": 1,
     "groups": [
       "french_group",
@@ -738,12 +738,12 @@
     "tag": "XBN",
     "key": "efp_xbn_f",
     "stable_name": "Auvergnat Union",
-    "description": "Unite the lands of Auvergnat Union under one banner.",
+    "description": "Unite the lands of Auvergne under one banner.",
     "required_location_count": 22
   },
   {
     "zone": "France",
-    "name": "Provencal Union",
+    "name": "Provence",
     "tier": 1,
     "groups": [
       "french_group",
@@ -760,7 +760,7 @@
     "tag": "XBO",
     "key": "efp_xbo_f",
     "stable_name": "Provencal Union",
-    "description": "Unite the lands of Provencal Union under one banner.",
+    "description": "Unite the lands of Provence under one banner.",
     "required_location_count": 23
   },
   {
@@ -787,7 +787,7 @@
   },
   {
     "zone": "France",
-    "name": "Armorican Union",
+    "name": "Armorica",
     "tier": 2,
     "groups": [
       "french_group",
@@ -808,7 +808,7 @@
     "tag": "XBQ",
     "key": "efp_xbq_f",
     "stable_name": "Armorican Union",
-    "description": "Unite the lands of Armorican Union under one banner.",
+    "description": "Unite the lands of Armorica under one banner.",
     "required_location_count": 73
   },
   {
@@ -841,7 +841,7 @@
   },
   {
     "zone": "France",
-    "name": "Aquitanian Crown",
+    "name": "Aquitaine",
     "tier": 2,
     "groups": [
       "french_group",
@@ -862,12 +862,12 @@
     "tag": "XBS",
     "key": "efp_xbs_f",
     "stable_name": "Aquitanian Crown",
-    "description": "Unite the lands of Aquitanian Crown under one banner.",
+    "description": "Unite the lands of Aquitaine under one banner.",
     "required_location_count": 103
   },
   {
     "zone": "France",
-    "name": "Burgundian Union",
+    "name": "Burgundy",
     "tier": 2,
     "groups": [
       "french_group",
@@ -889,7 +889,7 @@
     "tag": "XBT",
     "key": "efp_xbt_f",
     "stable_name": "Burgundian Union",
-    "description": "Unite the lands of Burgundian Union under one banner.",
+    "description": "Unite the lands of Burgundy under one banner.",
     "required_location_count": 95
   },
   {
@@ -1013,7 +1013,7 @@
   },
   {
     "zone": "Low Countries",
-    "name": "Frisian Union",
+    "name": "Frisia",
     "tier": 1,
     "groups": [
       "netherlandish_group",
@@ -1031,7 +1031,7 @@
     "tag": "XBY",
     "key": "efp_xby_f",
     "stable_name": "Frisian Union",
-    "description": "Unite the lands of Frisian Union under one banner.",
+    "description": "Unite the lands of Frisia under one banner.",
     "required_location_count": 19
   },
   {
@@ -1147,7 +1147,7 @@
   },
   {
     "zone": "Iberia",
-    "name": "Beiran Union",
+    "name": "Beira",
     "tier": 1,
     "groups": [
       "iberian_group"
@@ -1165,7 +1165,7 @@
     "tag": "XCD",
     "key": "efp_xcd_f",
     "stable_name": "Beiran Union",
-    "description": "Unite the lands of Beiran Union under one banner.",
+    "description": "Unite the lands of Beira under one banner.",
     "required_location_count": 20
   },
   {
@@ -1219,7 +1219,7 @@
   },
   {
     "zone": "Iberia",
-    "name": "Aragonese Crown",
+    "name": "Aragon",
     "tier": 3,
     "groups": [
       "iberian_group"
@@ -1247,7 +1247,7 @@
   },
   {
     "zone": "Iberia",
-    "name": "Lusitanian Union",
+    "name": "Lusitania",
     "tier": 3,
     "groups": [
       "iberian_group"
@@ -1297,7 +1297,7 @@
   },
   {
     "zone": "British Isles",
-    "name": "West Saxon Union",
+    "name": "Wessex",
     "tier": 1,
     "groups": [
       "british_group",
@@ -1318,12 +1318,12 @@
     "tag": "XCM",
     "key": "efp_xcm_f",
     "stable_name": "West Saxon Union",
-    "description": "Unite the lands of West Saxon Union under one banner.",
+    "description": "Unite the lands of Wessex under one banner.",
     "required_location_count": 34
   },
   {
     "zone": "British Isles",
-    "name": "Gwynedd Union",
+    "name": "Gwynedd",
     "tier": 1,
     "groups": [
       "british_group",
@@ -1343,12 +1343,12 @@
     "tag": "XCN",
     "key": "efp_xcn_f",
     "stable_name": "Gwynedd Union",
-    "description": "Unite the lands of Gwynedd Union under one banner.",
+    "description": "Unite the lands of Gwynedd under one banner.",
     "required_location_count": 12
   },
   {
     "zone": "British Isles",
-    "name": "Leinster Union",
+    "name": "Leinster",
     "tier": 1,
     "groups": [
       "british_group",
@@ -1367,7 +1367,7 @@
     "tag": "XCO",
     "key": "efp_xco_f",
     "stable_name": "Leinster Union",
-    "description": "Unite the lands of Leinster Union under one banner.",
+    "description": "Unite the lands of Leinster under one banner.",
     "required_location_count": 24
   },
   {
@@ -1410,7 +1410,7 @@
   },
   {
     "zone": "Central Europe",
-    "name": "Tyrolean Union",
+    "name": "Tyrol",
     "tier": 1,
     "groups": [
       "german_group",
@@ -1429,7 +1429,7 @@
     "tag": "XCR",
     "key": "efp_xcr_f",
     "stable_name": "Tyrolean Union",
-    "description": "Unite the lands of Tyrolean Union under one banner.",
+    "description": "Unite the lands of Tyrol under one banner.",
     "required_location_count": 32
   },
   {
@@ -1552,7 +1552,7 @@
   },
   {
     "zone": "Central Europe",
-    "name": "Danubian Union",
+    "name": "Danube",
     "tier": 3,
     "groups": [
       "german_group",
@@ -1583,7 +1583,7 @@
   },
   {
     "zone": "Central Europe",
-    "name": "Danubian Empire",
+    "name": "Danube",
     "tier": 4,
     "groups": [
       "german_group",
@@ -1650,7 +1650,7 @@
   },
   {
     "zone": "Central Europe",
-    "name": "Pannonian Union",
+    "name": "Pannonia",
     "tier": 2,
     "groups": [
       "german_group",
@@ -1672,7 +1672,7 @@
     "tag": "XDB",
     "key": "efp_xdb_f",
     "stable_name": "Pannonian Union",
-    "description": "Unite the lands of Pannonian Union under one banner.",
+    "description": "Unite the lands of Pannonia under one banner.",
     "required_location_count": 90
   },
   {
@@ -1774,7 +1774,7 @@
   },
   {
     "zone": "Eastern Europe",
-    "name": "Lithuanian Crown",
+    "name": "Lithuania",
     "tier": 2,
     "groups": [
       "polish_group",
@@ -1795,7 +1795,7 @@
     "tag": "XDH",
     "key": "efp_xdh_f",
     "stable_name": "Lithuanian Crown",
-    "description": "Unite the lands of Lithuanian Crown under one banner.",
+    "description": "Unite the lands of Lithuania under one banner.",
     "required_location_count": 60
   },
   {
@@ -2014,7 +2014,7 @@
   },
   {
     "zone": "Eastern Europe",
-    "name": "Muscovite Union",
+    "name": "Muscovy",
     "tier": 2,
     "groups": [
       "russian_group"
@@ -2037,12 +2037,12 @@
     "tag": "XDS",
     "key": "efp_xds_f",
     "stable_name": "Muscovite Union",
-    "description": "Unite the lands of Muscovite Union under one banner.",
+    "description": "Unite the lands of Muscovy under one banner.",
     "required_location_count": 161
   },
   {
     "zone": "Eastern Europe",
-    "name": "Novgorodian Union",
+    "name": "Novgorod",
     "tier": 2,
     "groups": [
       "russian_group"
@@ -2062,12 +2062,12 @@
     "tag": "XDT",
     "key": "efp_xdt_f",
     "stable_name": "Novgorodian Union",
-    "description": "Unite the lands of Novgorodian Union under one banner.",
+    "description": "Unite the lands of Novgorod under one banner.",
     "required_location_count": 177
   },
   {
     "zone": "Eastern Europe",
-    "name": "Volga Union",
+    "name": "Volga",
     "tier": 2,
     "groups": [
       "russian_group"
@@ -2087,7 +2087,7 @@
     "tag": "XDU",
     "key": "efp_xdu_f",
     "stable_name": "Volga Union",
-    "description": "Unite the lands of Volga Union under one banner.",
+    "description": "Unite the lands of Volga under one banner.",
     "required_location_count": 110
   },
   {
@@ -2245,7 +2245,7 @@
   },
   {
     "zone": "Eastern Europe",
-    "name": "Dnieper Union",
+    "name": "Dnieper",
     "tier": 2,
     "groups": [
       "russian_group"
@@ -2264,12 +2264,12 @@
     "tag": "XEB",
     "key": "efp_xeb_f",
     "stable_name": "Dnieper Union",
-    "description": "Unite the lands of Dnieper Union under one banner.",
+    "description": "Unite the lands of Dnieper under one banner.",
     "required_location_count": 101
   },
   {
     "zone": "Eastern Europe",
-    "name": "Galician-Volhynian Crown",
+    "name": "Galicia-Volhynia",
     "tier": 2,
     "groups": [
       "russian_group"
@@ -2288,7 +2288,7 @@
     "tag": "XEC",
     "key": "efp_xec_f",
     "stable_name": "Galician-Volhynian Crown",
-    "description": "Unite the lands of Galician-Volhynian Crown under one banner.",
+    "description": "Unite the lands of Galicia-Volhynia under one banner.",
     "required_location_count": 91
   },
   {
@@ -2435,7 +2435,7 @@
   },
   {
     "zone": "Balkans",
-    "name": "Wallachian Union",
+    "name": "Wallachia",
     "tier": 1,
     "groups": [
       "south_slavic_group",
@@ -2457,7 +2457,7 @@
     "tag": "XEJ",
     "key": "efp_xej_f",
     "stable_name": "Wallachian Union",
-    "description": "Unite the lands of Wallachian Union under one banner.",
+    "description": "Unite the lands of Wallachia under one banner.",
     "required_location_count": 47
   },
   {
@@ -2491,7 +2491,7 @@
   },
   {
     "zone": "Balkans",
-    "name": "Illyrian League",
+    "name": "Illyria",
     "tier": 2,
     "groups": [
       "south_slavic_group",
@@ -2516,7 +2516,7 @@
     "tag": "XEL",
     "key": "efp_xel_f",
     "stable_name": "Illyrian League",
-    "description": "Unite the lands of Illyrian League under one banner.",
+    "description": "Unite the lands of Illyria under one banner.",
     "required_location_count": 76
   },
   {
@@ -2552,7 +2552,7 @@
   },
   {
     "zone": "Balkans",
-    "name": "Illyrian Union",
+    "name": "Illyria",
     "tier": 3,
     "groups": [
       "south_slavic_group",
@@ -2759,7 +2759,7 @@
   },
   {
     "zone": "North Africa",
-    "name": "Sous Union",
+    "name": "Sous",
     "tier": 1,
     "groups": [
       "maghrebi_group",
@@ -2778,7 +2778,7 @@
     "tag": "XET",
     "key": "efp_xet_f",
     "stable_name": "Sous Union",
-    "description": "Unite the lands of Sous Union under one banner.",
+    "description": "Unite the lands of Sous under one banner.",
     "required_location_count": 37
   },
   {
@@ -2939,7 +2939,7 @@
   },
   {
     "zone": "North Africa",
-    "name": "Upper Egyptian Union",
+    "name": "Upper Egypt",
     "tier": 1,
     "groups": [
       "maghrebi_group",
@@ -2958,12 +2958,12 @@
     "tag": "XFA",
     "key": "efp_xfa_f",
     "stable_name": "Upper Egyptian Union",
-    "description": "Unite the lands of Upper Egyptian Union under one banner.",
+    "description": "Unite the lands of Upper Egypt under one banner.",
     "required_location_count": 52
   },
   {
     "zone": "North Africa",
-    "name": "Atlas Union",
+    "name": "Atlas",
     "tier": 2,
     "groups": [
       "maghrebi_group",
@@ -2984,12 +2984,12 @@
     "tag": "XFC",
     "key": "efp_xfc_f",
     "stable_name": "Atlas Union",
-    "description": "Unite the lands of Atlas Union under one banner.",
+    "description": "Unite the lands of Atlas under one banner.",
     "required_location_count": 130
   },
   {
     "zone": "North Africa",
-    "name": "Central Maghreb Union",
+    "name": "Central Maghreb",
     "tier": 2,
     "groups": [
       "maghrebi_group",
@@ -3010,7 +3010,7 @@
     "tag": "XFD",
     "key": "efp_xfd_f",
     "stable_name": "Central Maghreb Union",
-    "description": "Unite the lands of Central Maghreb Union under one banner.",
+    "description": "Unite the lands of Central Maghreb under one banner.",
     "required_location_count": 80
   },
   {
@@ -3041,7 +3041,7 @@
   },
   {
     "zone": "North Africa",
-    "name": "Nile Union",
+    "name": "Nile",
     "tier": 2,
     "groups": [
       "maghrebi_group",
@@ -3063,7 +3063,7 @@
     "tag": "XFF",
     "key": "efp_xff_f",
     "stable_name": "Nile Union",
-    "description": "Unite the lands of Nile Union under one banner.",
+    "description": "Unite the lands of Nile under one banner.",
     "required_location_count": 90
   },
   {
@@ -3098,7 +3098,7 @@
   },
   {
     "zone": "North Africa",
-    "name": "Ifriqiyan Crown",
+    "name": "Ifriqiya",
     "tier": 3,
     "groups": [
       "maghrebi_group",
@@ -3329,7 +3329,7 @@
   },
   {
     "zone": "Anatolia",
-    "name": "Marmaran Union",
+    "name": "Marmara",
     "tier": 2,
     "groups": [
       "turkic_group",
@@ -3350,12 +3350,12 @@
     "tag": "XFP",
     "key": "efp_xfp_f",
     "stable_name": "Marmaran Union",
-    "description": "Unite the lands of Marmaran Union under one banner.",
+    "description": "Unite the lands of Marmara under one banner.",
     "required_location_count": 99
   },
   {
     "zone": "Anatolia",
-    "name": "Anatolian Plateau Union",
+    "name": "Anatolian Plateau",
     "tier": 2,
     "groups": [
       "turkic_group",
@@ -3376,12 +3376,12 @@
     "tag": "XFQ",
     "key": "efp_xfq_f",
     "stable_name": "Anatolian Plateau Union",
-    "description": "Unite the lands of Anatolian Plateau Union under one banner.",
+    "description": "Unite the lands of Anatolian Plateau under one banner.",
     "required_location_count": 122
   },
   {
     "zone": "Anatolia",
-    "name": "Pontic-Cilician Union",
+    "name": "Pontus-Cilicia",
     "tier": 2,
     "groups": [
       "turkic_group",
@@ -3404,7 +3404,7 @@
     "tag": "XFR",
     "key": "efp_xfr_f",
     "stable_name": "Pontic-Cilician Union",
-    "description": "Unite the lands of Pontic-Cilician Union under one banner.",
+    "description": "Unite the lands of Pontus-Cilicia under one banner.",
     "required_location_count": 145
   },
   {
@@ -3674,7 +3674,7 @@
   },
   {
     "zone": "Levant and Mesopotamia",
-    "name": "Syrian Union",
+    "name": "Syria",
     "tier": 2,
     "groups": [
       "arabic_group",
@@ -3696,12 +3696,12 @@
     "tag": "XGB",
     "key": "efp_xgb_f",
     "stable_name": "Syrian Union",
-    "description": "Unite the lands of Syrian Union under one banner.",
+    "description": "Unite the lands of Syria under one banner.",
     "required_location_count": 81
   },
   {
     "zone": "Levant and Mesopotamia",
-    "name": "Mesopotamian Union",
+    "name": "Mesopotamia",
     "tier": 2,
     "groups": [
       "arabic_group",
@@ -3725,7 +3725,7 @@
     "tag": "XGC",
     "key": "efp_xgc_f",
     "stable_name": "Mesopotamian Union",
-    "description": "Unite the lands of Mesopotamian Union under one banner.",
+    "description": "Unite the lands of Mesopotamia under one banner.",
     "required_location_count": 107
   },
   {
@@ -3916,7 +3916,7 @@
   },
   {
     "zone": "Arabia",
-    "name": "Western Arabian Union",
+    "name": "West Arabia",
     "tier": 2,
     "groups": [
       "arabian_group",
@@ -3937,12 +3937,12 @@
     "tag": "XGK",
     "key": "efp_xgk_f",
     "stable_name": "Western Arabian Union",
-    "description": "Unite the lands of Western Arabian Union under one banner.",
+    "description": "Unite the lands of West Arabia under one banner.",
     "required_location_count": 191
   },
   {
     "zone": "Arabia",
-    "name": "Southern Arabian Union",
+    "name": "South Arabia",
     "tier": 2,
     "groups": [
       "arabian_group",
@@ -3963,12 +3963,12 @@
     "tag": "XGL",
     "key": "efp_xgl_f",
     "stable_name": "Southern Arabian Union",
-    "description": "Unite the lands of Southern Arabian Union under one banner.",
+    "description": "Unite the lands of South Arabia under one banner.",
     "required_location_count": 154
   },
   {
     "zone": "Arabia",
-    "name": "Eastern Arabian Union",
+    "name": "East Arabia",
     "tier": 2,
     "groups": [
       "arabian_group",
@@ -3989,7 +3989,7 @@
     "tag": "XGM",
     "key": "efp_xgm_f",
     "stable_name": "Eastern Arabian Union",
-    "description": "Unite the lands of Eastern Arabian Union under one banner.",
+    "description": "Unite the lands of East Arabia under one banner.",
     "required_location_count": 144
   },
   {
@@ -4212,7 +4212,7 @@
   },
   {
     "zone": "Persia",
-    "name": "Caspian Union",
+    "name": "Caspia",
     "tier": 2,
     "groups": [
       "iranian_group",
@@ -4233,12 +4233,12 @@
     "tag": "XGW",
     "key": "efp_xgw_f",
     "stable_name": "Caspian Union",
-    "description": "Unite the lands of Caspian Union under one banner.",
+    "description": "Unite the lands of Caspia under one banner.",
     "required_location_count": 102
   },
   {
     "zone": "Persia",
-    "name": "Khurasanian Union",
+    "name": "Khurasan",
     "tier": 2,
     "groups": [
       "iranian_group",
@@ -4259,12 +4259,12 @@
     "tag": "XGX",
     "key": "efp_xgx_f",
     "stable_name": "Khurasanian Union",
-    "description": "Unite the lands of Khurasanian Union under one banner.",
+    "description": "Unite the lands of Khurasan under one banner.",
     "required_location_count": 150
   },
   {
     "zone": "Persia",
-    "name": "Southern Persian Union",
+    "name": "South Persia",
     "tier": 2,
     "groups": [
       "iranian_group",
@@ -4285,12 +4285,12 @@
     "tag": "XGY",
     "key": "efp_xgy_f",
     "stable_name": "Southern Persian Union",
-    "description": "Unite the lands of Southern Persian Union under one banner.",
+    "description": "Unite the lands of South Persia under one banner.",
     "required_location_count": 276
   },
   {
     "zone": "Persia",
-    "name": "Western Persian Crown",
+    "name": "West Persia",
     "tier": 3,
     "groups": [
       "iranian_group",
@@ -4318,7 +4318,7 @@
   },
   {
     "zone": "Persia",
-    "name": "Caspian Crown",
+    "name": "Caspia",
     "tier": 3,
     "groups": [
       "iranian_group",
@@ -4346,7 +4346,7 @@
   },
   {
     "zone": "Persia",
-    "name": "Eastern Persian Crown",
+    "name": "East Persia",
     "tier": 3,
     "groups": [
       "iranian_group",

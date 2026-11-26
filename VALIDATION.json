@@ -8,13 +8,11 @@
   "namespaced_localization": "passed",
   "map_reference_validation": "Effective map from enabled playset, including RNW overrides",
   "tier_3_4_descriptions": 44,
-  "renamed_formables": 78,
-  "remaining_league_names": 6,
-  "complete_names_without_extra_rank_prefix": 82,
+  "renamed_formables": 127,
+  "remaining_league_names": 5,
+  "complete_names_without_extra_rank_prefix": 33,
   "south_italy_two_sicilies_flag": "exact design match",
-  "installed": false,
-  "staged": true,
-  "stable_tags_and_formation_rules": "unchanged from installed 1.0.2",
-  "current_live_installation": "1.0.2; update staged at player request",
-  "naming_and_flag_runtime_verification": "pending next restart with 1.0.3"
+  "installed": true,
+  "staged": false,
+  "runtime_note": "A live update triggered script reloading at 18:47:54 followed by an access-violation crash at 18:48:01. A fresh launch of v1.0.4 remains unverified."
 }

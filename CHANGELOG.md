@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.0.4
+
+- Renamed Norman Union to Normandy and Tyrolean Union to Tyrol.
+- Danubian Union/Empire now share Danube; Illyrian League/Union share Illyria. Native rank titles distinguish government ranks.
+- Replaced regional Union/Crown labels with geographic names, including Aragon, Ifriqiya, East Persia and West Persia.
+- Preserved all 173 tags, formation keys, requirements, rank effects and flags, including South Italy's Two Sicilies design.
+
+Installed directly at the player's request. Local checks passed. The live update triggered a script reload immediately before an access-violation crash; fresh-launch verification remains pending.
+
 ## 1.0.3
 
 - Replaced 78 excessive League names with regional names; six League titles remain.
