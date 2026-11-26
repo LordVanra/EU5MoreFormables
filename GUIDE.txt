@@ -135,4 +135,5 @@ Do not disable the mod after saving as an added country unless you first make a 
 
 VALIDATION
 Script structure, tag uniqueness, culture groups, geographic names, key-city containment, flag assets and progression routes checked locally.
-In-game loading and formation have not yet been verified.
+Save loading and the formables list were confirmed working by the player with the RNW playset after a full restart. All individual formations have not yet been tested.
+Close EU5 before installing updates; live database reloads can leave the formables list stale.

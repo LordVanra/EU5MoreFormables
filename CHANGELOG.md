@@ -7,4 +7,6 @@
 - Validated territory references against the effective map of the enabled playset, including RNW overrides.
 - Formation tags, requirements, flags, colors and rank effects retain their existing definitions.
 
-Structure and fixture checks passed. Full in-game campaign-load verification remains pending.
+Structure and fixture checks passed. The player confirmed that save loading and the formables list work with the RNW playset after a full restart. A full test of every formation remains pending.
+
+Updates should be installed with EU5 closed. The local build/install workflow now preserves unchanged files and their timestamps to avoid unnecessary live database reloads.

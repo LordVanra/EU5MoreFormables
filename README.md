@@ -18,6 +18,8 @@ All 44 added tier 3 and 4 formations have individual descriptions following the 
 
 Download the ZIP from [Releases](https://github.com/LordVanra/EU5MoreFormables/releases). Extract its `european_formable_progression` folder into `Documents/Paradox Interactive/Europa Universalis V/mod`, enable **More Formables**, and restart EU5. Use your redirected Documents folder if applicable.
 
+**Close EU5 before updating mod files**, then fully restart it. Updating formation definitions during a running session can leave the formables list stale.
+
 Your game rule must allow **Plausible** formables. Use the normal Formable Countries screen.
 
 ## Requirements
@@ -32,4 +34,4 @@ See [the catalog](formables_catalog.json) and [full guide](GUIDE.txt) for the co
 
 Built for **EU5 1.4.5**. Uses separate formable, flag, color and localization files. Works independently of Realm Cultural Outreach. Flag textures are referenced from the installed game.
 
-Local checks cover all 173 entries, 31 example tier routes, 44 individual descriptions, and map references from the enabled RNW playset. **In-game loading and formation tests are pending.** Keep the mod enabled after saving as an added country.
+Local checks cover all 173 entries, 31 example tier routes, 44 individual descriptions, and map references from the enabled RNW playset. **Save loading and the formables list are confirmed working with the RNW playset after a full restart.** Individual formation requirements and effects have not all been tested. Keep the mod enabled after saving as an added country.

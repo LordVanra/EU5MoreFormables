@@ -3,10 +3,16 @@
   "script_fixture_assertions": 2116,
   "progression_routes": 31,
   "structural_and_reference_checks": "passed",
-  "engine_tested": false,
-  "note": "Fixture checks interpret emitted mod predicates; they do not substitute for engine loading or gameplay tests.",
+  "note": "Script fixtures validate emitted predicates. Runtime save loading and formables-list visibility were separately confirmed by the player.",
   "namespaced_localization": "passed",
   "map_reference_validation": "Effective map from enabled playset, including RNW overrides",
   "tier_3_4_descriptions": 44,
-  "description_only_change_to_gameplay_data": true
+  "description_only_change_to_gameplay_data": true,
+  "runtime_verification": {
+    "source": "player confirmation",
+    "configuration": "EU5 1.4.5 with RNW playset",
+    "save_loading": "passed after full restart",
+    "formables_list": "passed after full restart",
+    "all_173_formation_actions": "not exhaustively tested"
+  }
 }
