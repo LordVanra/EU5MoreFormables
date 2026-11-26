@@ -1,4 +1,4 @@
-# Italy / tier 1: Ligurian League
+# Italy / tier 1: Liguria
 efp_xaa_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -70,7 +70,7 @@ efp_xab_f = {
     }
 }
 
-# Italy / tier 1: Piedmontese League
+# Italy / tier 1: Piedmont
 efp_xad_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -106,7 +106,7 @@ efp_xad_f = {
     }
 }
 
-# Italy / tier 1: Emilian League
+# Italy / tier 1: Emilia
 efp_xae_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -148,7 +148,7 @@ efp_xae_f = {
     }
 }
 
-# Italy / tier 1: Romagnol League
+# Italy / tier 1: Romagna
 efp_xaf_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -185,7 +185,7 @@ efp_xaf_f = {
     }
 }
 
-# Italy / tier 1: Marcher League
+# Italy / tier 1: Marche
 efp_xag_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -221,7 +221,7 @@ efp_xag_f = {
     }
 }
 
-# Italy / tier 1: Apulian League
+# Italy / tier 1: Apulia
 efp_xah_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -380,7 +380,7 @@ efp_xam_f = {
     }
 }
 
-# Italy / tier 2: Padan League
+# Italy / tier 2: Padania
 efp_xan_f = {
     level = 2
     required_locations_fraction = 0.65
@@ -462,7 +462,7 @@ efp_xaq_f = {
     }
 }
 
-# Italy / tier 2: Southern Italian League
+# Italy / tier 2: South Italy
 efp_xar_f = {
     level = 2
     required_locations_fraction = 0.65
@@ -632,7 +632,7 @@ efp_xav_f = {
     }
 }
 
-# Germany / tier 1: Alsatian League
+# Germany / tier 1: Alsace
 efp_xaw_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -668,7 +668,7 @@ efp_xaw_f = {
     }
 }
 
-# Germany / tier 1: Thuringian League
+# Germany / tier 1: Thuringia
 efp_xax_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -742,7 +742,7 @@ efp_xay_f = {
     }
 }
 
-# Germany / tier 1: Holstein League
+# Germany / tier 1: Holstein
 efp_xaz_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -778,7 +778,7 @@ efp_xaz_f = {
     }
 }
 
-# Germany / tier 1: Hessian League
+# Germany / tier 1: Hesse
 efp_xba_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -814,7 +814,7 @@ efp_xba_f = {
     }
 }
 
-# Germany / tier 1: Main League
+# Germany / tier 1: Main Franconia
 efp_xbb_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -1147,7 +1147,7 @@ efp_xbj_f = {
     }
 }
 
-# France / tier 1: Burgundian League
+# France / tier 1: Burgundy
 efp_xbl_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -1184,7 +1184,7 @@ efp_xbl_f = {
     }
 }
 
-# France / tier 1: Champenois League
+# France / tier 1: Champagne
 efp_xbm_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -1295,7 +1295,7 @@ efp_xbo_f = {
     }
 }
 
-# France / tier 1: Gascon League
+# France / tier 1: Gascony
 efp_xbp_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -1376,7 +1376,7 @@ efp_xbq_f = {
     }
 }
 
-# France / tier 2: Northern French League
+# France / tier 2: Northern France
 efp_xbr_f = {
     level = 2
     required_locations_fraction = 0.65
@@ -1579,7 +1579,7 @@ efp_xbu_f = {
     }
 }
 
-# Low Countries / tier 1: Brabantine League
+# Low Countries / tier 1: Brabant
 efp_xbv_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -1617,7 +1617,7 @@ efp_xbv_f = {
     }
 }
 
-# Low Countries / tier 1: Flemish League
+# Low Countries / tier 1: Flanders
 efp_xbw_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -1655,7 +1655,7 @@ efp_xbw_f = {
     }
 }
 
-# Low Countries / tier 1: Hollandic League
+# Low Countries / tier 1: Holland
 efp_xbx_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -1832,7 +1832,7 @@ efp_xca_f = {
     }
 }
 
-# Iberia / tier 1: Asturian League
+# Iberia / tier 1: Asturias
 efp_xcb_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -1869,7 +1869,7 @@ efp_xcb_f = {
     }
 }
 
-# Iberia / tier 1: Barcelona League
+# Iberia / tier 1: Barcelona
 efp_xcc_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -1945,7 +1945,7 @@ efp_xcd_f = {
     }
 }
 
-# Iberia / tier 1: Algarvian League
+# Iberia / tier 1: Algarve
 efp_xce_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -2117,7 +2117,7 @@ efp_xck_f = {
     }
 }
 
-# British Isles / tier 1: Mercian League
+# British Isles / tier 1: Mercia
 efp_xcl_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -2371,7 +2371,7 @@ efp_xcr_f = {
     }
 }
 
-# Central Europe / tier 1: Moravian League
+# Central Europe / tier 1: Moravia
 efp_xcs_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -2410,7 +2410,7 @@ efp_xcs_f = {
     }
 }
 
-# Central Europe / tier 1: Transdanubian League
+# Central Europe / tier 1: Transdanubia
 efp_xcu_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -2752,7 +2752,7 @@ efp_xdb_f = {
     }
 }
 
-# Eastern Europe / tier 1: Greater Polish League
+# Eastern Europe / tier 1: Greater Poland
 efp_xdc_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -2791,7 +2791,7 @@ efp_xdc_f = {
     }
 }
 
-# Eastern Europe / tier 1: Lesser Polish League
+# Eastern Europe / tier 1: Lesser Poland
 efp_xdd_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -2830,7 +2830,7 @@ efp_xdd_f = {
     }
 }
 
-# Eastern Europe / tier 1: Prussian League
+# Eastern Europe / tier 1: Prussian Confederation
 efp_xde_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -2870,7 +2870,7 @@ efp_xde_f = {
     }
 }
 
-# Eastern Europe / tier 1: Livonian League
+# Eastern Europe / tier 1: Livonian Confederation
 efp_xdf_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -3111,7 +3111,7 @@ efp_xdk_f = {
     }
 }
 
-# Eastern Europe / tier 1: Vladimir-Suzdal League
+# Eastern Europe / tier 1: Vladimir-Suzdal
 efp_xdl_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -3149,7 +3149,7 @@ efp_xdl_f = {
     }
 }
 
-# Eastern Europe / tier 1: Upper Volga League
+# Eastern Europe / tier 1: Upper Volga
 efp_xdo_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -3187,7 +3187,7 @@ efp_xdo_f = {
     }
 }
 
-# Eastern Europe / tier 1: Oka League
+# Eastern Europe / tier 1: Oka
 efp_xdp_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -3224,7 +3224,7 @@ efp_xdp_f = {
     }
 }
 
-# Eastern Europe / tier 1: Novgorod League
+# Eastern Europe / tier 1: Novgorod
 efp_xdq_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -3260,7 +3260,7 @@ efp_xdq_f = {
     }
 }
 
-# Eastern Europe / tier 1: Pomor League
+# Eastern Europe / tier 1: Pomorye
 efp_xdr_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -3572,7 +3572,7 @@ efp_xdx_f = {
     }
 }
 
-# Eastern Europe / tier 1: Volhynian League
+# Eastern Europe / tier 1: Volhynia
 efp_xdy_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -3608,7 +3608,7 @@ efp_xdy_f = {
     }
 }
 
-# Eastern Europe / tier 1: Podolian League
+# Eastern Europe / tier 1: Podolia
 efp_xdz_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -3644,7 +3644,7 @@ efp_xdz_f = {
     }
 }
 
-# Eastern Europe / tier 1: Severian League
+# Eastern Europe / tier 1: Severia
 efp_xea_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -3816,7 +3816,7 @@ efp_xed_f = {
     }
 }
 
-# Balkans / tier 1: Bosnian League
+# Balkans / tier 1: Bosnia
 efp_xee_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -3855,7 +3855,7 @@ efp_xee_f = {
     }
 }
 
-# Balkans / tier 1: Slavonian League
+# Balkans / tier 1: Slavonia
 efp_xef_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -3894,7 +3894,7 @@ efp_xef_f = {
     }
 }
 
-# Balkans / tier 1: Macedonian League
+# Balkans / tier 1: Macedonia
 efp_xeg_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -3933,7 +3933,7 @@ efp_xeg_f = {
     }
 }
 
-# Balkans / tier 1: Morean League
+# Balkans / tier 1: Morea
 efp_xei_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -4401,7 +4401,7 @@ efp_xer_f = {
     }
 }
 
-# North Africa / tier 1: Rif League
+# North Africa / tier 1: Rif
 efp_xes_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -4481,7 +4481,7 @@ efp_xet_f = {
     }
 }
 
-# North Africa / tier 1: Tlemcen League
+# North Africa / tier 1: Tlemcen
 efp_xeu_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -4523,7 +4523,7 @@ efp_xeu_f = {
     }
 }
 
-# North Africa / tier 1: Kabyle League
+# North Africa / tier 1: Kabylia
 efp_xev_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -4563,7 +4563,7 @@ efp_xev_f = {
     }
 }
 
-# North Africa / tier 1: Tunisian Sahel League
+# North Africa / tier 1: Tunisian Sahel
 efp_xew_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -4605,7 +4605,7 @@ efp_xew_f = {
     }
 }
 
-# North Africa / tier 1: Tripolitanian League
+# North Africa / tier 1: Tripolitania
 efp_xex_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -4644,7 +4644,7 @@ efp_xex_f = {
     }
 }
 
-# North Africa / tier 1: Cyrenaican League
+# North Africa / tier 1: Cyrenaica
 efp_xey_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -4683,7 +4683,7 @@ efp_xey_f = {
     }
 }
 
-# North Africa / tier 1: Delta League
+# North Africa / tier 1: Nile Delta
 efp_xez_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -4854,7 +4854,7 @@ efp_xfd_f = {
     }
 }
 
-# North Africa / tier 2: Ifriqiyan League
+# North Africa / tier 2: Libya
 efp_xfe_f = {
     level = 2
     required_locations_fraction = 0.65
@@ -5191,7 +5191,7 @@ efp_xfk_f = {
     }
 }
 
-# Anatolia / tier 1: Bithynian League
+# Anatolia / tier 1: Bithynia
 efp_xfl_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -5231,7 +5231,7 @@ efp_xfl_f = {
     }
 }
 
-# Anatolia / tier 1: Cappadocian League
+# Anatolia / tier 1: Cappadocia
 efp_xfm_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -5273,7 +5273,7 @@ efp_xfm_f = {
     }
 }
 
-# Anatolia / tier 1: Cilician League
+# Anatolia / tier 1: Cilicia
 efp_xfn_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -5315,7 +5315,7 @@ efp_xfn_f = {
     }
 }
 
-# Anatolia / tier 1: Pontic League
+# Anatolia / tier 1: Pontus
 efp_xfo_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -5593,7 +5593,7 @@ efp_xft_f = {
     }
 }
 
-# Levant and Mesopotamia / tier 1: Damascene League
+# Levant and Mesopotamia / tier 1: Damascus
 efp_xfu_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -5636,7 +5636,7 @@ efp_xfu_f = {
     }
 }
 
-# Levant and Mesopotamia / tier 1: Aleppine League
+# Levant and Mesopotamia / tier 1: Aleppo
 efp_xfv_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -5680,7 +5680,7 @@ efp_xfv_f = {
     }
 }
 
-# Levant and Mesopotamia / tier 1: Lebanese League
+# Levant and Mesopotamia / tier 1: Lebanon
 efp_xfw_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -5722,7 +5722,7 @@ efp_xfw_f = {
     }
 }
 
-# Levant and Mesopotamia / tier 1: Palestinian League
+# Levant and Mesopotamia / tier 1: Palestine
 efp_xfx_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -5764,7 +5764,7 @@ efp_xfx_f = {
     }
 }
 
-# Levant and Mesopotamia / tier 1: Baghdadi League
+# Levant and Mesopotamia / tier 1: Baghdad
 efp_xfy_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -5807,7 +5807,7 @@ efp_xfy_f = {
     }
 }
 
-# Levant and Mesopotamia / tier 1: Basran League
+# Levant and Mesopotamia / tier 1: Basra
 efp_xfz_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -5851,7 +5851,7 @@ efp_xfz_f = {
     }
 }
 
-# Levant and Mesopotamia / tier 1: Mosul League
+# Levant and Mesopotamia / tier 1: Mosul
 efp_xga_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -6089,7 +6089,7 @@ efp_xge_f = {
     }
 }
 
-# Arabia / tier 1: Hejazi League
+# Arabia / tier 1: Hejaz
 efp_xgf_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -6129,7 +6129,7 @@ efp_xgf_f = {
     }
 }
 
-# Arabia / tier 1: Najdi League
+# Arabia / tier 1: Najd
 efp_xgg_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -6166,7 +6166,7 @@ efp_xgg_f = {
     }
 }
 
-# Arabia / tier 1: Omani League
+# Arabia / tier 1: Oman
 efp_xgh_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -6204,7 +6204,7 @@ efp_xgh_f = {
     }
 }
 
-# Arabia / tier 1: Yemeni League
+# Arabia / tier 1: Yemen
 efp_xgi_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -6244,7 +6244,7 @@ efp_xgi_f = {
     }
 }
 
-# Arabia / tier 1: Hadrami League
+# Arabia / tier 1: Hadramawt
 efp_xgj_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -6469,7 +6469,7 @@ efp_xgn_f = {
     }
 }
 
-# Persia / tier 1: Fars League
+# Persia / tier 1: Fars
 efp_xgo_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -6506,7 +6506,7 @@ efp_xgo_f = {
     }
 }
 
-# Persia / tier 1: Azerbaijani League
+# Persia / tier 1: Azerbaijan
 efp_xgp_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -6543,7 +6543,7 @@ efp_xgp_f = {
     }
 }
 
-# Persia / tier 1: Caspian League
+# Persia / tier 1: Mazandaran
 efp_xgq_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -6581,7 +6581,7 @@ efp_xgq_f = {
     }
 }
 
-# Persia / tier 1: Kerman League
+# Persia / tier 1: Kerman
 efp_xgr_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -6618,7 +6618,7 @@ efp_xgr_f = {
     }
 }
 
-# Persia / tier 1: Khurasani League
+# Persia / tier 1: Khurasan
 efp_xgs_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -6656,7 +6656,7 @@ efp_xgs_f = {
     }
 }
 
-# Persia / tier 1: Khuzestani League
+# Persia / tier 1: Khuzestan
 efp_xgt_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -6693,7 +6693,7 @@ efp_xgt_f = {
     }
 }
 
-# Persia / tier 1: Kurdish League
+# Persia / tier 1: Kurdistan
 efp_xgu_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -7045,7 +7045,7 @@ efp_xhc_f = {
     }
 }
 
-# Caucasus / tier 1: Kartlian League
+# Caucasus / tier 1: Kartli
 efp_xhd_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -7084,7 +7084,7 @@ efp_xhd_f = {
     }
 }
 
-# Caucasus / tier 1: Western Georgian League
+# Caucasus / tier 1: Western Georgia
 efp_xhe_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -7124,7 +7124,7 @@ efp_xhe_f = {
     }
 }
 
-# Caucasus / tier 1: Armenian Highland League
+# Caucasus / tier 1: Armenian Highlands
 efp_xhf_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -7164,7 +7164,7 @@ efp_xhf_f = {
     }
 }
 
-# Caucasus / tier 1: Shirvani League
+# Caucasus / tier 1: Shirvan
 efp_xhg_f = {
     level = 1
     required_locations_fraction = 0.7
@@ -7205,7 +7205,7 @@ efp_xhg_f = {
     }
 }
 
-# Caucasus / tier 2: Caucasian League
+# Caucasus / tier 2: Transcaucasia
 efp_xhh_f = {
     level = 2
     required_locations_fraction = 0.65

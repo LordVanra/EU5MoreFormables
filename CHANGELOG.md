@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.0.3
+
+- Replaced 78 excessive League names with regional names; six League titles remain.
+- Renamed Southern Italian League to South Italy and assigned the exact vanilla Two Sicilies flag design.
+- Complete political names such as leagues and unions no longer gain an extra rank prefix.
+- Preserved native naming fallbacks and Rename Any Country custom-name handling.
+- Kept all formation tags, requirements and rank effects stable.
+
+Staged at the player's request while EU5 is running. Install after closing the game. The new naming/flag behavior is not yet tested in game.
+
 ## 1.0.2
 
 - Added individual descriptions for all 44 tier 3 and tier 4 formations, following the base game's regional context and unification tone.

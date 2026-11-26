@@ -7,8 +7,8 @@ Example routes:
 - Pisa → Tuscany (1) → Tuscany–Emilia (2) → Central Italy (3) → Italy (4)
 - German minor → Neckar League (1) → Swabia (2) → South German Federation (3) → Germany (4)
 - Russian minor → Vladimir–Suzdal League (1) → Muscovite Union (2) → Central Rus (3) → Russia (4)
-- Moroccan minor → Rif League (1) → Morocco (2) → Western Maghreb (3) → Maghrebi Empire (4)
-- Levantine minor → Damascene League (1) → Syrian Union (2) → Fertile Crescent (3) → Mashriqi Empire (4)
+- Moroccan minor → Rif (1) → Morocco (2) → Western Maghreb (3) → Maghrebi Empire (4)
+- Levantine minor → Damascus (1) → Syrian Union (2) → Fertile Crescent (3) → Mashriqi Empire (4)
 
 Routes are optional. Native tier limits apply. Existing national formations retain their requirements.
 
@@ -22,6 +22,14 @@ Download the ZIP from [Releases](https://github.com/LordVanra/EU5MoreFormables/r
 
 Your game rule must allow **Plausible** formables. Use the normal Formable Countries screen.
 
+## Names and flags
+
+Most regional formations use geographic names, including **South Italy**, Liguria, Emilia and Moravia. Six city-alliance titles retain League. Unions, leagues, federations and other complete political names display without an extra government-rank prefix.
+
+South Italy uses the vanilla **Two Sicilies** flag design.
+
+The country-name formatting override preserves vanilla fallback rules and Rename Any Country custom names. Load More Formables after Rename Any Country; other mods replacing `country_name_construction` may need a compatibility merge.
+
 ## Requirements
 
 Each formation specifies culture eligibility, a capital inside its territory, directly owned key cities, and 70% of its land for tier 1 or 65% for tiers 2–4. You must be independent and at peace. Native formation rules also apply.
@@ -34,4 +42,4 @@ See [the catalog](formables_catalog.json) and [full guide](GUIDE.txt) for the co
 
 Built for **EU5 1.4.5**. Uses separate formable, flag, color and localization files. Works independently of Realm Cultural Outreach. Flag textures are referenced from the installed game.
 
-Local checks cover all 173 entries, 31 example tier routes, 44 individual descriptions, and map references from the enabled RNW playset. **Save loading and the formables list are confirmed working with the RNW playset after a full restart.** Individual formation requirements and effects have not all been tested. Keep the mod enabled after saving as an added country.
+Local checks cover all 173 entries, 31 example tier routes, 44 individual descriptions, and map references from the enabled RNW playset. **Save loading and the formables list were confirmed working in v1.0.2 with the RNW playset after a full restart.** The v1.0.3 naming/flag update has passed local checks and awaits in-game verification. Individual formation requirements and effects have not all been tested. Keep the mod enabled after saving as an added country.

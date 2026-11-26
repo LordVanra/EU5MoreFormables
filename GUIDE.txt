@@ -1,33 +1,33 @@
-More Formables 1.0.2
+More Formables 1.0.3
 173 added formables; tiers 1-4.
 
 Example routes (vanilla entries are marked *):
 Pisa -> Tuscany* (1) -> Tuscany-Emilia (2) -> Central Italy (3) -> Italy* (4)
-Milan -> Lombard League (1) -> Padan League (2) -> Upper Italy (3) -> Italy* (4)
+Milan -> Lombard League (1) -> Padania (2) -> Upper Italy (3) -> Italy* (4)
 German minor -> Neckar League (1) -> Swabia* (2) -> South German Federation (3) -> Germany* (4)
-French minor -> Norman Union (1) -> Northern French League (2) -> France* (3) -> Frankish Empire (4)
-Low Countries minor -> Hollandic League (1) -> Netherlands* (2) -> United Netherlands (3) -> Burgundian Empire (4)
-British minor -> Mercian League (1) -> England* (2) -> Great Britain* (3) -> United Isles (4)
-Iberian minor -> Asturian League (1) -> Leon* (2) -> Castile-Leon (3) -> Spain* (4)
+French minor -> Norman Union (1) -> Northern France (2) -> France* (3) -> Frankish Empire (4)
+Low Countries minor -> Holland (1) -> Netherlands* (2) -> United Netherlands (3) -> Burgundian Empire (4)
+British minor -> Mercia (1) -> England* (2) -> Great Britain* (3) -> United Isles (4)
+Iberian minor -> Asturias (1) -> Leon* (2) -> Castile-Leon (3) -> Spain* (4)
 Southern Bavarian minor with an Alpine capital -> Tyrolean Union (1) -> Austria* (2) -> Alpine Confederation (3) -> Alpine Empire (4)
-Moravian minor -> Moravian League (1) -> Bohemia* (2) -> Danubian Union (3) -> Danubian Empire (4)
+Moravian minor -> Moravia (1) -> Bohemia* (2) -> Danubian Union (3) -> Danubian Empire (4)
 Irish minor -> Leinster Union (1) -> Ireland* (2) -> Gaelic Commonwealth (3) -> United Isles (4)
-Hungarian minor -> Transdanubian League (1) -> Pannonian Union (2) -> Hungary* (3) -> Danubian Empire (4)
-Polish minor -> Greater Polish League (1) -> Poland* (2) -> Commonwealth* (3) -> Baltic-Ruthenian Empire (4)
-Russian minor -> Vladimir-Suzdal League (1) -> Muscovite Union (2) -> Central Rus (3) -> Russia* (4)
-Ruthenian minor -> Volhynian League (1) -> Galician-Volhynian Crown (2) -> Ruthenia* (3) -> Ruthenian Empire (4)
-Bosnian minor -> Bosnian League (1) -> Illyrian League (2) -> Illyrian Union (3) -> Balkan Empire (4)
+Hungarian minor -> Transdanubia (1) -> Pannonian Union (2) -> Hungary* (3) -> Danubian Empire (4)
+Polish minor -> Greater Poland (1) -> Poland* (2) -> Commonwealth* (3) -> Baltic-Ruthenian Empire (4)
+Russian minor -> Vladimir-Suzdal (1) -> Muscovite Union (2) -> Central Rus (3) -> Russia* (4)
+Ruthenian minor -> Volhynia (1) -> Galician-Volhynian Crown (2) -> Ruthenia* (3) -> Ruthenian Empire (4)
+Bosnian minor -> Bosnia (1) -> Illyrian League (2) -> Illyrian Union (3) -> Balkan Empire (4)
 Romanian minor -> Wallachian Union (1) -> Danubian Principalities (2) -> Romania* (3) -> Carpathian Empire (4)
-Moroccan minor -> Rif League (1) -> Morocco* (2) -> Western Maghreb (3) -> Maghrebi Empire (4)
-Tunisian minor -> Tunisian Sahel League (1) -> Tunis* (2) -> Ifriqiyan Crown (3) -> Maghrebi Empire (4)
-Egyptian minor -> Delta League (1) -> Nile Union (2) -> Egypt* (3) -> North African Empire (4)
-Anatolian minor -> Bithynian League (1) -> Marmaran Union (2) -> Anatolian Commonwealth (3) -> Anatolian Empire (4)
-Levantine minor -> Damascene League (1) -> Syrian Union (2) -> Fertile Crescent (3) -> Mashriqi Empire (4)
-Mesopotamian minor -> Baghdadi League (1) -> Mesopotamian Union (2) -> Fertile Crescent (3) -> Mashriqi Empire (4)
-Arabian minor -> Hejazi League (1) -> Western Arabian Union (2) -> Arabia* (3) -> Arabian Empire (4)
-Persian minor -> Fars League (1) -> Persian Heartland (2) -> Western Persian Crown (3) -> Persia* (4)
-Khurasani minor -> Khurasani League (1) -> Khurasanian Union (2) -> Eastern Persian Crown (3) -> Turco-Persian Empire (4)
-Caucasian minor -> Kartlian League (1) -> Caucasian League (2) -> Caucasian Commonwealth (3) -> Caucasian Empire (4)
+Moroccan minor -> Rif (1) -> Morocco* (2) -> Western Maghreb (3) -> Maghrebi Empire (4)
+Tunisian minor -> Tunisian Sahel (1) -> Tunis* (2) -> Ifriqiyan Crown (3) -> Maghrebi Empire (4)
+Egyptian minor -> Nile Delta (1) -> Nile Union (2) -> Egypt* (3) -> North African Empire (4)
+Anatolian minor -> Bithynia (1) -> Marmaran Union (2) -> Anatolian Commonwealth (3) -> Anatolian Empire (4)
+Levantine minor -> Damascus (1) -> Syrian Union (2) -> Fertile Crescent (3) -> Mashriqi Empire (4)
+Mesopotamian minor -> Baghdad (1) -> Mesopotamian Union (2) -> Fertile Crescent (3) -> Mashriqi Empire (4)
+Arabian minor -> Hejaz (1) -> Western Arabian Union (2) -> Arabia* (3) -> Arabian Empire (4)
+Persian minor -> Fars (1) -> Persian Heartland (2) -> Western Persian Crown (3) -> Persia* (4)
+Khurasani minor -> Khurasan (1) -> Khurasanian Union (2) -> Eastern Persian Crown (3) -> Turco-Persian Empire (4)
+Caucasian minor -> Kartli (1) -> Transcaucasia (2) -> Caucasian Commonwealth (3) -> Caucasian Empire (4)
 
 Routes are examples, not mandatory sequences. Native tier limits apply; existing higher-tier countries continue from their current tier.
 
@@ -43,84 +43,84 @@ Primary culture, religion and government type are preserved. No permanent econom
 ADDED FORMABLES
 
 ITALY
-Tier 1: Ligurian League, Lombard League, Piedmontese League, Emilian League, Romagnol League, Marcher League, Apulian League
-Tier 2: Tuscany-Emilia, Etrurian Union, Liguria-Piedmont, Padan League, Adriatic League, Southern Italian League
+Tier 1: Liguria, Lombard League, Piedmont, Emilia, Romagna, Marche, Apulia
+Tier 2: Tuscany-Emilia, Etrurian Union, Liguria-Piedmont, Padania, Adriatic League, South Italy
 Tier 3: Central Italy, Upper Italy
 
 GERMANY
-Tier 1: Neckar League, Alsatian League, Thuringian League, Brandenburg March, Holstein League, Hessian League, Main League
+Tier 1: Neckar League, Alsace, Thuringia, Brandenburg March, Holstein, Hesse, Main Franconia
 Tier 2: Elbe Union, Hanseatic Federation
 Tier 3: North German Federation, South German Federation, Rhenish Federation
 
 FRANCE
-Tier 1: Norman Union, Breton Union, Burgundian League, Champenois League, Auvergnat Union, Provencal Union, Gascon League
-Tier 2: Armorican Union, Northern French League, Aquitanian Crown, Burgundian Union
+Tier 1: Norman Union, Breton Union, Burgundy, Champagne, Auvergnat Union, Provencal Union, Gascony
+Tier 2: Armorican Union, Northern France, Aquitanian Crown, Burgundian Union
 Tier 4: Frankish Empire
 
 LOW COUNTRIES
-Tier 1: Brabantine League, Flemish League, Hollandic League, Frisian Union
+Tier 1: Brabant, Flanders, Holland, Frisian Union
 Tier 3: United Netherlands
 Tier 4: Burgundian Empire
 
 IBERIA
-Tier 1: Asturian League, Barcelona League, Beiran Union, Algarvian League
+Tier 1: Asturias, Barcelona, Beiran Union, Algarve
 Tier 3: Castile-Leon, Aragonese Crown, Lusitanian Union
 
 BRITISH ISLES
-Tier 1: Mercian League, West Saxon Union, Gwynedd Union, Leinster Union
+Tier 1: Mercia, West Saxon Union, Gwynedd Union, Leinster Union
 Tier 3: Gaelic Commonwealth
 Tier 4: United Isles
 
 CENTRAL EUROPE
-Tier 1: Tyrolean Union, Moravian League, Transdanubian League
+Tier 1: Tyrolean Union, Moravia, Transdanubia
 Tier 2: Pannonian Union
 Tier 3: Alpine Confederation, Danubian Union
 Tier 4: Alpine Empire, Danubian Empire
 
 EASTERN EUROPE
-Tier 1: Greater Polish League, Lesser Polish League, Prussian League, Livonian League, Vladimir-Suzdal League, Upper Volga League, Oka League, Novgorod League, Pomor League, Volhynian League, Podolian League, Severian League
+Tier 1: Greater Poland, Lesser Poland, Prussian Confederation, Livonian Confederation, Vladimir-Suzdal, Upper Volga, Oka, Novgorod, Pomorye, Volhynia, Podolia, Severia
 Tier 2: Lithuanian Crown, Baltic Federation, Muscovite Union, Novgorodian Union, Volga Union, Dnieper Union, Galician-Volhynian Crown
 Tier 3: Baltic Commonwealth, Central Rus, Northern Rus, Southern Rus
 Tier 4: Baltic-Ruthenian Empire, Ruthenian Empire
 
 BALKANS
-Tier 1: Bosnian League, Slavonian League, Macedonian League, Morean League, Wallachian Union
+Tier 1: Bosnia, Slavonia, Macedonia, Morea, Wallachian Union
 Tier 2: Danubian Principalities, Illyrian League, Aegean League
 Tier 3: Illyrian Union, Hellenic Commonwealth, Balkan League
 Tier 4: Balkan Empire, Carpathian Empire
 
 NORTH AFRICA
-Tier 1: Rif League, Sous Union, Tlemcen League, Kabyle League, Tunisian Sahel League, Tripolitanian League, Cyrenaican League, Delta League, Upper Egyptian Union
-Tier 2: Atlas Union, Central Maghreb Union, Ifriqiyan League, Nile Union
+Tier 1: Rif, Sous Union, Tlemcen, Kabylia, Tunisian Sahel, Tripolitania, Cyrenaica, Nile Delta, Upper Egyptian Union
+Tier 2: Atlas Union, Central Maghreb Union, Libya, Nile Union
 Tier 3: Western Maghreb, Ifriqiyan Crown, Eastern Maghreb
 Tier 4: Maghrebi Empire, North African Empire
 
 ANATOLIA
-Tier 1: Bithynian League, Cappadocian League, Cilician League, Pontic League
+Tier 1: Bithynia, Cappadocia, Cilicia, Pontus
 Tier 2: Marmaran Union, Anatolian Plateau Union, Pontic-Cilician Union
 Tier 3: Anatolian Commonwealth
 Tier 4: Anatolian Empire
 
 LEVANT AND MESOPOTAMIA
-Tier 1: Damascene League, Aleppine League, Lebanese League, Palestinian League, Baghdadi League, Basran League, Mosul League
+Tier 1: Damascus, Aleppo, Lebanon, Palestine, Baghdad, Basra, Mosul
 Tier 2: Syrian Union, Mesopotamian Union
 Tier 3: Fertile Crescent
 Tier 4: Mashriqi Empire
 
 ARABIA
-Tier 1: Hejazi League, Najdi League, Omani League, Yemeni League, Hadrami League
+Tier 1: Hejaz, Najd, Oman, Yemen, Hadramawt
 Tier 2: Western Arabian Union, Southern Arabian Union, Eastern Arabian Union
 Tier 4: Arabian Empire
 
 PERSIA
-Tier 1: Fars League, Azerbaijani League, Caspian League, Kerman League, Khurasani League, Khuzestani League, Kurdish League
+Tier 1: Fars, Azerbaijan, Mazandaran, Kerman, Khurasan, Khuzestan, Kurdistan
 Tier 2: Persian Heartland, Caspian Union, Khurasanian Union, Southern Persian Union
 Tier 3: Western Persian Crown, Caspian Crown, Eastern Persian Crown
 Tier 4: Turco-Persian Empire
 
 CAUCASUS
-Tier 1: Kartlian League, Western Georgian League, Armenian Highland League, Shirvani League
-Tier 2: Caucasian League
+Tier 1: Kartli, Western Georgia, Armenian Highlands, Shirvan
+Tier 2: Transcaucasia
 Tier 3: Caucasian Commonwealth
 Tier 4: Caucasian Empire
 
@@ -135,5 +135,6 @@ Do not disable the mod after saving as an added country unless you first make a 
 
 VALIDATION
 Script structure, tag uniqueness, culture groups, geographic names, key-city containment, flag assets and progression routes checked locally.
-Save loading and the formables list were confirmed working by the player with the RNW playset after a full restart. All individual formations have not yet been tested.
-Close EU5 before installing updates; live database reloads can leave the formables list stale.
+In-game loading and formation have not yet been verified.
+
+Naming: retained leagues, unions, federations and other complete political names display without an extra rank prefix. South Italy uses the vanilla Two Sicilies flag.

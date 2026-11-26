@@ -1,4 +1,4 @@
-XAA = { # Ligurian League; alternate-history union arms
+XAA = { # Liguria; alternate-history union arms
     pattern = "pattern_solid.dds"
     color1 = rgb { 189 120 91 }
     color2 = "white"
@@ -24,7 +24,7 @@ XAB = { # Lombard League; alternate-history union arms
     }
 }
 
-XAD = { # Piedmontese League; alternate-history union arms
+XAD = { # Piedmont; alternate-history union arms
     pattern = "pattern_horizontal_split_01.dds"
     color1 = rgb { 189 164 91 }
     color2 = "white"
@@ -37,7 +37,7 @@ XAD = { # Piedmontese League; alternate-history union arms
     }
 }
 
-XAE = { # Emilian League; alternate-history union arms
+XAE = { # Emilia; alternate-history union arms
     pattern = "pattern_cross.dds"
     color1 = rgb { 189 185 91 }
     color2 = "white"
@@ -50,7 +50,7 @@ XAE = { # Emilian League; alternate-history union arms
     }
 }
 
-XAF = { # Romagnol League; alternate-history union arms
+XAF = { # Romagna; alternate-history union arms
     pattern = "pattern_solid.dds"
     color1 = rgb { 170 189 91 }
     color2 = "white"
@@ -63,7 +63,7 @@ XAF = { # Romagnol League; alternate-history union arms
     }
 }
 
-XAG = { # Marcher League; alternate-history union arms
+XAG = { # Marche; alternate-history union arms
     pattern = "pattern_vertical_split_01.dds"
     color1 = rgb { 148 189 91 }
     color2 = "white"
@@ -76,7 +76,7 @@ XAG = { # Marcher League; alternate-history union arms
     }
 }
 
-XAH = { # Apulian League; alternate-history union arms
+XAH = { # Apulia; alternate-history union arms
     pattern = "pattern_horizontal_split_01.dds"
     color1 = rgb { 127 189 91 }
     color2 = "white"
@@ -128,7 +128,7 @@ XAM = { # Liguria-Piedmont; alternate-history union arms
     }
 }
 
-XAN = { # Padan League; alternate-history union arms
+XAN = { # Padania; alternate-history union arms
     pattern = "pattern_horizontal_split_01.dds"
     color1 = rgb { 70 171 122 }
     color2 = "white"
@@ -154,17 +154,22 @@ XAQ = { # Adriatic League; alternate-history union arms
     }
 }
 
-XAR = { # Southern Italian League; alternate-history union arms
-    pattern = "pattern_solid.dds"
-    color1 = rgb { 70 171 167 }
-    color2 = "white"
-    color3 = "yellow"
-    colored_emblem = {
-        texture = "ce_castle.dds"
-        color1 = "yellow"
-        color2 = "black"
-        instance = { position = { 0.5 0.5 } scale = { 0.70 0.70 } }
-    }
+XAR = { # The Two Sicilies 19th c. Bourbon design
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+
+	textured_emblem = {
+		texture = "te_necklace_two_sicilies.dds"
+		instance = { scale = { 1.0 1.0 } position = { 0.38 0.50 } }
+	}	
+	textured_emblem = {
+		texture = "te_crown.dds"
+		instance = { scale = { 0.5 0.5 } position = { 0.38 0.22 } }
+	}	
+	textured_emblem = {
+		texture = "te_coa_two_sicilies.dds"
+		instance = { scale = { 0.67 0.67 } position = { 0.38 0.50 } }
+	}			
 }
 
 XAS = { # Central Italy; alternate-history union arms
@@ -206,7 +211,7 @@ XAV = { # Neckar League; alternate-history union arms
     }
 }
 
-XAW = { # Alsatian League; alternate-history union arms
+XAW = { # Alsace; alternate-history union arms
     pattern = "pattern_solid.dds"
     color1 = rgb { 117 91 189 }
     color2 = "white"
@@ -219,7 +224,7 @@ XAW = { # Alsatian League; alternate-history union arms
     }
 }
 
-XAX = { # Thuringian League; alternate-history union arms
+XAX = { # Thuringia; alternate-history union arms
     pattern = "pattern_vertical_split_01.dds"
     color1 = rgb { 139 91 189 }
     color2 = "white"
@@ -245,7 +250,7 @@ XAY = { # Brandenburg March; alternate-history union arms
     }
 }
 
-XAZ = { # Holstein League; alternate-history union arms
+XAZ = { # Holstein; alternate-history union arms
     pattern = "pattern_cross.dds"
     color1 = rgb { 183 91 189 }
     color2 = "white"
@@ -258,7 +263,7 @@ XAZ = { # Holstein League; alternate-history union arms
     }
 }
 
-XBA = { # Hessian League; alternate-history union arms
+XBA = { # Hesse; alternate-history union arms
     pattern = "pattern_solid.dds"
     color1 = rgb { 189 91 173 }
     color2 = "white"
@@ -271,7 +276,7 @@ XBA = { # Hessian League; alternate-history union arms
     }
 }
 
-XBB = { # Main League; alternate-history union arms
+XBB = { # Main Franconia; alternate-history union arms
     pattern = "pattern_vertical_split_01.dds"
     color1 = rgb { 189 91 151 }
     color2 = "white"
@@ -375,7 +380,7 @@ XBJ = { # Breton Union; alternate-history union arms
     }
 }
 
-XBL = { # Burgundian League; alternate-history union arms
+XBL = { # Burgundy; alternate-history union arms
     pattern = "pattern_vertical_split_01.dds"
     color1 = rgb { 112 91 189 }
     color2 = "white"
@@ -388,7 +393,7 @@ XBL = { # Burgundian League; alternate-history union arms
     }
 }
 
-XBM = { # Champenois League; alternate-history union arms
+XBM = { # Champagne; alternate-history union arms
     pattern = "pattern_horizontal_split_01.dds"
     color1 = rgb { 134 91 189 }
     color2 = "white"
@@ -427,7 +432,7 @@ XBO = { # Provencal Union; alternate-history union arms
     }
 }
 
-XBP = { # Gascon League; alternate-history union arms
+XBP = { # Gascony; alternate-history union arms
     pattern = "pattern_vertical_split_01.dds"
     color1 = rgb { 189 91 178 }
     color2 = "white"
@@ -453,7 +458,7 @@ XBQ = { # Armorican Union; alternate-history union arms
     }
 }
 
-XBR = { # Northern French League; alternate-history union arms
+XBR = { # Northern France; alternate-history union arms
     pattern = "pattern_cross.dds"
     color1 = rgb { 171 70 115 }
     color2 = "white"
@@ -505,7 +510,7 @@ XBU = { # Frankish Empire; alternate-history union arms
     }
 }
 
-XBV = { # Brabantine League; alternate-history union arms
+XBV = { # Brabant; alternate-history union arms
     pattern = "pattern_cross.dds"
     color1 = rgb { 189 91 106 }
     color2 = "white"
@@ -518,7 +523,7 @@ XBV = { # Brabantine League; alternate-history union arms
     }
 }
 
-XBW = { # Flemish League; alternate-history union arms
+XBW = { # Flanders; alternate-history union arms
     pattern = "pattern_solid.dds"
     color1 = rgb { 189 96 91 }
     color2 = "white"
@@ -531,7 +536,7 @@ XBW = { # Flemish League; alternate-history union arms
     }
 }
 
-XBX = { # Hollandic League; alternate-history union arms
+XBX = { # Holland; alternate-history union arms
     pattern = "pattern_vertical_split_01.dds"
     color1 = rgb { 189 118 91 }
     color2 = "white"
@@ -583,7 +588,7 @@ XCA = { # Burgundian Empire; alternate-history union arms
     }
 }
 
-XCB = { # Asturian League; alternate-history union arms
+XCB = { # Asturias; alternate-history union arms
     pattern = "pattern_vertical_split_01.dds"
     color1 = rgb { 101 91 189 }
     color2 = "white"
@@ -596,7 +601,7 @@ XCB = { # Asturian League; alternate-history union arms
     }
 }
 
-XCC = { # Barcelona League; alternate-history union arms
+XCC = { # Barcelona; alternate-history union arms
     pattern = "pattern_horizontal_split_01.dds"
     color1 = rgb { 123 91 189 }
     color2 = "white"
@@ -622,7 +627,7 @@ XCD = { # Beiran Union; alternate-history union arms
     }
 }
 
-XCE = { # Algarvian League; alternate-history union arms
+XCE = { # Algarve; alternate-history union arms
     pattern = "pattern_solid.dds"
     color1 = rgb { 167 91 189 }
     color2 = "white"
@@ -674,7 +679,7 @@ XCK = { # Lusitanian Union; alternate-history union arms
     }
 }
 
-XCL = { # Mercian League; alternate-history union arms
+XCL = { # Mercia; alternate-history union arms
     pattern = "pattern_solid.dds"
     color1 = rgb { 126 189 91 }
     color2 = "white"
@@ -752,7 +757,7 @@ XCR = { # Tyrolean Union; alternate-history union arms
     }
 }
 
-XCS = { # Moravian League; alternate-history union arms
+XCS = { # Moravia; alternate-history union arms
     pattern = "pattern_horizontal_split_01.dds"
     color1 = rgb { 189 91 146 }
     color2 = "white"
@@ -765,7 +770,7 @@ XCS = { # Moravian League; alternate-history union arms
     }
 }
 
-XCU = { # Transdanubian League; alternate-history union arms
+XCU = { # Transdanubia; alternate-history union arms
     pattern = "pattern_cross.dds"
     color1 = rgb { 189 91 124 }
     color2 = "white"
@@ -856,7 +861,7 @@ XDB = { # Pannonian Union; alternate-history union arms
     }
 }
 
-XDC = { # Greater Polish League; alternate-history union arms
+XDC = { # Greater Poland; alternate-history union arms
     pattern = "pattern_horizontal_split_01.dds"
     color1 = rgb { 91 189 166 }
     color2 = "white"
@@ -869,7 +874,7 @@ XDC = { # Greater Polish League; alternate-history union arms
     }
 }
 
-XDD = { # Lesser Polish League; alternate-history union arms
+XDD = { # Lesser Poland; alternate-history union arms
     pattern = "pattern_cross.dds"
     color1 = rgb { 91 189 188 }
     color2 = "white"
@@ -882,7 +887,7 @@ XDD = { # Lesser Polish League; alternate-history union arms
     }
 }
 
-XDE = { # Prussian League; alternate-history union arms
+XDE = { # Prussian Confederation; alternate-history union arms
     pattern = "pattern_solid.dds"
     color1 = rgb { 91 168 189 }
     color2 = "white"
@@ -895,7 +900,7 @@ XDE = { # Prussian League; alternate-history union arms
     }
 }
 
-XDF = { # Livonian League; alternate-history union arms
+XDF = { # Livonian Confederation; alternate-history union arms
     pattern = "pattern_vertical_split_01.dds"
     color1 = rgb { 91 146 189 }
     color2 = "white"
@@ -960,7 +965,7 @@ XDK = { # Baltic-Ruthenian Empire; alternate-history union arms
     }
 }
 
-XDL = { # Vladimir-Suzdal League; alternate-history union arms
+XDL = { # Vladimir-Suzdal; alternate-history union arms
     pattern = "pattern_horizontal_split_01.dds"
     color1 = rgb { 144 91 189 }
     color2 = "white"
@@ -973,7 +978,7 @@ XDL = { # Vladimir-Suzdal League; alternate-history union arms
     }
 }
 
-XDO = { # Upper Volga League; alternate-history union arms
+XDO = { # Upper Volga; alternate-history union arms
     pattern = "pattern_cross.dds"
     color1 = rgb { 166 91 189 }
     color2 = "white"
@@ -986,7 +991,7 @@ XDO = { # Upper Volga League; alternate-history union arms
     }
 }
 
-XDP = { # Oka League; alternate-history union arms
+XDP = { # Oka; alternate-history union arms
     pattern = "pattern_solid.dds"
     color1 = rgb { 188 91 189 }
     color2 = "white"
@@ -999,7 +1004,7 @@ XDP = { # Oka League; alternate-history union arms
     }
 }
 
-XDQ = { # Novgorod League; alternate-history union arms
+XDQ = { # Novgorod; alternate-history union arms
     pattern = "pattern_vertical_split_01.dds"
     color1 = rgb { 189 91 168 }
     color2 = "white"
@@ -1012,7 +1017,7 @@ XDQ = { # Novgorod League; alternate-history union arms
     }
 }
 
-XDR = { # Pomor League; alternate-history union arms
+XDR = { # Pomorye; alternate-history union arms
     pattern = "pattern_horizontal_split_01.dds"
     color1 = rgb { 189 91 146 }
     color2 = "white"
@@ -1103,7 +1108,7 @@ XDX = { # Southern Rus; alternate-history union arms
     }
 }
 
-XDY = { # Volhynian League; alternate-history union arms
+XDY = { # Volhynia; alternate-history union arms
     pattern = "pattern_vertical_split_01.dds"
     color1 = rgb { 189 188 91 }
     color2 = "white"
@@ -1116,7 +1121,7 @@ XDY = { # Volhynian League; alternate-history union arms
     }
 }
 
-XDZ = { # Podolian League; alternate-history union arms
+XDZ = { # Podolia; alternate-history union arms
     pattern = "pattern_horizontal_split_01.dds"
     color1 = rgb { 168 189 91 }
     color2 = "white"
@@ -1129,7 +1134,7 @@ XDZ = { # Podolian League; alternate-history union arms
     }
 }
 
-XEA = { # Severian League; alternate-history union arms
+XEA = { # Severia; alternate-history union arms
     pattern = "pattern_cross.dds"
     color1 = rgb { 146 189 91 }
     color2 = "white"
@@ -1181,7 +1186,7 @@ XED = { # Ruthenian Empire; alternate-history union arms
     }
 }
 
-XEE = { # Bosnian League; alternate-history union arms
+XEE = { # Bosnia; alternate-history union arms
     pattern = "pattern_cross.dds"
     color1 = rgb { 189 91 104 }
     color2 = "white"
@@ -1194,7 +1199,7 @@ XEE = { # Bosnian League; alternate-history union arms
     }
 }
 
-XEF = { # Slavonian League; alternate-history union arms
+XEF = { # Slavonia; alternate-history union arms
     pattern = "pattern_solid.dds"
     color1 = rgb { 189 99 91 }
     color2 = "white"
@@ -1207,7 +1212,7 @@ XEF = { # Slavonian League; alternate-history union arms
     }
 }
 
-XEG = { # Macedonian League; alternate-history union arms
+XEG = { # Macedonia; alternate-history union arms
     pattern = "pattern_vertical_split_01.dds"
     color1 = rgb { 189 121 91 }
     color2 = "white"
@@ -1220,7 +1225,7 @@ XEG = { # Macedonian League; alternate-history union arms
     }
 }
 
-XEI = { # Morean League; alternate-history union arms
+XEI = { # Morea; alternate-history union arms
     pattern = "pattern_horizontal_split_01.dds"
     color1 = rgb { 189 142 91 }
     color2 = "white"
@@ -1350,7 +1355,7 @@ XER = { # Carpathian Empire; alternate-history union arms
     }
 }
 
-XES = { # Rif League; alternate-history union arms
+XES = { # Rif; alternate-history union arms
     pattern = "pattern_solid.dds"
     color1 = rgb { 188 189 91 }
     color2 = "white"
@@ -1376,7 +1381,7 @@ XET = { # Sous Union; alternate-history union arms
     }
 }
 
-XEU = { # Tlemcen League; alternate-history union arms
+XEU = { # Tlemcen; alternate-history union arms
     pattern = "pattern_horizontal_split_01.dds"
     color1 = rgb { 144 189 91 }
     color2 = "white"
@@ -1389,7 +1394,7 @@ XEU = { # Tlemcen League; alternate-history union arms
     }
 }
 
-XEV = { # Kabyle League; alternate-history union arms
+XEV = { # Kabylia; alternate-history union arms
     pattern = "pattern_cross.dds"
     color1 = rgb { 123 189 91 }
     color2 = "white"
@@ -1402,7 +1407,7 @@ XEV = { # Kabyle League; alternate-history union arms
     }
 }
 
-XEW = { # Tunisian Sahel League; alternate-history union arms
+XEW = { # Tunisian Sahel; alternate-history union arms
     pattern = "pattern_solid.dds"
     color1 = rgb { 101 189 91 }
     color2 = "white"
@@ -1415,7 +1420,7 @@ XEW = { # Tunisian Sahel League; alternate-history union arms
     }
 }
 
-XEX = { # Tripolitanian League; alternate-history union arms
+XEX = { # Tripolitania; alternate-history union arms
     pattern = "pattern_vertical_split_01.dds"
     color1 = rgb { 91 189 102 }
     color2 = "white"
@@ -1428,7 +1433,7 @@ XEX = { # Tripolitanian League; alternate-history union arms
     }
 }
 
-XEY = { # Cyrenaican League; alternate-history union arms
+XEY = { # Cyrenaica; alternate-history union arms
     pattern = "pattern_horizontal_split_01.dds"
     color1 = rgb { 91 189 124 }
     color2 = "white"
@@ -1441,7 +1446,7 @@ XEY = { # Cyrenaican League; alternate-history union arms
     }
 }
 
-XEZ = { # Delta League; alternate-history union arms
+XEZ = { # Nile Delta; alternate-history union arms
     pattern = "pattern_cross.dds"
     color1 = rgb { 91 189 146 }
     color2 = "white"
@@ -1493,7 +1498,7 @@ XFD = { # Central Maghreb Union; alternate-history union arms
     }
 }
 
-XFE = { # Ifriqiyan League; alternate-history union arms
+XFE = { # Libya; alternate-history union arms
     pattern = "pattern_cross.dds"
     color1 = rgb { 70 125 171 }
     color2 = "white"
@@ -1584,7 +1589,7 @@ XFK = { # North African Empire; alternate-history union arms
     }
 }
 
-XFL = { # Bithynian League; alternate-history union arms
+XFL = { # Bithynia; alternate-history union arms
     pattern = "pattern_horizontal_split_01.dds"
     color1 = rgb { 91 151 189 }
     color2 = "white"
@@ -1597,7 +1602,7 @@ XFL = { # Bithynian League; alternate-history union arms
     }
 }
 
-XFM = { # Cappadocian League; alternate-history union arms
+XFM = { # Cappadocia; alternate-history union arms
     pattern = "pattern_cross.dds"
     color1 = rgb { 91 129 189 }
     color2 = "white"
@@ -1610,7 +1615,7 @@ XFM = { # Cappadocian League; alternate-history union arms
     }
 }
 
-XFN = { # Cilician League; alternate-history union arms
+XFN = { # Cilicia; alternate-history union arms
     pattern = "pattern_solid.dds"
     color1 = rgb { 91 107 189 }
     color2 = "white"
@@ -1623,7 +1628,7 @@ XFN = { # Cilician League; alternate-history union arms
     }
 }
 
-XFO = { # Pontic League; alternate-history union arms
+XFO = { # Pontus; alternate-history union arms
     pattern = "pattern_vertical_split_01.dds"
     color1 = rgb { 95 91 189 }
     color2 = "white"
@@ -1701,7 +1706,7 @@ XFT = { # Anatolian Empire; alternate-history union arms
     }
 }
 
-XFU = { # Damascene League; alternate-history union arms
+XFU = { # Damascus; alternate-history union arms
     pattern = "pattern_cross.dds"
     color1 = rgb { 94 189 91 }
     color2 = "white"
@@ -1714,7 +1719,7 @@ XFU = { # Damascene League; alternate-history union arms
     }
 }
 
-XFV = { # Aleppine League; alternate-history union arms
+XFV = { # Aleppo; alternate-history union arms
     pattern = "pattern_solid.dds"
     color1 = rgb { 91 189 109 }
     color2 = "white"
@@ -1727,7 +1732,7 @@ XFV = { # Aleppine League; alternate-history union arms
     }
 }
 
-XFW = { # Lebanese League; alternate-history union arms
+XFW = { # Lebanon; alternate-history union arms
     pattern = "pattern_vertical_split_01.dds"
     color1 = rgb { 91 189 130 }
     color2 = "white"
@@ -1740,7 +1745,7 @@ XFW = { # Lebanese League; alternate-history union arms
     }
 }
 
-XFX = { # Palestinian League; alternate-history union arms
+XFX = { # Palestine; alternate-history union arms
     pattern = "pattern_horizontal_split_01.dds"
     color1 = rgb { 91 189 152 }
     color2 = "white"
@@ -1753,7 +1758,7 @@ XFX = { # Palestinian League; alternate-history union arms
     }
 }
 
-XFY = { # Baghdadi League; alternate-history union arms
+XFY = { # Baghdad; alternate-history union arms
     pattern = "pattern_cross.dds"
     color1 = rgb { 91 189 174 }
     color2 = "white"
@@ -1766,7 +1771,7 @@ XFY = { # Baghdadi League; alternate-history union arms
     }
 }
 
-XFZ = { # Basran League; alternate-history union arms
+XFZ = { # Basra; alternate-history union arms
     pattern = "pattern_solid.dds"
     color1 = rgb { 91 182 189 }
     color2 = "white"
@@ -1779,7 +1784,7 @@ XFZ = { # Basran League; alternate-history union arms
     }
 }
 
-XGA = { # Mosul League; alternate-history union arms
+XGA = { # Mosul; alternate-history union arms
     pattern = "pattern_vertical_split_01.dds"
     color1 = rgb { 91 160 189 }
     color2 = "white"
@@ -1844,7 +1849,7 @@ XGE = { # Mashriqi Empire; alternate-history union arms
     }
 }
 
-XGF = { # Hejazi League; alternate-history union arms
+XGF = { # Hejaz; alternate-history union arms
     pattern = "pattern_horizontal_split_01.dds"
     color1 = rgb { 91 157 189 }
     color2 = "white"
@@ -1857,7 +1862,7 @@ XGF = { # Hejazi League; alternate-history union arms
     }
 }
 
-XGG = { # Najdi League; alternate-history union arms
+XGG = { # Najd; alternate-history union arms
     pattern = "pattern_cross.dds"
     color1 = rgb { 91 135 189 }
     color2 = "white"
@@ -1870,7 +1875,7 @@ XGG = { # Najdi League; alternate-history union arms
     }
 }
 
-XGH = { # Omani League; alternate-history union arms
+XGH = { # Oman; alternate-history union arms
     pattern = "pattern_solid.dds"
     color1 = rgb { 91 113 189 }
     color2 = "white"
@@ -1883,7 +1888,7 @@ XGH = { # Omani League; alternate-history union arms
     }
 }
 
-XGI = { # Yemeni League; alternate-history union arms
+XGI = { # Yemen; alternate-history union arms
     pattern = "pattern_vertical_split_01.dds"
     color1 = rgb { 91 92 189 }
     color2 = "white"
@@ -1896,7 +1901,7 @@ XGI = { # Yemeni League; alternate-history union arms
     }
 }
 
-XGJ = { # Hadrami League; alternate-history union arms
+XGJ = { # Hadramawt; alternate-history union arms
     pattern = "pattern_horizontal_split_01.dds"
     color1 = rgb { 111 91 189 }
     color2 = "white"
@@ -1961,7 +1966,7 @@ XGN = { # Arabian Empire; alternate-history union arms
     }
 }
 
-XGO = { # Fars League; alternate-history union arms
+XGO = { # Fars; alternate-history union arms
     pattern = "pattern_cross.dds"
     color1 = rgb { 141 189 91 }
     color2 = "white"
@@ -1974,7 +1979,7 @@ XGO = { # Fars League; alternate-history union arms
     }
 }
 
-XGP = { # Azerbaijani League; alternate-history union arms
+XGP = { # Azerbaijan; alternate-history union arms
     pattern = "pattern_solid.dds"
     color1 = rgb { 120 189 91 }
     color2 = "white"
@@ -1987,7 +1992,7 @@ XGP = { # Azerbaijani League; alternate-history union arms
     }
 }
 
-XGQ = { # Caspian League; alternate-history union arms
+XGQ = { # Mazandaran; alternate-history union arms
     pattern = "pattern_vertical_split_01.dds"
     color1 = rgb { 98 189 91 }
     color2 = "white"
@@ -2000,7 +2005,7 @@ XGQ = { # Caspian League; alternate-history union arms
     }
 }
 
-XGR = { # Kerman League; alternate-history union arms
+XGR = { # Kerman; alternate-history union arms
     pattern = "pattern_horizontal_split_01.dds"
     color1 = rgb { 91 189 105 }
     color2 = "white"
@@ -2013,7 +2018,7 @@ XGR = { # Kerman League; alternate-history union arms
     }
 }
 
-XGS = { # Khurasani League; alternate-history union arms
+XGS = { # Khurasan; alternate-history union arms
     pattern = "pattern_cross.dds"
     color1 = rgb { 91 189 127 }
     color2 = "white"
@@ -2026,7 +2031,7 @@ XGS = { # Khurasani League; alternate-history union arms
     }
 }
 
-XGT = { # Khuzestani League; alternate-history union arms
+XGT = { # Khuzestan; alternate-history union arms
     pattern = "pattern_solid.dds"
     color1 = rgb { 91 189 149 }
     color2 = "white"
@@ -2039,7 +2044,7 @@ XGT = { # Khuzestani League; alternate-history union arms
     }
 }
 
-XGU = { # Kurdish League; alternate-history union arms
+XGU = { # Kurdistan; alternate-history union arms
     pattern = "pattern_vertical_split_01.dds"
     color1 = rgb { 91 189 170 }
     color2 = "white"
@@ -2143,7 +2148,7 @@ XHC = { # Eastern Persian Crown; alternate-history union arms
     }
 }
 
-XHD = { # Kartlian League; alternate-history union arms
+XHD = { # Kartli; alternate-history union arms
     pattern = "pattern_vertical_split_01.dds"
     color1 = rgb { 184 189 91 }
     color2 = "white"
@@ -2156,7 +2161,7 @@ XHD = { # Kartlian League; alternate-history union arms
     }
 }
 
-XHE = { # Western Georgian League; alternate-history union arms
+XHE = { # Western Georgia; alternate-history union arms
     pattern = "pattern_horizontal_split_01.dds"
     color1 = rgb { 162 189 91 }
     color2 = "white"
@@ -2169,7 +2174,7 @@ XHE = { # Western Georgian League; alternate-history union arms
     }
 }
 
-XHF = { # Armenian Highland League; alternate-history union arms
+XHF = { # Armenian Highlands; alternate-history union arms
     pattern = "pattern_cross.dds"
     color1 = rgb { 140 189 91 }
     color2 = "white"
@@ -2182,7 +2187,7 @@ XHF = { # Armenian Highland League; alternate-history union arms
     }
 }
 
-XHG = { # Shirvani League; alternate-history union arms
+XHG = { # Shirvan; alternate-history union arms
     pattern = "pattern_solid.dds"
     color1 = rgb { 118 189 91 }
     color2 = "white"
@@ -2195,7 +2200,7 @@ XHG = { # Shirvani League; alternate-history union arms
     }
 }
 
-XHH = { # Caucasian League; alternate-history union arms
+XHH = { # Transcaucasia; alternate-history union arms
     pattern = "pattern_vertical_split_01.dds"
     color1 = rgb { 76 171 70 }
     color2 = "white"

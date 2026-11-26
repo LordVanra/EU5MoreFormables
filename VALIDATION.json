@@ -3,16 +3,18 @@
   "script_fixture_assertions": 2116,
   "progression_routes": 31,
   "structural_and_reference_checks": "passed",
-  "note": "Script fixtures validate emitted predicates. Runtime save loading and formables-list visibility were separately confirmed by the player.",
+  "engine_tested": false,
+  "note": "Fixture checks interpret emitted mod predicates; they do not substitute for engine loading or gameplay tests.",
   "namespaced_localization": "passed",
   "map_reference_validation": "Effective map from enabled playset, including RNW overrides",
   "tier_3_4_descriptions": 44,
-  "description_only_change_to_gameplay_data": true,
-  "runtime_verification": {
-    "source": "player confirmation",
-    "configuration": "EU5 1.4.5 with RNW playset",
-    "save_loading": "passed after full restart",
-    "formables_list": "passed after full restart",
-    "all_173_formation_actions": "not exhaustively tested"
-  }
+  "renamed_formables": 78,
+  "remaining_league_names": 6,
+  "complete_names_without_extra_rank_prefix": 82,
+  "south_italy_two_sicilies_flag": "exact design match",
+  "installed": false,
+  "staged": true,
+  "stable_tags_and_formation_rules": "unchanged from installed 1.0.2",
+  "current_live_installation": "1.0.2; update staged at player request",
+  "naming_and_flag_runtime_verification": "pending next restart with 1.0.3"
 }
