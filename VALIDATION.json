@@ -4,5 +4,9 @@
   "progression_routes": 31,
   "structural_and_reference_checks": "passed",
   "engine_tested": false,
-  "note": "Fixture checks interpret emitted mod predicates; they do not substitute for engine loading or gameplay tests."
+  "note": "Fixture checks interpret emitted mod predicates; they do not substitute for engine loading or gameplay tests.",
+  "namespaced_localization": "passed",
+  "map_reference_validation": "Effective map from enabled playset, including RNW overrides",
+  "tier_3_4_descriptions": 44,
+  "description_only_change_to_gameplay_data": true
 }

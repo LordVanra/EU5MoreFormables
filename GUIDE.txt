@@ -1,4 +1,4 @@
-More Formables 1.0.0
+More Formables 1.0.2
 173 added formables; tiers 1-4.
 
 Example routes (vanilla entries are marked *):

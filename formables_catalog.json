@@ -16,6 +16,7 @@
     "adj": "Ligurian",
     "tag": "XAA",
     "key": "efp_xaa_f",
+    "description": "Unite the lands of Ligurian League under one banner.",
     "required_location_count": 17
   },
   {
@@ -35,6 +36,7 @@
     "adj": "Lombard",
     "tag": "XAB",
     "key": "efp_xab_f",
+    "description": "Unite the lands of Lombard League under one banner.",
     "required_location_count": 41
   },
   {
@@ -54,6 +56,7 @@
     "adj": "Piedmontese",
     "tag": "XAD",
     "key": "efp_xad_f",
+    "description": "Unite the lands of Piedmontese League under one banner.",
     "required_location_count": 34
   },
   {
@@ -79,6 +82,7 @@
     "adj": "Emilian",
     "tag": "XAE",
     "key": "efp_xae_f",
+    "description": "Unite the lands of Emilian League under one banner.",
     "required_location_count": 23
   },
   {
@@ -99,6 +103,7 @@
     "adj": "Romagnol",
     "tag": "XAF",
     "key": "efp_xaf_f",
+    "description": "Unite the lands of Romagnol League under one banner.",
     "required_location_count": 10
   },
   {
@@ -118,6 +123,7 @@
     "adj": "Marcher",
     "tag": "XAG",
     "key": "efp_xag_f",
+    "description": "Unite the lands of Marcher League under one banner.",
     "required_location_count": 16
   },
   {
@@ -137,6 +143,7 @@
     "adj": "Apulian",
     "tag": "XAH",
     "key": "efp_xah_f",
+    "description": "Unite the lands of Apulian League under one banner.",
     "required_location_count": 18
   },
   {
@@ -158,6 +165,7 @@
     "adj": "Tuscan-Emilian",
     "tag": "XAI",
     "key": "efp_xai_f",
+    "description": "Unite the lands of Tuscany-Emilia under one banner.",
     "required_location_count": 58
   },
   {
@@ -179,6 +187,7 @@
     "adj": "Etrurian",
     "tag": "XAK",
     "key": "efp_xak_f",
+    "description": "Unite the lands of Etrurian Union under one banner.",
     "required_location_count": 40
   },
   {
@@ -200,6 +209,7 @@
     "adj": "Ligurian-Piedmontese",
     "tag": "XAM",
     "key": "efp_xam_f",
+    "description": "Unite the lands of Liguria-Piedmont under one banner.",
     "required_location_count": 51
   },
   {
@@ -221,6 +231,7 @@
     "adj": "Padan",
     "tag": "XAN",
     "key": "efp_xan_f",
+    "description": "Unite the lands of Padan League under one banner.",
     "required_location_count": 74
   },
   {
@@ -242,6 +253,7 @@
     "adj": "Adriatic",
     "tag": "XAQ",
     "key": "efp_xaq_f",
+    "description": "Unite the lands of Adriatic League under one banner.",
     "required_location_count": 46
   },
   {
@@ -265,6 +277,7 @@
     "adj": "South Italian",
     "tag": "XAR",
     "key": "efp_xar_f",
+    "description": "Unite the lands of Southern Italian League under one banner.",
     "required_location_count": 75
   },
   {
@@ -290,6 +303,7 @@
     "adj": "Central Italian",
     "tag": "XAS",
     "key": "efp_xas_f",
+    "description": "Between the cities of Tuscany, the plains of Emilia, and the ancient seat of Rome, wealth and ambition have long been divided among rival powers. Their quarrels have invited the intervention of rulers from beyond the Alps. By gathering these lands beneath our banner, we can make the heart of [ShowRegionName('italy_region')] the master of its own destiny.",
     "required_location_count": 110
   },
   {
@@ -315,6 +329,7 @@
     "adj": "Upper Italian",
     "tag": "XAT",
     "key": "efp_xat_f",
+    "description": "The cities of the Po Valley command rich fields, busy workshops, and the roads that join Italy to the lands beyond the Alps. Yet their rivalries have prevented any lasting unity. With the great cities of the north brought together, we can turn their competing ambitions toward a common purpose and claim our place among the powers of Europe.",
     "required_location_count": 155
   },
   {
@@ -335,6 +350,7 @@
     "adj": "Neckar",
     "tag": "XAV",
     "key": "efp_xav_f",
+    "description": "Unite the lands of Neckar League under one banner.",
     "required_location_count": 10
   },
   {
@@ -354,6 +370,7 @@
     "adj": "Alsatian",
     "tag": "XAW",
     "key": "efp_xaw_f",
+    "description": "Unite the lands of Alsatian League under one banner.",
     "required_location_count": 11
   },
   {
@@ -375,6 +392,7 @@
     "adj": "Thuringian",
     "tag": "XAX",
     "key": "efp_xax_f",
+    "description": "Unite the lands of Thuringian League under one banner.",
     "required_location_count": 22
   },
   {
@@ -394,6 +412,7 @@
     "adj": "Brandenburgian",
     "tag": "XAY",
     "key": "efp_xay_f",
+    "description": "Unite the lands of Brandenburg March under one banner.",
     "required_location_count": 41
   },
   {
@@ -413,6 +432,7 @@
     "adj": "Holstein",
     "tag": "XAZ",
     "key": "efp_xaz_f",
+    "description": "Unite the lands of Holstein League under one banner.",
     "required_location_count": 13
   },
   {
@@ -432,6 +452,7 @@
     "adj": "Hessian",
     "tag": "XBA",
     "key": "efp_xba_f",
+    "description": "Unite the lands of Hessian League under one banner.",
     "required_location_count": 35
   },
   {
@@ -454,6 +475,7 @@
     "adj": "Main-Franconian",
     "tag": "XBB",
     "key": "efp_xbb_f",
+    "description": "Unite the lands of Main League under one banner.",
     "required_location_count": 21
   },
   {
@@ -475,6 +497,7 @@
     "adj": "Elbian",
     "tag": "XBD",
     "key": "efp_xbd_f",
+    "description": "Unite the lands of Elbe Union under one banner.",
     "required_location_count": 90
   },
   {
@@ -497,6 +520,7 @@
     "adj": "Hanseatic",
     "tag": "XBE",
     "key": "efp_xbe_f",
+    "description": "Unite the lands of Hanseatic Federation under one banner.",
     "required_location_count": 82
   },
   {
@@ -524,6 +548,7 @@
     "adj": "North German",
     "tag": "XBF",
     "key": "efp_xbf_f",
+    "description": "From the ports of the northern seas to the towns along the Elbe, trade binds together lands that princes and city councils have kept apart. Neither the merchant nor the ruler can prosper while every frontier brings another quarrel. A federation of the northern German states would give their wealth a common defense and their people a common voice.",
     "required_location_count": 252
   },
   {
@@ -549,6 +574,7 @@
     "adj": "South German",
     "tag": "XBG",
     "key": "efp_xbg_f",
+    "description": "The princes, bishops, and cities of southern Germany have guarded their liberties for generations. Those liberties have also left them divided when greater powers threaten their borders. If we can reconcile their ancient privileges with the needs of a common government, the south may stand together as a power worthy of its wealth and traditions.",
     "required_location_count": 159
   },
   {
@@ -574,6 +600,7 @@
     "adj": "Rhenish",
     "tag": "XBH",
     "key": "efp_xbh_f",
+    "description": "The Rhine carries the wealth of countless towns, but its banks are divided by tolls, rival claims, and the ambitions of neighboring rulers. Our prosperity should no longer depend upon the goodwill of so many competing masters. Let the lands of the river unite, and let the strength of their common government secure the freedom of their commerce.",
     "required_location_count": 161
   },
   {
@@ -594,6 +621,7 @@
     "adj": "Norman",
     "tag": "XBI",
     "key": "efp_xbi_f",
+    "description": "Unite the lands of Norman Union under one banner.",
     "required_location_count": 28
   },
   {
@@ -614,6 +642,7 @@
     "adj": "Breton",
     "tag": "XBJ",
     "key": "efp_xbj_f",
+    "description": "Unite the lands of Breton Union under one banner.",
     "required_location_count": 27
   },
   {
@@ -634,6 +663,7 @@
     "adj": "Burgundian",
     "tag": "XBL",
     "key": "efp_xbl_f",
+    "description": "Unite the lands of Burgundian League under one banner.",
     "required_location_count": 22
   },
   {
@@ -654,6 +684,7 @@
     "adj": "Champenois",
     "tag": "XBM",
     "key": "efp_xbm_f",
+    "description": "Unite the lands of Champenois League under one banner.",
     "required_location_count": 32
   },
   {
@@ -674,6 +705,7 @@
     "adj": "Auvergnat",
     "tag": "XBN",
     "key": "efp_xbn_f",
+    "description": "Unite the lands of Auvergnat Union under one banner.",
     "required_location_count": 22
   },
   {
@@ -694,6 +726,7 @@
     "adj": "Provencal",
     "tag": "XBO",
     "key": "efp_xbo_f",
+    "description": "Unite the lands of Provencal Union under one banner.",
     "required_location_count": 23
   },
   {
@@ -714,6 +747,7 @@
     "adj": "Gascon",
     "tag": "XBP",
     "key": "efp_xbp_f",
+    "description": "Unite the lands of Gascon League under one banner.",
     "required_location_count": 26
   },
   {
@@ -738,6 +772,7 @@
     "adj": "Armorican",
     "tag": "XBQ",
     "key": "efp_xbq_f",
+    "description": "Unite the lands of Armorican Union under one banner.",
     "required_location_count": 73
   },
   {
@@ -764,6 +799,7 @@
     "adj": "North French",
     "tag": "XBR",
     "key": "efp_xbr_f",
+    "description": "Unite the lands of Northern French League under one banner.",
     "required_location_count": 129
   },
   {
@@ -788,6 +824,7 @@
     "adj": "Aquitanian",
     "tag": "XBS",
     "key": "efp_xbs_f",
+    "description": "Unite the lands of Aquitanian Crown under one banner.",
     "required_location_count": 103
   },
   {
@@ -813,6 +850,7 @@
     "adj": "Burgundian",
     "tag": "XBT",
     "key": "efp_xbt_f",
+    "description": "Unite the lands of Burgundian Union under one banner.",
     "required_location_count": 95
   },
   {
@@ -861,6 +899,7 @@
     "adj": "Frankish",
     "tag": "XBU",
     "key": "efp_xbu_f",
+    "description": "The memory of the Frankish emperors has outlived the realm they governed. Across its former lands, rulers still appeal to that inheritance while pursuing their own ambitions. We now possess the strength to give substance to those claims. By joining the western kingdoms and the lands of the Rhine, we shall establish an empire worthy of their common legacy.",
     "required_location_count": 649
   },
   {
@@ -882,6 +921,7 @@
     "adj": "Brabantine",
     "tag": "XBV",
     "key": "efp_xbv_f",
+    "description": "Unite the lands of Brabantine League under one banner.",
     "required_location_count": 19
   },
   {
@@ -903,6 +943,7 @@
     "adj": "Flemish",
     "tag": "XBW",
     "key": "efp_xbw_f",
+    "description": "Unite the lands of Flemish League under one banner.",
     "required_location_count": 15
   },
   {
@@ -924,6 +965,7 @@
     "adj": "Hollandic",
     "tag": "XBX",
     "key": "efp_xbx_f",
+    "description": "Unite the lands of Hollandic League under one banner.",
     "required_location_count": 19
   },
   {
@@ -945,6 +987,7 @@
     "adj": "Frisian",
     "tag": "XBY",
     "key": "efp_xby_f",
+    "description": "Unite the lands of Frisian Union under one banner.",
     "required_location_count": 19
   },
   {
@@ -972,6 +1015,7 @@
     "adj": "Netherlandish",
     "tag": "XBZ",
     "key": "efp_xbz_f",
+    "description": "The cities and provinces of the Low Countries have grown wealthy through enterprise, craftsmanship, and the exchange of goods. Their prosperity has too often made them prizes in the struggles of foreign dynasties. With north and south united under our government, these lands can command the resources to defend their liberties and pursue their own ambitions upon the seas.",
     "required_location_count": 95
   },
   {
@@ -1007,6 +1051,7 @@
     "adj": "Burgundian",
     "tag": "XCA",
     "key": "efp_xca_f",
+    "description": "Between the kingdoms of France and Germany lie prosperous cities and territories whose loyalties have long been divided. The Burgundian inheritance offers a banner beneath which these scattered lands might be gathered. With the Low Countries, Burgundy, and the approaches to the Rhine firmly joined, we can transform a collection of rival possessions into an enduring imperial power.",
     "required_location_count": 238
   },
   {
@@ -1027,6 +1072,7 @@
     "adj": "Asturian",
     "tag": "XCB",
     "key": "efp_xcb_f",
+    "description": "Unite the lands of Asturian League under one banner.",
     "required_location_count": 9
   },
   {
@@ -1048,6 +1094,7 @@
     "adj": "Barcelonan",
     "tag": "XCC",
     "key": "efp_xcc_f",
+    "description": "Unite the lands of Barcelona League under one banner.",
     "required_location_count": 14
   },
   {
@@ -1069,6 +1116,7 @@
     "adj": "Beiran",
     "tag": "XCD",
     "key": "efp_xcd_f",
+    "description": "Unite the lands of Beiran Union under one banner.",
     "required_location_count": 20
   },
   {
@@ -1089,6 +1137,7 @@
     "adj": "Algarvian",
     "tag": "XCE",
     "key": "efp_xce_f",
+    "description": "Unite the lands of Algarvian League under one banner.",
     "required_location_count": 13
   },
   {
@@ -1114,6 +1163,7 @@
     "adj": "Castilian-Leonese",
     "tag": "XCF",
     "key": "efp_xcf_f",
+    "description": "The castles of Castile and the ancient cities of Leon belong to a shared inheritance, though rival claims have repeatedly divided them. Their union would command the broad heartland of Iberia and bring its strength to bear under a single government. The time has come to settle these old disputes and make our united realm the foremost power of the peninsula.",
     "required_location_count": 202
   },
   {
@@ -1140,6 +1190,7 @@
     "adj": "Aragonese",
     "tag": "XCJ",
     "key": "efp_xcj_f",
+    "description": "The lands of Aragon look beyond the mountains toward the cities, islands, and trading routes of the Mediterranean. Their differing laws and traditions need not prevent them from sharing a common destiny. With the mainland and the great islands secured, we can gather these possessions into a lasting union and carry their influence across the western sea.",
     "required_location_count": 139
   },
   {
@@ -1164,6 +1215,7 @@
     "adj": "Lusitanian",
     "tag": "XCK",
     "key": "efp_xck_f",
+    "description": "Along the Atlantic shores of Iberia, the peoples of Portugal, Galicia, and Leon share roads, rivers, and centuries of exchange. Their divisions have allowed other powers to decide the fate of the western peninsula. By bringing these lands together, we can unite the strength of their inland cities with the enterprise of their ports and turn confidently toward the ocean.",
     "required_location_count": 133
   },
   {
@@ -1186,6 +1238,7 @@
     "adj": "Mercian",
     "tag": "XCL",
     "key": "efp_xcl_f",
+    "description": "Unite the lands of Mercian League under one banner.",
     "required_location_count": 33
   },
   {
@@ -1210,6 +1263,7 @@
     "adj": "West Saxon",
     "tag": "XCM",
     "key": "efp_xcm_f",
+    "description": "Unite the lands of West Saxon Union under one banner.",
     "required_location_count": 34
   },
   {
@@ -1233,6 +1287,7 @@
     "adj": "Gwynedd",
     "tag": "XCN",
     "key": "efp_xcn_f",
+    "description": "Unite the lands of Gwynedd Union under one banner.",
     "required_location_count": 12
   },
   {
@@ -1255,6 +1310,7 @@
     "adj": "Leinster",
     "tag": "XCO",
     "key": "efp_xco_f",
+    "description": "Unite the lands of Leinster Union under one banner.",
     "required_location_count": 24
   },
   {
@@ -1291,6 +1347,7 @@
     "adj": "Insular",
     "tag": "XCQ",
     "key": "efp_xcq_f",
+    "description": "The narrow seas between our islands have carried armies as readily as merchants, and neighboring peoples have spent generations contesting one another's claims. We now have the means to bring their rival governments into a lasting union. With the islands united, the seas that once divided us will become the roads by which our influence reaches the wider world.",
     "required_location_count": 359
   },
   {
@@ -1313,6 +1370,7 @@
     "adj": "Tyrolean",
     "tag": "XCR",
     "key": "efp_xcr_f",
+    "description": "Unite the lands of Tyrolean Union under one banner.",
     "required_location_count": 32
   },
   {
@@ -1335,6 +1393,7 @@
     "adj": "Moravian",
     "tag": "XCS",
     "key": "efp_xcs_f",
+    "description": "Unite the lands of Moravian League under one banner.",
     "required_location_count": 16
   },
   {
@@ -1357,6 +1416,7 @@
     "adj": "Transdanubian",
     "tag": "XCU",
     "key": "efp_xcu_f",
+    "description": "Unite the lands of Transdanubian League under one banner.",
     "required_location_count": 33
   },
   {
@@ -1387,6 +1447,7 @@
     "adj": "Alpine",
     "tag": "XCV",
     "key": "efp_xcv_f",
+    "description": "The mountain passes of the Alps connect wealthy cities and distant kingdoms, yet the communities that guard them have remained divided. Their local liberties deserve a stronger protection than the uncertain favor of neighboring princes. By forming a common confederation, we can preserve those traditions while making the mountains a secure foundation for our prosperity and independence.",
     "required_location_count": 139
   },
   {
@@ -1423,6 +1484,7 @@
     "adj": "Alpine",
     "tag": "XCW",
     "key": "efp_xcw_f",
+    "description": "The passes, valleys, and cities on either side of the Alps now lie within our reach. What others have treated as a frontier can become the center of a greater realm. By joining the northern plains of Italy to the lands of the upper Danube, we shall command the roads of Europe and raise our mountain state to imperial dignity.",
     "required_location_count": 267
   },
   {
@@ -1452,6 +1514,7 @@
     "adj": "Danubian",
     "tag": "XCX",
     "key": "efp_xcx_f",
+    "description": "The Danube joins lands whose rulers have too often answered its promise of prosperity with rivalry and war. Austria, Bohemia, and Moravia possess the wealth and resources to sustain a powerful common state. Their union would place our government at the meeting of Europe's great roads and give these neighboring peoples the strength to determine their own future.",
     "required_location_count": 123
   },
   {
@@ -1486,6 +1549,7 @@
     "adj": "Danubian",
     "tag": "XCY",
     "key": "efp_xcy_f",
+    "description": "From the cities of Bohemia to the plains of Hungary, our possessions encompass peoples with distinct laws, languages, and traditions. Their differences need not condemn them to perpetual division. A common imperial government can reconcile these inheritances, secure the lands of the Danube, and establish a power capable of meeting the ambitions of any neighboring realm.",
     "required_location_count": 306
   },
   {
@@ -1515,6 +1579,7 @@
     "adj": "Gaelic",
     "tag": "XCZ",
     "key": "efp_xcz_f",
+    "description": "The sea has long carried people, learning, and traditions between Ireland and the western shores of Scotland. Political divisions have weakened those bonds and left their communities exposed to the ambitions of stronger neighbors. By establishing a commonwealth across these waters, we can give their shared inheritance a lasting government and secure a future beyond the quarrels of rival lords.",
     "required_location_count": 171
   },
   {
@@ -1540,6 +1605,7 @@
     "adj": "Pannonian",
     "tag": "XDB",
     "key": "efp_xdb_f",
+    "description": "Unite the lands of Pannonian Union under one banner.",
     "required_location_count": 90
   },
   {
@@ -1562,6 +1628,7 @@
     "adj": "Greater Polish",
     "tag": "XDC",
     "key": "efp_xdc_f",
+    "description": "Unite the lands of Greater Polish League under one banner.",
     "required_location_count": 35
   },
   {
@@ -1584,6 +1651,7 @@
     "adj": "Lesser Polish",
     "tag": "XDD",
     "key": "efp_xdd_f",
+    "description": "Unite the lands of Lesser Polish League under one banner.",
     "required_location_count": 40
   },
   {
@@ -1607,6 +1675,7 @@
     "adj": "Prussian",
     "tag": "XDE",
     "key": "efp_xde_f",
+    "description": "Unite the lands of Prussian League under one banner.",
     "required_location_count": 47
   },
   {
@@ -1629,6 +1698,7 @@
     "adj": "Livonian",
     "tag": "XDF",
     "key": "efp_xdf_f",
+    "description": "Unite the lands of Livonian League under one banner.",
     "required_location_count": 59
   },
   {
@@ -1653,6 +1723,7 @@
     "adj": "Lithuanian",
     "tag": "XDH",
     "key": "efp_xdh_f",
+    "description": "Unite the lands of Lithuanian Crown under one banner.",
     "required_location_count": 60
   },
   {
@@ -1679,6 +1750,7 @@
     "adj": "Baltic",
     "tag": "XDI",
     "key": "efp_xdi_f",
+    "description": "Unite the lands of Baltic Federation under one banner.",
     "required_location_count": 122
   },
   {
@@ -1707,6 +1779,7 @@
     "adj": "Baltic",
     "tag": "XDJ",
     "key": "efp_xdj_f",
+    "description": "The shores of the Baltic bring together thriving ports, fertile lands, and the roads that carry trade deep into the interior. Rival rulers have contested their wealth without securing a lasting peace. A commonwealth uniting these territories would give the coast a common defense and place the exchange between sea and hinterland under a government strong enough to protect it.",
     "required_location_count": 166
   },
   {
@@ -1751,6 +1824,7 @@
     "adj": "Baltic-Ruthenian",
     "tag": "XDK",
     "key": "efp_xdk_f",
+    "description": "Between the Baltic coast and the cities of Ruthenia stretch lands whose wealth has long sustained competing crowns and princely houses. Their union offers a greater destiny than another generation of frontier wars. We can bind the northern ports to the great river routes of the east, establishing an empire whose strength rests upon the resources of both worlds.",
     "required_location_count": 653
   },
   {
@@ -1772,6 +1846,7 @@
     "adj": "Vladimir-Suzdalian",
     "tag": "XDL",
     "key": "efp_xdl_f",
+    "description": "Unite the lands of Vladimir-Suzdal League under one banner.",
     "required_location_count": 33
   },
   {
@@ -1793,6 +1868,7 @@
     "adj": "Upper Volgan",
     "tag": "XDO",
     "key": "efp_xdo_f",
+    "description": "Unite the lands of Upper Volga League under one banner.",
     "required_location_count": 48
   },
   {
@@ -1813,6 +1889,7 @@
     "adj": "Okan",
     "tag": "XDP",
     "key": "efp_xdp_f",
+    "description": "Unite the lands of Oka League under one banner.",
     "required_location_count": 80
   },
   {
@@ -1832,6 +1909,7 @@
     "adj": "Novgorodian",
     "tag": "XDQ",
     "key": "efp_xdq_f",
+    "description": "Unite the lands of Novgorod League under one banner.",
     "required_location_count": 50
   },
   {
@@ -1851,6 +1929,7 @@
     "adj": "Pomor",
     "tag": "XDR",
     "key": "efp_xdr_f",
+    "description": "Unite the lands of Pomor League under one banner.",
     "required_location_count": 37
   },
   {
@@ -1877,6 +1956,7 @@
     "adj": "Muscovite",
     "tag": "XDS",
     "key": "efp_xds_f",
+    "description": "Unite the lands of Muscovite Union under one banner.",
     "required_location_count": 161
   },
   {
@@ -1900,6 +1980,7 @@
     "adj": "Novgorodian",
     "tag": "XDT",
     "key": "efp_xdt_f",
+    "description": "Unite the lands of Novgorodian Union under one banner.",
     "required_location_count": 177
   },
   {
@@ -1923,6 +2004,7 @@
     "adj": "Volgan",
     "tag": "XDU",
     "key": "efp_xdu_f",
+    "description": "Unite the lands of Volga Union under one banner.",
     "required_location_count": 110
   },
   {
@@ -1952,6 +2034,7 @@
     "adj": "Central Russian",
     "tag": "XDV",
     "key": "efp_xdv_f",
+    "description": "The towns around Moscow, Vladimir, and Tver have inherited the traditions of Rus while struggling for precedence among themselves. Their rivalries have given outsiders the opportunity to impose their own demands. With the central principalities gathered under our authority, we can restore order to these lands and lay the foundations of a greater Russian state.",
     "required_location_count": 265
   },
   {
@@ -1980,6 +2063,7 @@
     "adj": "North Russian",
     "tag": "XDW",
     "key": "efp_xdw_f",
+    "description": "The northern lands of Rus draw their wealth from forests, river routes, and the commerce of distant seas. Their cities have defended their privileges fiercely, but division leaves even the richest settlement vulnerable. By joining the northern towns and their wide hinterlands, we can preserve their prosperity and establish a government able to protect the roads upon which it depends.",
     "required_location_count": 293
   },
   {
@@ -2007,6 +2091,7 @@
     "adj": "South Russian",
     "tag": "XDX",
     "key": "efp_xdx_f",
+    "description": "The southern principalities stand where the settled lands of Rus meet the open steppe. Their scattered rulers have faced the demands of defense without the resources of a united realm. By gathering the towns of the Oka, the Volga, and the southern frontier under our banner, we can secure these marches and make them a foundation of lasting power.",
     "required_location_count": 259
   },
   {
@@ -2026,6 +2111,7 @@
     "adj": "Volhynian",
     "tag": "XDY",
     "key": "efp_xdy_f",
+    "description": "Unite the lands of Volhynian League under one banner.",
     "required_location_count": 30
   },
   {
@@ -2045,6 +2131,7 @@
     "adj": "Podolian",
     "tag": "XDZ",
     "key": "efp_xdz_f",
+    "description": "Unite the lands of Podolian League under one banner.",
     "required_location_count": 25
   },
   {
@@ -2064,6 +2151,7 @@
     "adj": "Severian",
     "tag": "XEA",
     "key": "efp_xea_f",
+    "description": "Unite the lands of Severian League under one banner.",
     "required_location_count": 39
   },
   {
@@ -2086,6 +2174,7 @@
     "adj": "Dnieper",
     "tag": "XEB",
     "key": "efp_xeb_f",
+    "description": "Unite the lands of Dnieper Union under one banner.",
     "required_location_count": 101
   },
   {
@@ -2108,6 +2197,7 @@
     "adj": "Galician-Volhynian",
     "tag": "XEC",
     "key": "efp_xec_f",
+    "description": "Unite the lands of Galician-Volhynian Crown under one banner.",
     "required_location_count": 91
   },
   {
@@ -2140,6 +2230,7 @@
     "adj": "Ruthenian",
     "tag": "XED",
     "key": "efp_xed_f",
+    "description": "The cities and fertile plains of Ruthenia have too often been divided among powers whose ambitions extend far beyond them. The memory of an older unity still offers a common inheritance to their people. With Kyiv and the surrounding lands firmly united, we can give that inheritance a new imperial form and make Ruthenia the author of its own destiny.",
     "required_location_count": 456
   },
   {
@@ -2165,6 +2256,7 @@
     ],
     "tag": "XEE",
     "key": "efp_xee_f",
+    "description": "Unite the lands of Bosnian League under one banner.",
     "required_location_count": 33
   },
   {
@@ -2190,6 +2282,7 @@
     ],
     "tag": "XEF",
     "key": "efp_xef_f",
+    "description": "Unite the lands of Slavonian League under one banner.",
     "required_location_count": 18
   },
   {
@@ -2215,6 +2308,7 @@
     ],
     "tag": "XEG",
     "key": "efp_xeg_f",
+    "description": "Unite the lands of Macedonian League under one banner.",
     "required_location_count": 55
   },
   {
@@ -2240,6 +2334,7 @@
     ],
     "tag": "XEI",
     "key": "efp_xei_f",
+    "description": "Unite the lands of Morean League under one banner.",
     "required_location_count": 27
   },
   {
@@ -2265,6 +2360,7 @@
     ],
     "tag": "XEJ",
     "key": "efp_xej_f",
+    "description": "Unite the lands of Wallachian Union under one banner.",
     "required_location_count": 47
   },
   {
@@ -2292,6 +2388,7 @@
     ],
     "tag": "XEK",
     "key": "efp_xek_f",
+    "description": "Unite the lands of Danubian Principalities under one banner.",
     "required_location_count": 104
   },
   {
@@ -2320,6 +2417,7 @@
     ],
     "tag": "XEL",
     "key": "efp_xel_f",
+    "description": "Unite the lands of Illyrian League under one banner.",
     "required_location_count": 76
   },
   {
@@ -2349,6 +2447,7 @@
     ],
     "tag": "XEM",
     "key": "efp_xem_f",
+    "description": "Unite the lands of Aegean League under one banner.",
     "required_location_count": 64
   },
   {
@@ -2380,6 +2479,7 @@
     ],
     "tag": "XEN",
     "key": "efp_xen_f",
+    "description": "The lands between the Adriatic and the great rivers of the interior have long been divided by rival rulers and competing claims. The ancient name of Illyria offers a common banner beneath which their peoples might stand together. By uniting their cities, ports, and fertile valleys, we can secure a place among the powers that have so often contested them.",
     "required_location_count": 133
   },
   {
@@ -2411,6 +2511,7 @@
     ],
     "tag": "XEO",
     "key": "efp_xeo_f",
+    "description": "The cities and islands of the Greek world share an inheritance that centuries of political division have failed to extinguish. Their learning, commerce, and maritime traditions remain a source of strength. With the great centers of the Aegean brought together, we can give that inheritance a common government and ensure that its future is decided upon its own shores.",
     "required_location_count": 198
   },
   {
@@ -2442,6 +2543,7 @@
     ],
     "tag": "XEP",
     "key": "efp_xep_f",
+    "description": "The peoples of the Balkans have endured generations of rival claims, shifting alliances, and intervention from beyond their mountains. No single city or principality can secure the peninsula alone. A lasting league would join the resources of its members, protect their lands, and give them the strength to settle their differences without surrendering their future to foreign rulers.",
     "required_location_count": 211
   },
   {
@@ -2483,6 +2585,7 @@
     ],
     "tag": "XEQ",
     "key": "efp_xeq_f",
+    "description": "The mountains and narrow valleys of the Balkans have sheltered many peoples and many rival states. We now command the cities and roads that can unite them. By extending our authority from the Danube to the Aegean, we can establish an imperial order strong enough to defend the peninsula and turn its long-contested frontiers into the boundaries of a common realm.",
     "required_location_count": 509
   },
   {
@@ -2520,6 +2623,7 @@
     ],
     "tag": "XER",
     "key": "efp_xer_f",
+    "description": "The Carpathian Mountains enclose rich plains and connect lands whose rulers have long disputed their frontiers. Those mountains need no longer divide our possessions. With the Danubian principalities, Transylvania, and the Hungarian heartland joined under our authority, we can establish an empire whose strength rests upon the resources of the entire basin.",
     "required_location_count": 287
   },
   {
@@ -2544,6 +2648,7 @@
     "adj": "Rifian",
     "tag": "XES",
     "key": "efp_xes_f",
+    "description": "Unite the lands of Rif League under one banner.",
     "required_location_count": 20
   },
   {
@@ -2566,6 +2671,7 @@
     "adj": "Sous",
     "tag": "XET",
     "key": "efp_xet_f",
+    "description": "Unite the lands of Sous Union under one banner.",
     "required_location_count": 37
   },
   {
@@ -2591,6 +2697,7 @@
     "adj": "Tlemceni",
     "tag": "XEU",
     "key": "efp_xeu_f",
+    "description": "Unite the lands of Tlemcen League under one banner.",
     "required_location_count": 17
   },
   {
@@ -2614,6 +2721,7 @@
     "adj": "Kabyle",
     "tag": "XEV",
     "key": "efp_xev_f",
+    "description": "Unite the lands of Kabyle League under one banner.",
     "required_location_count": 20
   },
   {
@@ -2639,6 +2747,7 @@
     "adj": "Sahelian",
     "tag": "XEW",
     "key": "efp_xew_f",
+    "description": "Unite the lands of Tunisian Sahel League under one banner.",
     "required_location_count": 17
   },
   {
@@ -2661,6 +2770,7 @@
     "adj": "Tripolitanian",
     "tag": "XEX",
     "key": "efp_xex_f",
+    "description": "Unite the lands of Tripolitanian League under one banner.",
     "required_location_count": 26
   },
   {
@@ -2683,6 +2793,7 @@
     "adj": "Cyrenaican",
     "tag": "XEY",
     "key": "efp_xey_f",
+    "description": "Unite the lands of Cyrenaican League under one banner.",
     "required_location_count": 15
   },
   {
@@ -2710,6 +2821,7 @@
     "adj": "Delta",
     "tag": "XEZ",
     "key": "efp_xez_f",
+    "description": "Unite the lands of Delta League under one banner.",
     "required_location_count": 33
   },
   {
@@ -2732,6 +2844,7 @@
     "adj": "Upper Egyptian",
     "tag": "XFA",
     "key": "efp_xfa_f",
+    "description": "Unite the lands of Upper Egyptian Union under one banner.",
     "required_location_count": 52
   },
   {
@@ -2756,6 +2869,7 @@
     "adj": "Atlas",
     "tag": "XFC",
     "key": "efp_xfc_f",
+    "description": "Unite the lands of Atlas Union under one banner.",
     "required_location_count": 130
   },
   {
@@ -2780,6 +2894,7 @@
     "adj": "Central Maghrebi",
     "tag": "XFD",
     "key": "efp_xfd_f",
+    "description": "Unite the lands of Central Maghreb Union under one banner.",
     "required_location_count": 80
   },
   {
@@ -2804,6 +2919,7 @@
     "adj": "Ifriqiyan",
     "tag": "XFE",
     "key": "efp_xfe_f",
+    "description": "Unite the lands of Ifriqiyan League under one banner.",
     "required_location_count": 41
   },
   {
@@ -2829,6 +2945,7 @@
     "adj": "Nilotic",
     "tag": "XFF",
     "key": "efp_xff_f",
+    "description": "Unite the lands of Nile Union under one banner.",
     "required_location_count": 90
   },
   {
@@ -2857,6 +2974,7 @@
     "adj": "West Maghrebi",
     "tag": "XFG",
     "key": "efp_xfg_f",
+    "description": "The ports, cities, and mountain communities of the western Maghreb have long sustained one another through trade, even as rival rulers divided their loyalties. Neither the coast nor the interior can prosper securely while the roads between them remain contested. By gathering these lands under our authority, we can make their common prosperity the foundation of a powerful western realm.",
     "required_location_count": 200
   },
   {
@@ -2884,6 +3002,7 @@
     "adj": "Ifriqiyan",
     "tag": "XFH",
     "key": "efp_xfh_f",
+    "description": "The cities of Ifriqiya command the roads between the Mediterranean ports and the rich lands of the interior. Rival claims have divided that wealth and weakened the governments entrusted with its defense. By extending our authority across the neighboring coasts, we can restore unity to this important region and make its cities the center of a greater realm.",
     "required_location_count": 163
   },
   {
@@ -2910,6 +3029,7 @@
     "adj": "East Maghrebi",
     "tag": "XFI",
     "key": "efp_xfi_f",
+    "description": "From the cities of Tunis to the shores of Cyrenaica, the southern Mediterranean coast is bound together by commerce and the movement of its peoples. Its divided rulers have struggled to secure those connections. A common government can protect the ports, join their resources, and give the eastern Maghreb the strength to stand between the great powers of east and west.",
     "required_location_count": 130
   },
   {
@@ -2942,6 +3062,7 @@
     "adj": "Maghrebi",
     "tag": "XFJ",
     "key": "efp_xfj_f",
+    "description": "The lands of the Maghreb have supported great powers before, yet their cities and peoples have repeatedly fallen into rival spheres of influence. We now possess the means to gather the western mountains and the eastern coasts beneath one banner. Let their combined strength sustain a new empire, commanding its own affairs and the roads that cross its lands.",
     "required_location_count": 330
   },
   {
@@ -2977,6 +3098,7 @@
     "adj": "North African",
     "tag": "XFK",
     "key": "efp_xfk_f",
+    "description": "From the Atlantic shores to the valley of the Nile, the lands of North Africa contain prosperous cities, fertile districts, and the gateways of important trading routes. Their divisions have too often invited the ambitions of others. With these territories joined under our rule, we can command the southern Mediterranean and establish an empire worthy of their combined wealth and inheritance.",
     "required_location_count": 435
   },
   {
@@ -3000,6 +3122,7 @@
     "adj": "Bithynian",
     "tag": "XFL",
     "key": "efp_xfl_f",
+    "description": "Unite the lands of Bithynian League under one banner.",
     "required_location_count": 10
   },
   {
@@ -3025,6 +3148,7 @@
     "adj": "Cappadocian",
     "tag": "XFM",
     "key": "efp_xfm_f",
+    "description": "Unite the lands of Cappadocian League under one banner.",
     "required_location_count": 25
   },
   {
@@ -3050,6 +3174,7 @@
     "adj": "Cilician",
     "tag": "XFN",
     "key": "efp_xfn_f",
+    "description": "Unite the lands of Cilician League under one banner.",
     "required_location_count": 17
   },
   {
@@ -3072,6 +3197,7 @@
     "adj": "Pontic",
     "tag": "XFO",
     "key": "efp_xfo_f",
+    "description": "Unite the lands of Pontic League under one banner.",
     "required_location_count": 42
   },
   {
@@ -3096,6 +3222,7 @@
     "adj": "Marmaran",
     "tag": "XFP",
     "key": "efp_xfp_f",
+    "description": "Unite the lands of Marmaran Union under one banner.",
     "required_location_count": 99
   },
   {
@@ -3120,6 +3247,7 @@
     "adj": "Central Anatolian",
     "tag": "XFQ",
     "key": "efp_xfq_f",
+    "description": "Unite the lands of Anatolian Plateau Union under one banner.",
     "required_location_count": 122
   },
   {
@@ -3146,6 +3274,7 @@
     "adj": "Pontic-Cilician",
     "tag": "XFR",
     "key": "efp_xfr_f",
+    "description": "Unite the lands of Pontic-Cilician Union under one banner.",
     "required_location_count": 145
   },
   {
@@ -3176,6 +3305,7 @@
     "adj": "Anatolian",
     "tag": "XFS",
     "key": "efp_xfs_f",
+    "description": "The cities, plateaus, and coastal districts of Anatolia have long been divided among rival governments. Their peoples share the roads and markets of the same great peninsula, but have rarely enjoyed the security of a lasting common order. By bringing these lands together, we can reconcile their competing interests and make Anatolia a powerful realm in its own right.",
     "required_location_count": 308
   },
   {
@@ -3211,6 +3341,7 @@
     "adj": "Anatolian",
     "tag": "XFT",
     "key": "efp_xft_f",
+    "description": "Anatolia stands at the meeting of continents, commanding the roads between the Aegean, the Black Sea, and the rich lands to the southeast. Control of the peninsula gives us the foundation of a greater dominion. With its neighboring gateways secured, we can transform that favorable position into an empire whose influence reaches far beyond its original borders.",
     "required_location_count": 548
   },
   {
@@ -3237,6 +3368,7 @@
     "adj": "Damascene",
     "tag": "XFU",
     "key": "efp_xfu_f",
+    "description": "Unite the lands of Damascene League under one banner.",
     "required_location_count": 24
   },
   {
@@ -3264,6 +3396,7 @@
     "adj": "Aleppine",
     "tag": "XFV",
     "key": "efp_xfv_f",
+    "description": "Unite the lands of Aleppine League under one banner.",
     "required_location_count": 19
   },
   {
@@ -3289,6 +3422,7 @@
     "adj": "Lebanese",
     "tag": "XFW",
     "key": "efp_xfw_f",
+    "description": "Unite the lands of Lebanese League under one banner.",
     "required_location_count": 10
   },
   {
@@ -3314,6 +3448,7 @@
     "adj": "Palestinian",
     "tag": "XFX",
     "key": "efp_xfx_f",
+    "description": "Unite the lands of Palestinian League under one banner.",
     "required_location_count": 19
   },
   {
@@ -3340,6 +3475,7 @@
     "adj": "Baghdadi",
     "tag": "XFY",
     "key": "efp_xfy_f",
+    "description": "Unite the lands of Baghdadi League under one banner.",
     "required_location_count": 21
   },
   {
@@ -3367,6 +3503,7 @@
     "adj": "Basran",
     "tag": "XFZ",
     "key": "efp_xfz_f",
+    "description": "Unite the lands of Basran League under one banner.",
     "required_location_count": 18
   },
   {
@@ -3393,6 +3530,7 @@
     "adj": "Mosul",
     "tag": "XGA",
     "key": "efp_xga_f",
+    "description": "Unite the lands of Mosul League under one banner.",
     "required_location_count": 21
   },
   {
@@ -3418,6 +3556,7 @@
     "adj": "Syrian",
     "tag": "XGB",
     "key": "efp_xgb_f",
+    "description": "Unite the lands of Syrian Union under one banner.",
     "required_location_count": 81
   },
   {
@@ -3445,6 +3584,7 @@
     "adj": "Mesopotamian",
     "tag": "XGC",
     "key": "efp_xgc_f",
+    "description": "Unite the lands of Mesopotamian Union under one banner.",
     "required_location_count": 107
   },
   {
@@ -3474,6 +3614,7 @@
     "adj": "Fertile Crescent",
     "tag": "XGD",
     "key": "efp_xgd_f",
+    "description": "The lands between the Mediterranean coast and the great rivers of Mesopotamia have nourished cities and kingdoms since ancient times. Their roads and waters still sustain a wealth that divided rulers cannot fully protect. By joining these territories under our authority, we can restore a common order to this great meeting place of peoples and make its prosperity endure.",
     "required_location_count": 188
   },
   {
@@ -3508,6 +3649,7 @@
     "adj": "Mashriqi",
     "tag": "XGE",
     "key": "efp_xge_f",
+    "description": "The great cities of the eastern Arab lands have long drawn their strength from the exchange between river valleys, desert roads, and Mediterranean ports. Their rival governments have allowed others to contest that wealth. With these centers joined under our authority, we can establish an empire linking the Nile, the Levant, and Mesopotamia, and command the crossroads between them.",
     "required_location_count": 405
   },
   {
@@ -3531,6 +3673,7 @@
     "adj": "Hejazi",
     "tag": "XGF",
     "key": "efp_xgf_f",
+    "description": "Unite the lands of Hejazi League under one banner.",
     "required_location_count": 18
   },
   {
@@ -3551,6 +3694,7 @@
     "adj": "Najdi",
     "tag": "XGG",
     "key": "efp_xgg_f",
+    "description": "Unite the lands of Najdi League under one banner.",
     "required_location_count": 73
   },
   {
@@ -3572,6 +3716,7 @@
     "adj": "Omani",
     "tag": "XGH",
     "key": "efp_xgh_f",
+    "description": "Unite the lands of Omani League under one banner.",
     "required_location_count": 33
   },
   {
@@ -3595,6 +3740,7 @@
     "adj": "Yemeni",
     "tag": "XGI",
     "key": "efp_xgi_f",
+    "description": "Unite the lands of Yemeni League under one banner.",
     "required_location_count": 22
   },
   {
@@ -3617,6 +3763,7 @@
     "adj": "Hadrami",
     "tag": "XGJ",
     "key": "efp_xgj_f",
+    "description": "Unite the lands of Hadrami League under one banner.",
     "required_location_count": 25
   },
   {
@@ -3641,6 +3788,7 @@
     "adj": "West Arabian",
     "tag": "XGK",
     "key": "efp_xgk_f",
+    "description": "Unite the lands of Western Arabian Union under one banner.",
     "required_location_count": 191
   },
   {
@@ -3665,6 +3813,7 @@
     "adj": "South Arabian",
     "tag": "XGL",
     "key": "efp_xgl_f",
+    "description": "Unite the lands of Southern Arabian Union under one banner.",
     "required_location_count": 154
   },
   {
@@ -3689,6 +3838,7 @@
     "adj": "East Arabian",
     "tag": "XGM",
     "key": "efp_xgm_f",
+    "description": "Unite the lands of Eastern Arabian Union under one banner.",
     "required_location_count": 144
   },
   {
@@ -3723,6 +3873,7 @@
     "adj": "Arabian",
     "tag": "XGN",
     "key": "efp_xgn_f",
+    "description": "The tribes and cities of [ShowRegionName('arabia_region')] possess a shared inheritance that reaches beyond the deserts dividing their settlements. Unity has given these lands great influence before, and it can do so again. By joining the peninsula to the neighboring centers of trade and government, we can establish an empire whose authority extends from its ancestral heartland into the wider world.",
     "required_location_count": 555
   },
   {
@@ -3743,6 +3894,7 @@
     "adj": "Fars",
     "tag": "XGO",
     "key": "efp_xgo_f",
+    "description": "Unite the lands of Fars League under one banner.",
     "required_location_count": 85
   },
   {
@@ -3763,6 +3915,7 @@
     "adj": "Azerbaijani",
     "tag": "XGP",
     "key": "efp_xgp_f",
+    "description": "Unite the lands of Azerbaijani League under one banner.",
     "required_location_count": 49
   },
   {
@@ -3784,6 +3937,7 @@
     "adj": "Caspian",
     "tag": "XGQ",
     "key": "efp_xgq_f",
+    "description": "Unite the lands of Caspian League under one banner.",
     "required_location_count": 45
   },
   {
@@ -3804,6 +3958,7 @@
     "adj": "Kermani",
     "tag": "XGR",
     "key": "efp_xgr_f",
+    "description": "Unite the lands of Kerman League under one banner.",
     "required_location_count": 58
   },
   {
@@ -3825,6 +3980,7 @@
     "adj": "Khurasani",
     "tag": "XGS",
     "key": "efp_xgs_f",
+    "description": "Unite the lands of Khurasani League under one banner.",
     "required_location_count": 52
   },
   {
@@ -3845,6 +4001,7 @@
     "adj": "Khuzestani",
     "tag": "XGT",
     "key": "efp_xgt_f",
+    "description": "Unite the lands of Khuzestani League under one banner.",
     "required_location_count": 40
   },
   {
@@ -3865,6 +4022,7 @@
     "adj": "Kurdish",
     "tag": "XGU",
     "key": "efp_xgu_f",
+    "description": "Unite the lands of Kurdish League under one banner.",
     "required_location_count": 29
   },
   {
@@ -3889,6 +4047,7 @@
     "adj": "Central Persian",
     "tag": "XGV",
     "key": "efp_xgv_f",
+    "description": "Unite the lands of Persian Heartland under one banner.",
     "required_location_count": 200
   },
   {
@@ -3913,6 +4072,7 @@
     "adj": "Caspian",
     "tag": "XGW",
     "key": "efp_xgw_f",
+    "description": "Unite the lands of Caspian Union under one banner.",
     "required_location_count": 102
   },
   {
@@ -3937,6 +4097,7 @@
     "adj": "Khurasanian",
     "tag": "XGX",
     "key": "efp_xgx_f",
+    "description": "Unite the lands of Khurasanian Union under one banner.",
     "required_location_count": 150
   },
   {
@@ -3961,6 +4122,7 @@
     "adj": "South Persian",
     "tag": "XGY",
     "key": "efp_xgy_f",
+    "description": "Unite the lands of Southern Persian Union under one banner.",
     "required_location_count": 276
   },
   {
@@ -3987,6 +4149,7 @@
     "adj": "West Persian",
     "tag": "XGZ",
     "key": "efp_xgz_f",
+    "description": "The cities of western Persia command prosperous districts and the roads that cross the Zagros Mountains. Their competing rulers have too often squandered those advantages in struggles for local supremacy. By bringing the great centers of the west beneath a common government, we can restore stability to these lands and prepare the way for a united Persian realm.",
     "required_location_count": 278
   },
   {
@@ -4013,6 +4176,7 @@
     "adj": "Caspian",
     "tag": "XHA",
     "key": "efp_xha_f",
+    "description": "The lands along the Caspian shore and the roads of northern Persia connect fertile provinces, busy cities, and the approaches to distant markets. Their prosperity has survived many rival rulers, but it deserves the protection of a lasting union. With the northern cities gathered under our authority, we can make this great meeting of routes the foundation of a powerful realm.",
     "required_location_count": 221
   },
   {
@@ -4040,6 +4204,7 @@
     "adj": "East Persian",
     "tag": "XHC",
     "key": "efp_xhc_f",
+    "description": "The cities of Khurasan, the highlands of the east, and the roads toward the southern seas have long connected Persia with the lands beyond it. Their divisions have left that inheritance exposed to competing ambitions. By gathering these eastern territories under one government, we can secure their commerce and raise a power capable of claiming a greater Persian destiny.",
     "required_location_count": 341
   },
   {
@@ -4062,6 +4227,7 @@
     "adj": "Kartlian",
     "tag": "XHD",
     "key": "efp_xhd_f",
+    "description": "Unite the lands of Kartlian League under one banner.",
     "required_location_count": 16
   },
   {
@@ -4085,6 +4251,7 @@
     "adj": "West Georgian",
     "tag": "XHE",
     "key": "efp_xhe_f",
+    "description": "Unite the lands of Western Georgian League under one banner.",
     "required_location_count": 20
   },
   {
@@ -4108,6 +4275,7 @@
     "adj": "Highland Armenian",
     "tag": "XHF",
     "key": "efp_xhf_f",
+    "description": "Unite the lands of Armenian Highland League under one banner.",
     "required_location_count": 23
   },
   {
@@ -4132,6 +4300,7 @@
     "adj": "Shirvani",
     "tag": "XHG",
     "key": "efp_xhg_f",
+    "description": "Unite the lands of Shirvani League under one banner.",
     "required_location_count": 20
   },
   {
@@ -4157,6 +4326,7 @@
     "adj": "Caucasian",
     "tag": "XHH",
     "key": "efp_xhh_f",
+    "description": "Unite the lands of Caucasian League under one banner.",
     "required_location_count": 124
   },
   {
@@ -4185,6 +4355,7 @@
     "adj": "Caucasian",
     "tag": "XHI",
     "key": "efp_xhi_f",
+    "description": "The mountains of the Caucasus shelter peoples whose cities and valleys have long maintained their own traditions. Their divisions have also allowed neighboring empires to contest the passes that join them. A commonwealth can preserve these local inheritances while securing the roads and frontiers upon which they all depend, giving the mountains a voice of their own.",
     "required_location_count": 221
   },
   {
@@ -4217,6 +4388,7 @@
     "adj": "Caucasian",
     "tag": "XHJ",
     "key": "efp_xhj_f",
+    "description": "The passes of the Caucasus have long been gateways through which greater powers sought influence over the surrounding lands. We now hold the means to reverse that relationship. With the mountain kingdoms joined to the cities of Azerbaijan and the approaches to Anatolia, our realm can become an empire commanding the roads that others once used to threaten it.",
     "required_location_count": 421
   },
   {
@@ -4255,6 +4427,7 @@
     "adj": "Turco-Persian",
     "tag": "XHK",
     "key": "efp_xhk_f",
+    "description": "Across Persia and the neighboring lands, the traditions of settled cities and the ambitions of conquering rulers have repeatedly met to create powerful states. We can give that inheritance a lasting political form. By joining the Persian heartland, Khurasan, and the Anatolian plateau beneath one government, we shall establish an empire supported by the strength and resources of them all.",
     "required_location_count": 786
   }
 ]
